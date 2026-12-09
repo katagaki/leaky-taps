@@ -116,18 +116,133 @@
   // Touch has no hover: tapping shows it, tapping anywhere else hides it.
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".info-btn");
-    if (b) showInfo(b); else if (!e.target.closest(".day[data-date]")) tip.hidden = true;
+    if (b) showInfo(b); else if (!e.target.closest(".day[data-date], #total-chart")) tip.hidden = true;
   });
   addEventListener("scroll", () => { tip.hidden = true; }, { passive: true });
 
-  cal.addEventListener("click", (e) => {
-    const c = e.target.closest(".day[data-date]");
-    if (!c) return;
-    state.day = state.day === c.dataset.date ? "" : c.dataset.date;
+  function toggleDay(iso) {
+    state.day = state.day === iso ? "" : iso;
     if (state.day) state.month = "";
     $("#f-month").value = state.month;
     render();
+  }
+  cal.addEventListener("click", (e) => {
+    const c = e.target.closest(".day[data-date]");
+    if (c) toggleDay(c.dataset.date);
   });
+
+  // ── Cumulative line chart ────────────────────────────────────
+  const SVG = "http://www.w3.org/2000/svg";
+  const totalBox = $("#total-chart");
+  const series = [];
+  {
+    let cum = 0;
+    for (let dt = toUTC(RANGE_START); dt <= toUTC(RANGE_END); dt.setUTCDate(dt.getUTCDate() + 1)) {
+      const iso = toISO(dt);
+      const list = byDay.get(iso) || [];
+      const add = list.reduce((s, r) => s + (r.n || 0), 0);
+      cum += add;
+      series.push({ iso, list, add, cum });
+    }
+  }
+  const chart = { w: 0, x: null, y: null, guide: null, dot: null, sel: null };
+  const PAD = { l: 52, r: 8, t: 8, b: 22 };
+  const H = 180;
+
+  function niceStep(max, count) {
+    const raw = max / count, p = 10 ** Math.floor(Math.log10(raw));
+    return [1, 2, 2.5, 5, 10].map((m) => m * p).find((s) => s >= raw);
+  }
+  const el = (tag, attrs) => { const n = document.createElementNS(SVG, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); return n; };
+
+  function buildTotal() {
+    const w = totalBox.clientWidth;
+    if (!w || w === chart.w) return;
+    chart.w = w;
+    const max = series[series.length - 1].cum || 1;
+    const step = niceStep(max, 4);
+    const top = Math.ceil(max / step) * step;
+    const x = (i) => PAD.l + (i / (series.length - 1)) * (w - PAD.l - PAD.r);
+    const y = (v) => PAD.t + (1 - v / top) * (H - PAD.t - PAD.b);
+    Object.assign(chart, { x, y });
+
+    const svg = el("svg", { viewBox: `0 0 ${w} ${H}`, "aria-hidden": "true" });
+    for (let v = 0; v <= top + step / 2; v += step) {
+      svg.append(el("line", { class: "grid", x1: PAD.l, x2: w - PAD.r, y1: y(v), y2: y(v) }));
+      const t = el("text", { class: "axis", x: PAD.l - 8, y: y(v) + 4, "text-anchor": "end" });
+      t.textContent = v ? compact(v) : "0";
+      svg.append(t);
+    }
+    series.forEach((p, i) => {
+      if (!p.iso.endsWith("-01") && i !== 0) return;
+      if (i === 0 && Number(p.iso.slice(8)) > 20) return;
+      const t = el("text", { class: "axis", x: x(i), y: H - 6, "text-anchor": i === 0 ? "start" : "middle" });
+      t.textContent = `${Number(p.iso.slice(5, 7))}月`;
+      svg.append(t);
+    });
+    const pts = series.map((p, i) => `${x(i).toFixed(1)},${y(p.cum).toFixed(1)}`);
+    svg.append(el("path", { class: "area", d: `M${x(0)},${y(0)}L${pts.join("L")}L${x(series.length - 1)},${y(0)}Z` }));
+    svg.append(el("path", { class: "line", d: `M${pts.join("L")}` }));
+    chart.sel = el("line", { class: "sel", y1: PAD.t, y2: H - PAD.b, visibility: "hidden" });
+    chart.guide = el("line", { class: "guide", y1: PAD.t, y2: H - PAD.b, visibility: "hidden" });
+    chart.dot = el("circle", { class: "dot", r: 4, visibility: "hidden" });
+    svg.append(chart.sel, chart.guide, chart.dot);
+    totalBox.replaceChildren(svg);
+    markTotalDay();
+  }
+
+  function markTotalDay() {
+    if (!chart.sel) return;
+    const i = series.findIndex((p) => p.iso === state.day);
+    chart.sel.setAttribute("visibility", i < 0 ? "hidden" : "visible");
+    if (i >= 0) { chart.sel.setAttribute("x1", chart.x(i)); chart.sel.setAttribute("x2", chart.x(i)); }
+  }
+
+  const indexAt = (clientX) => {
+    const r = totalBox.getBoundingClientRect();
+    const f = (clientX - r.left - PAD.l) / (r.width - PAD.l - PAD.r);
+    return Math.max(0, Math.min(series.length - 1, Math.round(f * (series.length - 1))));
+  };
+  function hoverTotal(i) {
+    const p = series[i];
+    const cx = chart.x(i), cy = chart.y(p.cum);
+    chart.guide.setAttribute("x1", cx); chart.guide.setAttribute("x2", cx);
+    chart.dot.setAttribute("cx", cx); chart.dot.setAttribute("cy", cy);
+    chart.guide.setAttribute("visibility", "visible");
+    chart.dot.setAttribute("visibility", "visible");
+    tip.innerHTML = `<strong>${fmtDate(p.iso)}：累計 ${fmt(p.cum)}</strong>この日の公表 ${p.list.length}件${p.add ? `（＋${fmt(p.add)}）` : ""}`;
+    placeTip(chart.dot);
+  }
+  function leaveTotal() {
+    tip.hidden = true;
+    chart.guide?.setAttribute("visibility", "hidden");
+    chart.dot?.setAttribute("visibility", "hidden");
+  }
+  totalBox.addEventListener("pointermove", (e) => { if (chart.x) hoverTotal(indexAt(e.clientX)); });
+  totalBox.addEventListener("pointerleave", leaveTotal);
+  totalBox.addEventListener("click", (e) => { if (chart.x) toggleDay(series[indexAt(e.clientX)].iso); });
+  new ResizeObserver(() => buildTotal()).observe(totalBox);
+
+  // ── Calendar / cumulative switch ─────────────────────────────
+  const VIEWS = {
+    calendar: { title: "日別の公表件数", hint: "日付をクリックすると表を絞り込みます。もう一度クリックすると解除します。" },
+    total: { title: "漏えい件数の累計", hint: "グラフをクリックすると、その日の事案で表を絞り込みます。もう一度クリックすると解除します。" },
+  };
+  function setView(view) {
+    if (!VIEWS[view]) view = "calendar";
+    document.querySelectorAll(".switcher button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
+    $("#view-calendar").hidden = view !== "calendar";
+    $("#view-total").hidden = view !== "total";
+    $("#cal-legend").hidden = view !== "calendar";
+    $("#cal-title").textContent = VIEWS[view].title;
+    $("#view-hint").textContent = VIEWS[view].hint;
+    tip.hidden = true;
+    if (view === "total") buildTotal();
+    try { localStorage.setItem("view", view); } catch {}
+  }
+  document.querySelectorAll(".switcher button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
+  let savedView = "calendar";
+  try { savedView = localStorage.getItem("view") || "calendar"; } catch {}
 
   // ── Filters ──────────────────────────────────────────────────
   const monthSel = $("#f-month");
@@ -276,8 +391,10 @@
     });
     cal.querySelectorAll(".day.selected").forEach((c) => c.classList.remove("selected"));
     if (state.day) cal.querySelector(`.day[data-date="${state.day}"]`)?.classList.add("selected");
+    markTotalDay();
   }
 
   buildCalendar();
+  setView(savedView);
   render();
 })();

@@ -44,12 +44,22 @@
     <section class="card" aria-labelledby="cal-title">
       <div class="card-head">
         <h2 id="cal-title">日別の公表件数</h2>
-        <div class="legend" aria-hidden="true">
-          <span>0</span><i class="lv0"></i><i class="lv1"></i><i class="lv2"></i><i class="lv3"></i><i class="lv4"></i><span>5+</span>
+        <div class="head-tools">
+          <div id="cal-legend" class="legend" aria-hidden="true">
+            <span>0</span><i class="lv0"></i><i class="lv1"></i><i class="lv2"></i><i class="lv3"></i><i class="lv4"></i><span>5+</span>
+          </div>
+          <div class="switcher" role="group" aria-label="表示の切り替え">
+            <button type="button" data-view="calendar" aria-pressed="true">日別</button>
+            <button type="button" data-view="total" aria-pressed="false">累計</button>
+          </div>
         </div>
       </div>
-      <p class="hint">日付をクリックすると表を絞り込みます。もう一度クリックすると解除します。</p>
-      <div class="calendar-scroll"><div id="calendar" class="calendar" role="grid" aria-label="日別の公表件数カレンダー"></div></div>
+      <p id="view-hint" class="hint">日付をクリックすると表を絞り込みます。もう一度クリックすると解除します。</p>
+      <div id="view-calendar" class="calendar-scroll"><div id="calendar" class="calendar" role="grid" aria-label="日別の公表件数カレンダー"></div></div>
+      <div id="view-total" class="total-view" hidden>
+        <div id="total-chart" class="total-chart" role="img" aria-label="漏えい件数の累計の推移"></div>
+        <p class="chart-foot">公表された件数を単純に足し合わせた値です。同じ人や同じデータが複数の事案に含まれていても重複は除いていません。件数が非公表の事案は含まず、人・件・アカウントなどの単位も区別していません。</p>
+      </div>
     </section>
 
     <section class="card" aria-label="漏えい一覧">
