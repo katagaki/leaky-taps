@@ -56,7 +56,17 @@ placed.forEach((r, i) => {
   r.x = x + rad * Math.cos(ang);
   r.z = z + rad * Math.sin(ang);
   r.h = r.n == null ? 0.1 : 0.12 + 0.36 * Math.log10(Math.max(r.n, 1));
+  r.rad = r.n == null ? 0.04 : 0.035 + 0.02 * Math.log10(Math.max(r.n, 1));
 });
+
+// 2D looks straight down with north up; 3D is the tilted view. `flat` eases between them.
+const MODES = {
+  "3d": "柱の高さは影響件数（対数）です。線は委託先・共通基盤からの波及を表し、柱や線の起点にカーソルを合わせると関係する事案が強調されます。ドラッグで回転、右ドラッグ・2本指で移動、ホイール・ピンチで拡大できます。",
+  "2d": "円の大きさは影響件数（対数）です。線は委託先・共通基盤からの波及を表し、円や線の起点にカーソルを合わせると関係する事案が強調されます。ドラッグで移動、ホイール・ピンチで拡大できます。",
+};
+let mode = "3d";
+try { if (localStorage.getItem("mapMode") === "2d") mode = "2d"; } catch {}
+let flat = mode === "2d" ? 1 : 0;
 
 // ── Relationships: leaks that came through a shared vendor or platform ──
 const shortName = (ja) => ja.replace(/（.+）$/, "");
@@ -251,7 +261,16 @@ function frame() {
   renderer.setSize(w, h, false);
   return w / h;
 }
+function topPose() {
+  const aspect = frame();
+  const halfH = 10.5, halfW = 9;
+  const t = Math.tan((camera.fov * Math.PI) / 360);
+  const dist = Math.min(68, Math.max(halfH / t, halfW / (t * aspect)));
+  // A sliver of southward offset keeps OrbitControls' azimuth pointing north-up.
+  return { tgt: new THREE.Vector3(0.4, 0, 0.8), off: new THREE.Vector3(0, dist, 0.001) };
+}
 function homePose() {
+  if (mode === "2d") return topPose();
   const aspect = frame();
   // Wide screens look from the south-east so the archipelago runs across the frame.
   const az = aspect > 1.1 ? 0.7 : 0.15;
@@ -298,6 +317,27 @@ new ResizeObserver(() => frame()).observe(host);
   controls.update();
 }
 renderer.domElement.addEventListener("dblclick", () => flyToPose(homePose()));
+
+function applyControls() {
+  const is2d = mode === "2d";
+  controls.enableRotate = !is2d;
+  controls.mouseButtons.LEFT = is2d ? THREE.MOUSE.PAN : THREE.MOUSE.ROTATE;
+  controls.touches.ONE = is2d ? THREE.TOUCH.PAN : THREE.TOUCH.ROTATE;
+  // From overhead the whole country sits beyond the fog's near plane.
+  scene.fog.near = is2d ? 200 : 40;
+  scene.fog.far = is2d ? 300 : 80;
+  $("#map-hint").textContent = MODES[mode];
+  document.querySelectorAll(".switcher [data-mode]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
+}
+function setMode(m) {
+  if (m === mode) return;
+  mode = m;
+  applyControls();
+  flyToPose(homePose());
+  try { localStorage.setItem("mapMode", m); } catch {}
+}
+document.querySelectorAll(".switcher [data-mode]").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
+applyControls();
 
 // ── Timeline UI ──────────────────────────────────────────────
 const scrub = $("#scrub");
@@ -540,11 +580,13 @@ function tick(now) {
   }
   state.prevCount = count;
 
+  flat += ((mode === "2d" ? 1 : 0) - flat) * (reduceMotion ? 1 : 1 - Math.exp(-dt / 0.15));
   for (let i = 0; i < count; i++) {
     const r = placed[i];
     const age = t - r.day;
     const grow = easeOutBack(Math.min(1, (now - r.born) / GROW_MS));
-    tmpM.makeScale(COL_W, r.h * grow, COL_W).setPosition(r.x, SLAB, r.z);
+    const w = COL_W + (r.rad * Math.max(0, grow) - COL_W) * flat;
+    tmpM.makeScale(w, r.h * grow * (1 - flat) + 0.006 * flat, w).setPosition(r.x, SLAB, r.z);
     columns.setMatrixAt(i, tmpM);
     const fade = clamp01((age - RECENT_DAYS) / 30);
     if (r.n == null) tmpC.copy(C_UNK_FRESH).lerp(C_UNK_OLD, fade);

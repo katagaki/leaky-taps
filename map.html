@@ -45,14 +45,20 @@
     <section class="card map-card" aria-labelledby="map-title">
       <div class="card-head">
         <h2 id="map-title">地図で見る漏洩</h2>
-        <div class="legend map-legend">
-          <span aria-hidden="true"><i class="dot fresh"></i>直近7日</span>
-          <span aria-hidden="true"><i class="dot old"></i>それ以前</span>
-          <span aria-hidden="true"><i class="dot unknown"></i>件数非公表</span>
-          <label class="links-toggle"><input id="links" type="checkbox" checked><i class="arc"></i>関係線</label>
+        <div class="head-tools">
+          <div class="legend map-legend">
+            <span aria-hidden="true"><i class="dot fresh"></i>直近7日</span>
+            <span aria-hidden="true"><i class="dot old"></i>それ以前</span>
+            <span aria-hidden="true"><i class="dot unknown"></i>件数非公表</span>
+            <label class="links-toggle"><input id="links" type="checkbox" checked><i class="arc"></i>関係線</label>
+          </div>
+          <div class="switcher" role="group" aria-label="表示の切り替え">
+            <button type="button" data-mode="3d" aria-pressed="true">3D</button>
+            <button type="button" data-mode="2d" aria-pressed="false">2D</button>
+          </div>
         </div>
       </div>
-      <p class="hint">柱の高さは影響件数（対数）です。線は委託先・共通基盤からの波及を表し、柱や線の起点にカーソルを合わせると関係する事案が強調されます。ドラッグで回転、右ドラッグ・2本指で移動、ホイール・ピンチで拡大できます。</p>
+      <p id="map-hint" class="hint"></p>
 
       <div class="map-layout">
         <div class="map-stage">
