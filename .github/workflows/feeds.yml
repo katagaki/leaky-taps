@@ -1,0 +1,35 @@
+name: Update RSS feeds
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - leaks.js
+      - scripts/feeds.mjs
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/feeds.mjs
+      - name: Commit feeds
+        run: |
+          git add feed.xml feed-en.xml
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update RSS feeds"
+          git pull --rebase
+          git push
