@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>イード（自動車ニュースサイト「レスポンス」・メディア業界ニュース「Media Innovation」）（計3万8,765名）</title>
+      <link>https://response.jp/pages/info/notice.html</link>
+      <guid isPermaLink="false">2026-12-11/イード（自動車ニュースサイト「レスポンス」・メディア業界ニュース「Media Innovation」）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>11/27にシステムの異常を検知。第三者が業務システムの脆弱性を悪用して会員情報の一部を取得し、外部への漏えいを確認。メールアドレス・氏名・プロフィール画像URL・ソーシャルログイン連携用の内部ID、一部は法人名、ごく一部は電話番号・生年月日・部署名・役職・業種・職種・所有車情報。ログインパスワード・クレジットカード情報は含まない。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：計3万8,765名&lt;br&gt;原因：不正アクセス</description>
+    </item>
     <item>
       <title>野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）（174件（メールアドレス））</title>
       <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
@@ -798,14 +806,6 @@
       <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>2025年11/22開催のシンポジウムの予約手段として使った電子チケットサービス「teket」への不正アクセスで、会員の氏名・メールアドレス（登録者は生年月日・性別・住所・電話番号・チケット情報も）が流出&lt;br&gt;&lt;br&gt;件数：357件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：teket（電子チケット「テケト」）</description>
-    </item>
-    <item>
-      <title>岡山県（看護職員向け研修の受講者／岡山県看護協会・manaable経由）（確認中）</title>
-      <link>https://www.pref.okayama.lg.jp/site/presssystem/1069438.html</link>
-      <guid isPermaLink="false">2026-12-05/岡山県（看護職員向け研修の受講者／岡山県看護協会・manaable経由）</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>県が看護職員向け研修を委託する岡山県看護協会が受講管理に使う研修管理システム「manaable」への不正アクセスで、受講者の氏名（ふりがな）・メールアドレス・電話番号・生年月日・性別・住所が漏えいした可能性。12/4に協会から県へ報告。対象人数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
     </item>
   </channel>
 </rss>

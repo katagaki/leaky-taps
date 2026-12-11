@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>IID (Response and Media Innovation news sites) (38,765 records)</title>
+      <link>https://response.jp/pages/info/notice.html</link>
+      <guid isPermaLink="false">2026-12-11/イード（自動車ニュースサイト「レスポンス」・メディア業界ニュース「Media Innovation」）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 38,765&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>Nogi Town, Tochigi (My Number card appointment and online application systems, via TKC / Arara) (174 records)</title>
       <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
@@ -798,14 +806,6 @@
       <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 357&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Okayama Prefecture (nurse training participants, via Okayama Nursing Association / manaable) (count undisclosed)</title>
-      <link>https://www.pref.okayama.lg.jp/site/presssystem/1069438.html</link>
-      <guid isPermaLink="false">2026-12-05/岡山県（看護職員向け研修の受講者／岡山県看護協会・manaable経由）</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
