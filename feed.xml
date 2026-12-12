@@ -176,6 +176,22 @@
       <description>12/11に自社サーバーの一部への不正アクセスを確認。登録会員の氏名・メールアドレス・電話番号・郵便番号が漏えいした可能性があり、範囲を調査中。カード情報は含まない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>はてな（はてなブログ）（最大1万8,835名（なりすまし確認128名））</title>
+      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
+      <guid isPermaLink="false">2026-12-11/はてな（はてなブログ）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>はてなブログの外部URL取得機能（ブログカード等）の脆弱性を悪用され、12/6 23:33頃〜12/8 1:37頃に内部サーバーから処理中の通信のセッション情報・接続元IPアドレス・アクセス先URLが読み取られた。128名のアカウントになりすまし利用（記事の改ざん等）、従業員アカウント経由で管理画面から92名の登録情報、検索DBから最大2,170名の下書き記事が読み出された。パスワード・カード番号は含まない&lt;br&gt;&lt;br&gt;件数：最大1万8,835名（なりすまし確認128名）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ジェイ・キャスト（社内サーバー）（586件程度（調査中））</title>
+      <link>https://www.j-cast.co.jp/2026/12/11000980.html</link>
+      <guid isPermaLink="false">2026-12-11/ジェイ・キャスト（社内サーバー）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>ランサムウェア</category>
+      <description>11/27に社内ネットワークと一部サーバーの障害を確認し、不正アクセスとランサムウェア感染が判明。12/10に個人情報を含む情報の外部漏えいを確認。J-CASTニュース等のメディアや会員管理システムは別環境で被害なし。Qilinが犯行声明&lt;br&gt;&lt;br&gt;件数：586件程度（調査中）&lt;br&gt;原因：ランサムウェア</description>
+    </item>
+    <item>
       <title>野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）（174件（メールアドレス））</title>
       <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
       <guid isPermaLink="false">2026-12-10/野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
@@ -440,6 +456,22 @@
       <description>業務委託先アクティバリューズのシステム「talkappi」の不備による不正アクセス（12/5確認）で、イベント・メルマガ応募・予約17,947件、アクティビティー・ツアー683件、ゴルフコンペ329件、ブライダル・チャペルイベント75件の氏名・住所・電話番号・メールアドレス・自由入力欄が漏えいした可能性。カード情報は保有していないが、入力欄に記載されたものは含まれうる&lt;br&gt;&lt;br&gt;件数：合計1万9,034件（申込件数）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクティバリューズ（talkappi）</description>
     </item>
     <item>
+      <title>東邦大学（問い合わせ・申込フォーム／スカラコミュニケーションズ経由）（最大5万件強）</title>
+      <link>https://www.toho-u.ac.jp/press/2026_index/20261210-M4.html</link>
+      <guid isPermaLink="false">2026-12-10/東邦大学（問い合わせ・申込フォーム／スカラコミュニケーションズ経由）</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>問い合わせ・申込の管理を委託するスカラコミュニケーションズのサーバーに12/4 3:28頃〜18:11頃不正アクセスがあり、イベント申込・アンケート・診療相談申込・資料請求などのフォーム登録情報が漏えいした可能性（12/4に同社から連絡）。大学のシステムへの不正アクセスは確認されていない&lt;br&gt;&lt;br&gt;件数：最大5万件強&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：スカラコミュニケーションズ</description>
+    </item>
+    <item>
+      <title>愛知県（看護職員向け研修／愛知県看護協会・manaable経由）（約3,800人）</title>
+      <link>https://www.pref.aichi.jp/press-release/kojinjouhou20261210.html</link>
+      <guid isPermaLink="false">2026-12-10/愛知県（看護職員向け研修／愛知県看護協会・manaable経由）</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>県が看護職員向け研修を委託する愛知県看護協会が使う研修管理システム「manaable」への不正アクセスで、2021年4月〜2026年12月に受講申込した研修申込者の氏名（ふりがな）・メールアドレス・電話番号・生年月日・性別・住所が漏えいした可能性（12/9に判明）。パスワード・決済情報は含まない&lt;br&gt;&lt;br&gt;件数：約3,800人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
+    </item>
+    <item>
       <title>宮城県（国保加入者向け健康増進アプリ「kencom」／DeSCヘルスケア経由）（調査中（県内登録者4,173人））</title>
       <link>https://news.yahoo.co.jp/articles/9c6a2924e3b5af5ef8f29128613d250ffc749e0c</link>
       <guid isPermaLink="false">2026-12-09/宮城県（国保加入者向け健康増進アプリ「kencom」／DeSCヘルスケア経由）</guid>
@@ -598,6 +630,14 @@
       <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>県が看護職員等向け研修を委託する三重県看護協会が使う研修管理システム「manaable」への不正アクセスで、研修受講者の氏名・メールアドレス・電話番号・生年月日・性別・住所が流出した可能性。人数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
+    </item>
+    <item>
+      <title>宮城県（看護職員向け研修／宮城県看護協会・manaable経由）（確認中）</title>
+      <link>https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html</link>
+      <guid isPermaLink="false">2026-12-09/宮城県（看護職員向け研修／宮城県看護協会・manaable経由）</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>県が看護職員向け研修事業等を委託する宮城県看護協会が使う研修プラットフォーム「manaable」への11/25〜27の不正アクセスで、研修申込者の氏名（ふりがな）・メールアドレス・電話番号・生年月日・性別・住所が漏えいした可能性。県委託事業の対象者数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
     </item>
     <item>
       <title>大阪教育大学（安否確認システムANPIC／アララ経由）（7,386件（メールアドレス））</title>
@@ -766,46 +806,6 @@
       <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>研修・セミナーの申込受付やアンケートに使う委託先スカラコミュニケーションズのシステムがサイバー攻撃を受け、顧客・社員・所属保険募集人の情報の一部に不正取得の痕跡。氏名・生年月日・性別・住所・電話番号・メールアドレス・社員コード等が漏えいしたおそれ。健康情報・カード・口座情報・マイナンバーは含まない。件数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：スカラコミュニケーションズ</description>
-    </item>
-    <item>
-      <title>三郷市（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）（1,057件（メールアドレス））</title>
-      <link>https://www.city.misato.lg.jp/soshiki/kikakuseisakubu/johoseisaku/johoinfo/13882.html</link>
-      <guid isPermaLink="false">2026-12-08/三郷市（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>TKCのマイナンバーカード交付予約システムとオンライン申請システムがメール送信に使うアララ「アララメッセージ」への不正アクセスで、利用者のメールアドレス1,057件が漏えい。氏名・住所・マイナンバー・申請内容・口座情報・メール本文は含まない&lt;br&gt;&lt;br&gt;件数：1,057件（メールアドレス）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アララ（アララメッセージ）</description>
-    </item>
-    <item>
-      <title>オロ（SaaS管理サービス「applog」（旧dxeco））（4万427件（利用者登録情報、132社）ほか）</title>
-      <link>https://www.release.tdnet.info/inbs/140120261207592698.pdf</link>
-      <guid isPermaLink="false">2026-12-07/オロ（SaaS管理サービス「applog」（旧dxeco））</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/6 5:53頃に第三者の不正アクセスを確認し、同日11:52にサービスを停止。12/4以降にデータベースから読み出され、12/6には不正使用されたアカウントで外部サービス連携情報が閲覧・窃取された。12/9の第2報で影響は261社（現利用109社・過去/トライアル152社）、利用者登録情報（氏名・メールアドレス・所属部署・役職・社員番号等）40,427件（132社）、外部サービス連携情報1,314件（91社、うち認証情報を含むもの495件）などの漏えいを確認。8社から連携先での不正アクセスの可能性の報告あり&lt;br&gt;&lt;br&gt;件数：4万427件（利用者登録情報、132社）ほか&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>トラストバンク（ふるさとチョイス／アクル経由）（非公表）</title>
-      <link>https://www.trustbank.co.jp/newsroom/news/news261207/</link>
-      <guid isPermaLink="false">2026-12-07/トラストバンク（ふるさとチョイス／アクル経由）</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>利用する外部サービスの提供元アクルの不正ログイン対策用データ分析システムが不正アクセスを受け、寄附者のアカウントID・IPアドレスが外部流出したおそれ。持ち出しの事実・痕跡は未確認だが否定できず「漏洩のおそれ」として対応。氏名・住所・電話番号・パスワード・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクル</description>
-    </item>
-    <item>
-      <title>大分県中小企業団体中央会ほか（経営指導員採用サイト／Studio経由）（非公表）</title>
-      <link>https://www.chuokai-oita.or.jp/2026/12/07/%E7%B5%8C%E5%96%B6%E6%8C%87%E5%B0%8E%E5%93%A1%E6%8E%A1%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%B8%AD%E5%A4%AE%E4%BC%9A/</link>
-      <guid isPermaLink="false">2026-12-07/大分県中小企業団体中央会ほか（経営指導員採用サイト／Studio経由）</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>大分県商工会連合会・大分県商工会議所連合会・大分県中小企業団体中央会の経営指導員採用試験実施委員会が運営する採用サイトで使うWebサイト作成ツールStudioのクラウド環境への不正アクセスにより、応募フォームから送信された氏名・メールアドレス・電話番号・住所・その他入力項目・添付ファイル名が取得可能な状態だった可能性。添付ファイルの中身は流出していないことを確認&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Studio（Webサイト制作プラットフォーム）</description>
-    </item>
-    <item>
-      <title>北海道教育委員会（教職員の期末・勤勉手当明細書）（中学校1校分（人数非公表））</title>
-      <link>https://news.yahoo.co.jp/articles/9552b51264dfd240c9ca1ccb578f54396266dc99</link>
-      <guid isPermaLink="false">2026-12-07/北海道教育委員会（教職員の期末・勤勉手当明細書）</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>12/3に道内公立小中学校の教職員向けに発送した期末・勤勉手当の明細書のうち、道東の中学校1校分の封筒を委託配送業者が運搬中に紛失。12/4夕方に「屋外でトラックの荷台を開けた際に風に飛ばされた」と連絡があり、12/7午後時点で見つかっていない&lt;br&gt;&lt;br&gt;件数：中学校1校分（人数非公表）&lt;br&gt;原因：紛失・盗難</description>
     </item>
   </channel>
 </rss>

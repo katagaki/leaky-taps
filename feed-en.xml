@@ -176,6 +176,22 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Hatena (Hatena Blog) (18,835 records)</title>
+      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
+      <guid isPermaLink="false">2026-12-11/はてな（はてなブログ）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 18,835&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>J-CAST (internal servers) (586 records)</title>
+      <link>https://www.j-cast.co.jp/2026/12/11000980.html</link>
+      <guid isPermaLink="false">2026-12-11/ジェイ・キャスト（社内サーバー）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Ransomware</category>
+      <description>Records affected: 586&lt;br&gt;Cause: Ransomware</description>
+    </item>
+    <item>
       <title>Nogi Town, Tochigi (My Number card appointment and online application systems, via TKC / Arara) (174 records)</title>
       <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
       <guid isPermaLink="false">2026-12-10/野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
@@ -440,6 +456,22 @@
       <description>Records affected: 19,034&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Toho University (inquiry and application forms, via Scala Communications) (50,000 records)</title>
+      <link>https://www.toho-u.ac.jp/press/2026_index/20261210-M4.html</link>
+      <guid isPermaLink="false">2026-12-10/東邦大学（問い合わせ・申込フォーム／スカラコミュニケーションズ経由）</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 50,000&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Aichi Prefecture (nurse training, via Aichi Nursing Association / manaable) (3,800 records)</title>
+      <link>https://www.pref.aichi.jp/press-release/kojinjouhou20261210.html</link>
+      <guid isPermaLink="false">2026-12-10/愛知県（看護職員向け研修／愛知県看護協会・manaable経由）</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 3,800&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Miyagi Prefecture (kencom health app for NHI members, via DeSC Healthcare) (count undisclosed)</title>
       <link>https://news.yahoo.co.jp/articles/9c6a2924e3b5af5ef8f29128613d250ffc749e0c</link>
       <guid isPermaLink="false">2026-12-09/宮城県（国保加入者向け健康増進アプリ「kencom」／DeSCヘルスケア経由）</guid>
@@ -595,6 +627,14 @@
       <title>Mie Prefecture (nurse training, via Mie Nursing Association / manaable) (count undisclosed)</title>
       <link>https://www.pref.mie.lg.jp/TOPICS/m0344000066.htm</link>
       <guid isPermaLink="false">2026-12-09/三重県（看護職員等向け研修／三重県看護協会・manaable経由）</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Miyagi Prefecture (nurse training, via Miyagi Nursing Association / manaable) (count undisclosed)</title>
+      <link>https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html</link>
+      <guid isPermaLink="false">2026-12-09/宮城県（看護職員向け研修／宮城県看護協会・manaable経由）</guid>
       <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
@@ -766,46 +806,6 @@
       <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Misato City, Saitama (My Number card appointment and online application systems, via TKC / Arara) (1,057 records)</title>
-      <link>https://www.city.misato.lg.jp/soshiki/kikakuseisakubu/johoseisaku/johoinfo/13882.html</link>
-      <guid isPermaLink="false">2026-12-08/三郷市（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,057&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Oro (SaaS management service applog, formerly dxeco) (40,427 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261207592698.pdf</link>
-      <guid isPermaLink="false">2026-12-07/オロ（SaaS管理サービス「applog」（旧dxeco））</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 40,427&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Trustbank (Furusato Choice, via Akuru) (count undisclosed)</title>
-      <link>https://www.trustbank.co.jp/newsroom/news/news261207/</link>
-      <guid isPermaLink="false">2026-12-07/トラストバンク（ふるさとチョイス／アクル経由）</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Oita Federation of Small Business Associations et al. (management advisor recruitment site, via Studio) (count undisclosed)</title>
-      <link>https://www.chuokai-oita.or.jp/2026/12/07/%E7%B5%8C%E5%96%B6%E6%8C%87%E5%B0%8E%E5%93%A1%E6%8E%A1%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%B8%AD%E5%A4%AE%E4%BC%9A/</link>
-      <guid isPermaLink="false">2026-12-07/大分県中小企業団体中央会ほか（経営指導員採用サイト／Studio経由）</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Hokkaido Board of Education (teachers&apos; bonus pay statements) (count undisclosed)</title>
-      <link>https://news.yahoo.co.jp/articles/9552b51264dfd240c9ca1ccb578f54396266dc99</link>
-      <guid isPermaLink="false">2026-12-07/北海道教育委員会（教職員の期末・勤勉手当明細書）</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Loss / theft</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Loss / theft</description>
     </item>
   </channel>
 </rss>
