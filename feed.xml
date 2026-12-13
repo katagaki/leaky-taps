@@ -216,6 +216,22 @@
       <description>県が看護職員向け研修を委託する奈良県看護協会の受講者管理システム「manaable」への不正アクセスで、受講者の氏名・メールアドレス・電話番号・生年月日・住所などが外部に流出した可能性&lt;br&gt;&lt;br&gt;件数：約1,600人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
     </item>
     <item>
+      <title>アンダーカバー（UNDERCOVER ONLINE STORE／ビービーエフ経由）（非公表）</title>
+      <link>https://undercoverism.com/info/20261211</link>
+      <guid isPermaLink="false">2026-12-11/アンダーカバー（UNDERCOVER ONLINE STORE／ビービーエフ経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>オンラインストアの運営委託先ビービーエフのシステムで12/7、一部プログラムの脆弱性を突いた不正アクセスにより管理画面の認証情報が取得され、利用者のメールアドレス・氏名・住所・電話番号・生年月日・性別・職業・国・メルマガ配信希望の有無が外部に漏えい。パスワード・カード情報の漏えいは未確認。影響範囲は調査中&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ビービーエフ</description>
+    </item>
+    <item>
+      <title>勤次郎（勤次郎Enterprise・KSB for SaaSなどのクラウドサービス）（調査中（顧客情報の漏えいは未確認））</title>
+      <link>https://www.kinjiro-e.com/2026/12/news_202612112/</link>
+      <guid isPermaLink="false">2026-12-11/勤次郎（勤次郎Enterprise・KSB for SaaSなどのクラウドサービス）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/10に運営するサービス環境で不審な通信を検知し、第三者による不正アクセスの痕跡を確認。同日20:50から勤怠管理の勤次郎Enterpriseクラウド・KSB for SaaSを順次停止し、12/12の第2報で勤次郎Lite/Smartクラウドを含め全体を停止。影響範囲は調査中で、現時点で顧客情報の漏えいや二次被害は確認されていない。Universal勤次郎クラウドは対象外&lt;br&gt;&lt;br&gt;件数：調査中（顧客情報の漏えいは未確認）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）（174件（メールアドレス））</title>
       <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
       <guid isPermaLink="false">2026-12-10/野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
@@ -790,22 +806,6 @@
       <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>健康管理支援アプリ「kencom」が不正アクセスを受け、その機能を使う県の「ふくしま健民アプリ」が利用できない状態に。kencom内の一部情報が抜き取られたとして、県が影響を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：DeSCヘルスケア（kencom）</description>
-    </item>
-    <item>
-      <title>オーケーエム（コーポレートサイトの問い合わせフォーム／インフォネット経由）（560件）</title>
-      <link>https://www.okm-net.jp/news/当社コーポレートサイトへの不正アクセス及び個人情報漏えいに関するお知らせとお詫び.pdf</link>
-      <guid isPermaLink="false">2026-12-08/オーケーエム（コーポレートサイトの問い合わせフォーム／インフォネット経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>コーポレートサイトの管理・運用委託先インフォネットのCMSが不正アクセスを受け、2025/9/11〜2026/11/21に問い合わせフォームから送信された会社名・氏名・住所・メールアドレス・電話番号・問い合わせ内容の一部が外部に取得された。問い合わせフォームは停止中&lt;br&gt;&lt;br&gt;件数：560件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：インフォネット（CMS「infoCMS」／インフォネットグループ子会社）</description>
-    </item>
-    <item>
-      <title>和歌山県（看護職員向け研修／和歌山県看護協会・manaable経由）（約8,000件（約5,000件＋約3,000件））</title>
-      <link>https://news.wbs.co.jp/222327</link>
-      <guid isPermaLink="false">2026-12-08/和歌山県（看護職員向け研修／和歌山県看護協会・manaable経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>県が看護職員向け研修を委託する和歌山県看護協会が使う研修管理システム「manaable」への11/25〜27の不正アクセスで、研修受講者の氏名・住所・メールアドレス・電話番号・生年月日・性別などが漏えいした可能性（一部は氏名のみ）。12/4に協会から県へ報告&lt;br&gt;&lt;br&gt;件数：約8,000件（約5,000件＋約3,000件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
     </item>
   </channel>
 </rss>
