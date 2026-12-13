@@ -192,6 +192,30 @@
       <description>11/27に社内ネットワークと一部サーバーの障害を確認し、不正アクセスとランサムウェア感染が判明。12/10に個人情報を含む情報の外部漏えいを確認。J-CASTニュース等のメディアや会員管理システムは別環境で被害なし。Qilinが犯行声明&lt;br&gt;&lt;br&gt;件数：586件程度（調査中）&lt;br&gt;原因：ランサムウェア</description>
     </item>
     <item>
+      <title>Preferred Networks（一部システム／プリロカ・Preferred Computing Platform）（調査中）</title>
+      <link>https://www.preferred.jp/ja/news/pr20261211</link>
+      <guid isPermaLink="false">2026-12-11/Preferred Networks（一部システム／プリロカ・Preferred Computing Platform）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/11に運用する一部システムへの第三者による不正アクセスと、一部の情報の漏洩を確認。対象システムを隔離し、AIローカライズ「プリロカ」とクラウド「Preferred Computing Platform」を緊急メンテナンスで停止。影響範囲は調査中で、関係する顧客・取引先に個別に説明&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>仙台市（看護職員向け研修／宮城県看護協会・manaable経由）（約4,000件（延べ申込件数））</title>
+      <link>https://www.city.sendai.jp/kenkosesaku-zoshin/kisyahappyo/20261211.html</link>
+      <guid isPermaLink="false">2026-12-11/仙台市（看護職員向け研修／宮城県看護協会・manaable経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>市が看護職員向け研修を委託する宮城県看護協会が使う研修プラットフォーム「manaable」への11/25〜27の不正アクセスで、令和4〜8年度の研修申込約4,000件（同一人物の複数回申込を含む）の氏名（ふりがな）・メールアドレス・電話番号・生年月日・性別・住所が漏えいした可能性。12/9に協会から報告&lt;br&gt;&lt;br&gt;件数：約4,000件（延べ申込件数）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
+    </item>
+    <item>
+      <title>奈良県（看護職員向け研修／奈良県看護協会・manaable経由）（約1,600人）</title>
+      <link>https://www.pref.nara.jp/n082/press/p006026.html</link>
+      <guid isPermaLink="false">2026-12-11/奈良県（看護職員向け研修／奈良県看護協会・manaable経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>県が看護職員向け研修を委託する奈良県看護協会の受講者管理システム「manaable」への不正アクセスで、受講者の氏名・メールアドレス・電話番号・生年月日・住所などが外部に流出した可能性&lt;br&gt;&lt;br&gt;件数：約1,600人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
+    </item>
+    <item>
       <title>野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）（174件（メールアドレス））</title>
       <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
       <guid isPermaLink="false">2026-12-10/野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
@@ -640,6 +664,14 @@
       <description>県が看護職員向け研修事業等を委託する宮城県看護協会が使う研修プラットフォーム「manaable」への11/25〜27の不正アクセスで、研修申込者の氏名（ふりがな）・メールアドレス・電話番号・生年月日・性別・住所が漏えいした可能性。県委託事業の対象者数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
     </item>
     <item>
+      <title>日本コントラクトブリッジ連盟（Webサイトの入力フォーム／委託先CMS経由）（11,107件）</title>
+      <link>https://jcbl.sakura.ne.jp/jcbl/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf</link>
+      <guid isPermaLink="false">2026-12-09/日本コントラクトブリッジ連盟（Webサイトの入力フォーム／委託先CMS経由）</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>Webサイトの運用・管理委託先が提供するCMSの脆弱性を悪用した不正アクセスで、2012/2/3〜2026/11/21に競技会エントリー・商品購入等の入力フォームから送信された氏名・住所・電話番号・メールアドレス・問い合わせ内容等が漏えい。会員データベース・決済情報は含まない&lt;br&gt;&lt;br&gt;件数：11,107件&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
       <title>大阪教育大学（安否確認システムANPIC／アララ経由）（7,386件（メールアドレス））</title>
       <link>https://www.osaka-kyoiku.ac.jp/news/detail.html?itemid=9907&amp;dispmid=5662</link>
       <guid isPermaLink="false">2026-12-08/大阪教育大学（安否確認システムANPIC／アララ経由）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
       <category>フィッシング・乗っ取り</category>
       <description>中高年向け求人サイトでパスワードリスト攻撃による不正ログインを11/25に検知。会員47人の氏名・年齢・性別・住所・電話番号・メールアドレスなどログイン後に閲覧できる情報が第三者に閲覧された可能性。12/8に全会員のパスワードをリセット&lt;br&gt;&lt;br&gt;件数：47人&lt;br&gt;原因：フィッシング・乗っ取り</description>
-    </item>
-    <item>
-      <title>日本直販（業務用データ保管端末）（約1万8,000名（うち氏名・注文情報等25名））</title>
-      <link>https://corporate.666-666.jp/news/20261208_notice/</link>
-      <guid isPermaLink="false">2026-12-08/日本直販（業務用データ保管端末）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>11/28に従業員が業務で使うデータ保管用端末への不正アクセスを確認。約1万8,000名の会員コード・メールアドレス・カタログ送付可否と、25名の氏名・住所・電話番号・注文内容等が漏えいした恐れ。パスワード・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：約1万8,000名（うち氏名・注文情報等25名）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ロクシタンジャポン（定期お届け便／Ordergroove経由）（確認中）</title>
-      <link>https://jp.loccitane.com/announcement-news-261208.html</link>
-      <guid isPermaLink="false">2026-12-08/ロクシタンジャポン（定期お届け便／Ordergroove経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>公式通販の定期お届け便の運営に使う外部サービス提供会社Ordergrooveへの第三者の不正アクセスで、定期便を利用したことのある一部顧客の情報（氏名・メールアドレス・注文情報など）が閲覧・取得されたことを確認。対象人数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Ordergroove</description>
-    </item>
-    <item>
-      <title>セコム・セコムホームサービス（家事サポートサービス／ベアーズ経由）（360件）</title>
-      <link>https://www.secom.co.jp/news/20261208.html</link>
-      <guid isPermaLink="false">2026-12-08/セコム・セコムホームサービス（家事サポートサービス／ベアーズ経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>家事サポートサービスの委託先ベアーズの基幹システムへの不正アクセスで、利用者の氏名・住所・電話番号・メールアドレス計360件（項目重複あり）が漏えい。セコム顧客分の口座情報・鍵管理情報は対象外。セコムグループのシステムへの不正アクセスは確認されていない&lt;br&gt;&lt;br&gt;件数：360件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ベアーズ</description>
-    </item>
-    <item>
-      <title>メットライフ生命（研修・セミナー申込等／スカラコミュニケーションズ「i-entry」経由）（確認中）</title>
-      <link>https://www.metlife.co.jp/content/dam/metlifecom/jp/corp/pdf/about/press/2026/261208.pdf</link>
-      <guid isPermaLink="false">2026-12-08/メットライフ生命（研修・セミナー申込等／スカラコミュニケーションズ「i-entry」経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>研修・セミナーの申込受付やアンケートに使う委託先スカラコミュニケーションズのシステムがサイバー攻撃を受け、顧客・社員・所属保険募集人の情報の一部に不正取得の痕跡。氏名・生年月日・性別・住所・電話番号・メールアドレス・社員コード等が漏えいしたおそれ。健康情報・カード・口座情報・マイナンバーは含まない。件数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：スカラコミュニケーションズ</description>
     </item>
   </channel>
 </rss>

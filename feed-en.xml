@@ -192,6 +192,30 @@
       <description>Records affected: 586&lt;br&gt;Cause: Ransomware</description>
     </item>
     <item>
+      <title>Preferred Networks (some systems; PreLoca and Preferred Computing Platform) (count undisclosed)</title>
+      <link>https://www.preferred.jp/ja/news/pr20261211</link>
+      <guid isPermaLink="false">2026-12-11/Preferred Networks（一部システム／プリロカ・Preferred Computing Platform）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Sendai City (nurse training, via Miyagi Nursing Association / manaable) (4,000 records)</title>
+      <link>https://www.city.sendai.jp/kenkosesaku-zoshin/kisyahappyo/20261211.html</link>
+      <guid isPermaLink="false">2026-12-11/仙台市（看護職員向け研修／宮城県看護協会・manaable経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 4,000&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Nara Prefecture (nurse training, via Nara Nursing Association / manaable) (1,600 records)</title>
+      <link>https://www.pref.nara.jp/n082/press/p006026.html</link>
+      <guid isPermaLink="false">2026-12-11/奈良県（看護職員向け研修／奈良県看護協会・manaable経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 1,600&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Nogi Town, Tochigi (My Number card appointment and online application systems, via TKC / Arara) (174 records)</title>
       <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
       <guid isPermaLink="false">2026-12-10/野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
@@ -640,6 +664,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Japan Contract Bridge League (website forms, via contractor CMS) (11,107 records)</title>
+      <link>https://jcbl.sakura.ne.jp/jcbl/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf</link>
+      <guid isPermaLink="false">2026-12-09/日本コントラクトブリッジ連盟（Webサイトの入力フォーム／委託先CMS経由）</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 11,107&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Osaka Kyoiku University (ANPIC safety-confirmation system, via Arara) (7,386 records)</title>
       <link>https://www.osaka-kyoiku.ac.jp/news/detail.html?itemid=9907&amp;dispmid=5662</link>
       <guid isPermaLink="false">2026-12-08/大阪教育大学（安否確認システムANPIC／アララ経由）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
       <category>Phishing / account takeover</category>
       <description>Records affected: 47&lt;br&gt;Cause: Phishing / account takeover</description>
-    </item>
-    <item>
-      <title>Nihon Chokuhan (business data storage terminal) (18,000 records)</title>
-      <link>https://corporate.666-666.jp/news/20261208_notice/</link>
-      <guid isPermaLink="false">2026-12-08/日本直販（業務用データ保管端末）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 18,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>L&apos;Occitane Japon (subscription delivery, via Ordergroove) (count undisclosed)</title>
-      <link>https://jp.loccitane.com/announcement-news-261208.html</link>
-      <guid isPermaLink="false">2026-12-08/ロクシタンジャポン（定期お届け便／Ordergroove経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>SECOM / SECOM Home Service (housekeeping support, via Bears) (360 records)</title>
-      <link>https://www.secom.co.jp/news/20261208.html</link>
-      <guid isPermaLink="false">2026-12-08/セコム・セコムホームサービス（家事サポートサービス／ベアーズ経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 360&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>MetLife Japan (training/seminar sign-ups and surveys, via Scala Communications i-entry) (count undisclosed)</title>
-      <link>https://www.metlife.co.jp/content/dam/metlifecom/jp/corp/pdf/about/press/2026/261208.pdf</link>
-      <guid isPermaLink="false">2026-12-08/メットライフ生命（研修・セミナー申込等／スカラコミュニケーションズ「i-entry」経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
