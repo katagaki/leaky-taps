@@ -114,35 +114,56 @@ renderer.setClearColor(0x000000);
 host.appendChild(renderer.domElement);
 
 const scene = new THREE.Scene();
-scene.fog = new THREE.Fog(0x000000, 40, 80);
-const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 200);
+scene.fog = new THREE.Fog(0x000000, 120, 280);
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 1200);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 controls.screenSpacePanning = false;
 controls.maxPolarAngle = 1.25;
 controls.minDistance = 2;
-controls.maxDistance = 70;
+controls.maxDistance = 520;
 
 scene.add(new THREE.HemisphereLight(0xffffff, 0x202020, 1.6));
 const sun = new THREE.DirectionalLight(0xffffff, 1.4);
 sun.position.set(-6, 12, 8);
 scene.add(sun);
 
-// Graticule every 5°.
+// World background land (excluding Japan) plus country outlines.
 {
-  const pts = [];
-  for (let lon = 120; lon <= 150; lon += 5) { const [x0, z0] = project(lon, 22); const [x1, z1] = project(lon, 47); pts.push(x0, -0.01, z0, x1, -0.01, z1); }
-  for (let lat = 25; lat <= 45; lat += 5) { const [x0, z0] = project(120, lat); const [x1, z1] = project(150, lat); pts.push(x0, -0.01, z0, x1, -0.01, z1); }
-  const g = new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute(pts, 3));
-  scene.add(new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: 0x1c1c1c })));
+  const toVecs = (ring) => { const v = []; for (let i = 0; i < ring.length; i += 2) { const [x, z] = project(ring[i], ring[i + 1]); v.push(new THREE.Vector2(x, -z)); } return v; };
+  const wSlab = SLAB * 0.5;
+  const geoms = [];
+  const line = [];
+  WORLD.forEach(([outer, ...holes]) => {
+    const shape = new THREE.Shape(toVecs(outer));
+    holes.forEach((h) => shape.holes.push(new THREE.Path(toVecs(h))));
+    geoms.push(new THREE.ExtrudeGeometry(shape, { depth: wSlab, bevelEnabled: false }));
+    [outer, ...holes].forEach((ring) => {
+      for (let i = 0; i < ring.length; i += 2) {
+        const j = (i + 2) % ring.length;
+        const [ax, az] = project(ring[i], ring[i + 1]);
+        const [bx, bz] = project(ring[j], ring[j + 1]);
+        line.push(ax, wSlab + 0.002, az, bx, wSlab + 0.002, bz);
+      }
+    });
+  });
+  const worldLand = new THREE.Mesh(mergeGeometries(geoms), new THREE.MeshLambertMaterial({ color: 0x151515 }));
+  worldLand.rotation.x = -Math.PI / 2;
+  scene.add(worldLand);
+  const wg = new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute(line, 3));
+  scene.add(new THREE.LineSegments(wg, new THREE.LineBasicMaterial({ color: 0x2c2c2c })));
 }
 
 // Prefectures: one merged extruded slab plus outlines.
+const mainLandPts = [];
 {
   const toVecs = (ring) => { const v = []; for (let i = 0; i < ring.length; i += 2) { const [x, z] = project(ring[i], ring[i + 1]); v.push(new THREE.Vector2(x, -z)); } return v; };
   const geoms = [];
   const line = [];
   JAPAN.forEach((pref) => pref.p.forEach(([outer, ...holes]) => {
+    for (let i = 0; i < outer.length; i += 2) {
+      if (outer[i + 1] >= 30.5 && outer[i] <= 146) mainLandPts.push(project(outer[i], outer[i + 1]));
+    }
     const shape = new THREE.Shape(toVecs(outer));
     holes.forEach((h) => shape.holes.push(new THREE.Path(toVecs(h))));
     geoms.push(new THREE.ExtrudeGeometry(shape, { depth: SLAB, bevelEnabled: false }));
@@ -163,14 +184,25 @@ scene.add(sun);
 }
 
 // Columns: one instance per leak, in date order, so `count` reveals them chronologically.
-const colGeom = new THREE.CylinderGeometry(1, 1, 1, 12).translate(0, 0.5, 0);
-const columns = new THREE.InstancedMesh(colGeom, new THREE.MeshLambertMaterial({ color: 0xffffff }), placed.length);
+const colGeom = new THREE.CylinderGeometry(1, 1, 1, 20).translate(0, 0.5, 0);
+const colUniforms = { uFlat: { value: flat } };
+const colMat = new THREE.MeshLambertMaterial({ color: 0xffffff });
+colMat.onBeforeCompile = (shader) => {
+  shader.uniforms.uFlat = colUniforms.uFlat;
+  shader.vertexShader = shader.vertexShader
+    .replace("#include <common>", "#include <common>\nvarying float vRadial;")
+    .replace("#include <begin_vertex>", "#include <begin_vertex>\nvRadial = length(position.xz);");
+  shader.fragmentShader = shader.fragmentShader
+    .replace("#include <common>", "#include <common>\nuniform float uFlat;\nvarying float vRadial;")
+    .replace("#include <color_fragment>", "#include <color_fragment>\ndiffuseColor.rgb *= mix(1.0, 0.38, smoothstep(0.76, 0.96, vRadial) * uFlat);");
+};
+const columns = new THREE.InstancedMesh(colGeom, colMat, placed.length);
 columns.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
 columns.count = 0;
 scene.add(columns);
 
-const C_FRESH = new THREE.Color(0xff2e3a), C_OLD = new THREE.Color(0x861219);
-const C_UNK_FRESH = new THREE.Color(0xc6c6c6), C_UNK_OLD = new THREE.Color(0x6f6f6f);
+const C_FRESH = new THREE.Color(0xff3340), C_OLD = new THREE.Color(0x6d1218);
+const C_UNK_FRESH = new THREE.Color(0xd6d6d6), C_UNK_OLD = new THREE.Color(0x5c5c5c);
 const tmpC = new THREE.Color(), tmpM = new THREE.Matrix4();
 
 // Ripples on arrival, driven by wall-clock time so they read at any playback speed.
@@ -194,6 +226,7 @@ function ripple(r) {
 // Arcs from each vendor/platform to the organisations its incident reached.
 const ARC_N = 48;
 const PULSE_SPEED = 2.5; // scene units per second
+const C_ARC = new THREE.Color(0xe87b82), C_ARC_LIT = new THREE.Color(0xffd7d9);
 const arcs = [];
 groupList.forEach((g) => g.members.forEach((r) => {
   const a = new THREE.Vector3(g.x, SLAB, g.z), b = new THREE.Vector3(r.x, SLAB, r.z);
@@ -201,7 +234,7 @@ groupList.forEach((g) => g.members.forEach((r) => {
   mid.y = SLAB + 0.35 + a.distanceTo(b) * 0.35;
   const curve = new THREE.QuadraticBezierCurve3(a, mid, b);
   const geom = new THREE.BufferGeometry().setFromPoints(curve.getPoints(ARC_N));
-  const line = new THREE.Line(geom, new THREE.LineBasicMaterial({ color: 0xffb3b8, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
+  const line = new THREE.Line(geom, new THREE.LineBasicMaterial({ color: C_ARC, transparent: true, opacity: 0, depthWrite: false }));
   line.visible = false;
   scene.add(line);
   // Pulses travel at a steady speed, so longer arcs take longer to cross.
@@ -222,15 +255,15 @@ const dotTex = (() => {
   return new THREE.CanvasTexture(c);
 })();
 const pulsePos = new Float32Array(Math.max(1, arcs.length) * 3);
-// Additive blending, so a black vertex colour makes a pulse invisible.
-const pulseCol = new Float32Array(Math.max(1, arcs.length) * 3);
+const pulseCol = new Float32Array(Math.max(1, arcs.length) * 4);
 const pulses = new THREE.Points(
   new THREE.BufferGeometry()
     .setAttribute("position", new THREE.BufferAttribute(pulsePos, 3))
-    .setAttribute("color", new THREE.BufferAttribute(pulseCol, 3)),
-  new THREE.PointsMaterial({ map: dotTex, size: 10, sizeAttenuation: false, vertexColors: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }),
+    .setAttribute("color", new THREE.BufferAttribute(pulseCol, 4)),
+  new THREE.PointsMaterial({ map: dotTex, size: 8, sizeAttenuation: false, vertexColors: true, transparent: true, depthWrite: false }),
 );
 pulses.frustumCulled = false;
+pulses.renderOrder = 3;
 scene.add(pulses);
 
 // Vendors that appear only as a source (no leak entry of their own) get a floating diamond.
@@ -263,27 +296,51 @@ function frame() {
 }
 function topPose() {
   const aspect = frame();
-  const halfH = 10.5, halfW = 9;
+  const halfH = 8.2, halfW = 7.8;
   const t = Math.tan((camera.fov * Math.PI) / 360);
-  const dist = Math.min(68, Math.max(halfH / t, halfW / (t * aspect)));
+  const dist = Math.min(76, Math.max(halfH / t, halfW / (t * aspect)));
   // A sliver of southward offset keeps OrbitControls' azimuth pointing north-up.
-  return { tgt: new THREE.Vector3(0.4, 0, 0.8), off: new THREE.Vector3(0, dist, 0.001) };
+  return { tgt: new THREE.Vector3(0.65, 0, -2.55), off: new THREE.Vector3(0, dist, 0.001) };
 }
 function homePose() {
   if (mode === "2d") return topPose();
   const aspect = frame();
   // Wide screens look from the south-east so the archipelago runs across the frame.
   const az = aspect > 1.1 ? 0.7 : 0.15;
-  const halfW = aspect > 1.1 ? 9.5 : 7.5;
-  const hfov = 2 * Math.atan(Math.tan((camera.fov * Math.PI) / 360) * aspect);
-  const dist = Math.min(68, Math.max(halfW / Math.tan(hfov / 2), aspect > 1.1 ? 0 : 30));
   const polar = 0.85;
-  const tgt = new THREE.Vector3(aspect > 1.1 ? 0 : -0.5, 0, aspect > 1.1 ? 0.6 : 1);
-  const off = new THREE.Vector3(
-    dist * Math.sin(polar) * Math.sin(az),
-    dist * Math.cos(polar),
-    dist * Math.sin(polar) * Math.cos(az),
-  );
+  const dir = [Math.sin(polar) * Math.sin(az), Math.cos(polar), Math.sin(polar) * Math.cos(az)];
+  const right = [Math.cos(az), 0, -Math.sin(az)];
+  const up = [
+    dir[1] * right[2] - dir[2] * right[1],
+    dir[2] * right[0] - dir[0] * right[2],
+    dir[0] * right[1] - dir[1] * right[0],
+  ];
+  let minR = Infinity, maxR = -Infinity, minU = Infinity, maxU = -Infinity;
+  for (let i = 0; i < mainLandPts.length; i++) {
+    const [x, z] = mainLandPts[i];
+    const r = x * right[0] + z * right[2];
+    const u = x * up[0] + z * up[2];
+    if (r < minR) minR = r; if (r > maxR) maxR = r;
+    if (u < minU) minU = u; if (u > maxU) maxU = u;
+  }
+  const cr = (minR + maxR) / 2, cu = (minU + maxU) / 2;
+  const det = right[0] * up[2] - right[2] * up[0];
+  const tx = (cr * up[2] - right[2] * cu) / det;
+  const tz = (right[0] * cu - cr * up[0]) / det;
+  const t = Math.tan((camera.fov * Math.PI) / 360);
+  let dist = 0;
+  for (let i = 0; i < mainLandPts.length; i++) {
+    const dx = mainLandPts[i][0] - tx, dz = mainLandPts[i][1] - tz;
+    for (let y = 0; y <= 2.2; y += 2.2) {
+      const r = Math.abs(dx * right[0] + dz * right[2]);
+      const u = Math.abs(dx * up[0] + y * up[1] + dz * up[2]);
+      const d = dx * dir[0] + y * dir[1] + dz * dir[2];
+      dist = Math.max(dist, d + (u / t) * 1.06, d + (r / (t * aspect)) * 1.06);
+    }
+  }
+  dist = Math.min(90, dist);
+  const tgt = new THREE.Vector3(tx, 0, tz);
+  const off = new THREE.Vector3(dist * dir[0], dist * dir[1], dist * dir[2]);
   return { tgt, off };
 }
 // Target and viewing offset are interpolated separately, so the camera swings round
@@ -324,8 +381,8 @@ function applyControls() {
   controls.mouseButtons.LEFT = is2d ? THREE.MOUSE.PAN : THREE.MOUSE.ROTATE;
   controls.touches.ONE = is2d ? THREE.TOUCH.PAN : THREE.TOUCH.ROTATE;
   // From overhead the whole country sits beyond the fog's near plane.
-  scene.fog.near = is2d ? 200 : 40;
-  scene.fog.far = is2d ? 300 : 80;
+  scene.fog.near = is2d ? 2000 : 120;
+  scene.fog.far = is2d ? 3000 : 280;
   $("#map-hint").textContent = MODES[mode];
   document.querySelectorAll(".switcher [data-mode]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
 }
@@ -551,7 +608,7 @@ groupsEl.addEventListener("click", (e) => {
 // Growth, arc drawing and highlight fades run on wall-clock time so they read the same at any playback speed.
 const GROW_MS = 450, ARC_MS = 700, FADE_SEC = 0.09;
 const COL_W = 0.035;
-const C_HUB = new THREE.Color(0xffd7d9), C_HUB_DIM = new THREE.Color(0x3a2a2b);
+const C_HUB = new THREE.Color(0xffd7d9), C_HUB_OLD = new THREE.Color(0x9e6368), C_HUB_DIM = new THREE.Color(0x3a2a2b);
 const inFocus = (r) => focus && ((r.group && focus.has(r.group)) || (r.hubOf && focus.has(r.hubOf)));
 const dimTarget = (r) => (focus && !inFocus(r) ? 1 : 0);
 const clamp01 = (x) => Math.min(1, Math.max(0, x));
@@ -581,16 +638,27 @@ function tick(now) {
   state.prevCount = count;
 
   flat += ((mode === "2d" ? 1 : 0) - flat) * (reduceMotion ? 1 : 1 - Math.exp(-dt / 0.15));
+  colUniforms.uFlat.value = flat;
   for (let i = 0; i < count; i++) {
     const r = placed[i];
     const age = t - r.day;
     const grow = easeOutBack(Math.min(1, (now - r.born) / GROW_MS));
-    const w = COL_W + (r.rad * Math.max(0, grow) - COL_W) * flat;
-    tmpM.makeScale(w, r.h * grow * (1 - flat) + 0.006 * flat, w).setPosition(r.x, SLAB, r.z);
-    columns.setMatrixAt(i, tmpM);
     const fade = clamp01((age - RECENT_DAYS) / 30);
-    if (r.n == null) tmpC.copy(C_UNK_FRESH).lerp(C_UNK_OLD, fade);
-    else tmpC.copy(C_FRESH).lerp(C_OLD, fade);
+    const focused = !!inFocus(r);
+    const shrink = 1 - 0.14 * fade * flat * (focused ? 0 : 1);
+    const w = COL_W + (r.rad * shrink * Math.max(0, grow) - COL_W) * flat;
+    const h = r.h * grow * (1 - flat) + 0.004 * flat;
+    const lift = flat * (
+      (focused ? 0.024 : 0) +
+      (1 - fade) * 0.012 +
+      (0.24 - Math.min(0.24, r.rad)) * 0.025 +
+      (i / placed.length) * 0.004
+    );
+    tmpM.makeScale(w, h, w).setPosition(r.x, SLAB + lift, r.z);
+    columns.setMatrixAt(i, tmpM);
+    const colorFade = focused ? fade * 0.35 : fade;
+    if (r.n == null) tmpC.copy(C_UNK_FRESH).lerp(C_UNK_OLD, colorFade);
+    else tmpC.copy(C_FRESH).lerp(C_OLD, colorFade);
     r.dim += (dimTarget(r) - r.dim) * smooth;
     tmpC.multiplyScalar(1 - 0.82 * r.dim);
     columns.setColorAt(i, tmpC);
@@ -600,6 +668,13 @@ function tick(now) {
   if (columns.instanceColor) columns.instanceColor.needsUpdate = true;
 
   // Arcs draw themselves from the vendor outwards as each affected leak is announced.
+  let activeArcs = 0;
+  if (state.links) {
+    for (let i = 0; i < arcs.length; i++) if (t >= arcs[i].r.day) activeArcs++;
+  }
+  const arcDensity = 1 / (1 + Math.max(0, activeArcs - 25) / 110);
+  const freshOp = 0.22 + 0.36 * arcDensity;
+  const oldOp = 0.025 + 0.175 * arcDensity;
   let np = 0;
   arcs.forEach((a) => {
     const age = t - a.r.day;
@@ -609,10 +684,14 @@ function tick(now) {
     const since = now - a.r.born;
     const prog = Math.min(1, since / ARC_MS);
     a.line.geometry.setDrawRange(0, Math.ceil(prog * (ARC_N + 1)));
-    const lit = focus && focus.has(a.g);
+    const lit = !!(focus && focus.has(a.g));
     const fade = clamp01((age - RECENT_DAYS) / 30);
-    a.op += ((focus ? (lit ? 0.95 : 0.03) : 0.55 - 0.35 * fade) - a.op) * smooth;
+    const litOp = Math.max(0.55, 0.92 - a.g.members.length * 0.0012);
+    const baseOp = (freshOp - (freshOp - oldOp) * fade) * (1 - 0.3 * flat * fade);
+    a.op += ((focus ? (lit ? litOp : 0.015) : baseOp) - a.op) * smooth;
     a.line.material.opacity = a.op;
+    a.line.material.color.copy(lit ? C_ARC_LIT : C_ARC);
+    a.line.renderOrder = lit ? 2 : (fade < 1 ? 1 : 0);
 
     a.glow += ((!reduceMotion && (lit || (!focus && age < RECENT_DAYS)) ? 1 : 0) - a.glow) * smooth;
     if (a.glow < 0.01) return;
@@ -626,19 +705,31 @@ function tick(now) {
     const p = a.curve.getPoint(pos);
     const b = env * a.glow;
     pulsePos.set([p.x, p.y, p.z], np * 3);
-    pulseCol.set([b, b, b], np * 3);
+    pulseCol.set([1, 0.88, 0.9, b], np * 4);
     np++;
   });
+  const pulseScale = Math.min(1, 0.4 + 24 / (np + 24));
+  if (pulseScale < 1) {
+    for (let i = 0; i < np; i++) pulseCol[i * 4 + 3] *= pulseScale;
+  }
   pulses.geometry.setDrawRange(0, np);
   pulses.geometry.attributes.position.needsUpdate = true;
   pulses.geometry.attributes.color.needsUpdate = true;
   hubMeshes.forEach((m) => {
     const g = m.userData.group;
     m.visible = state.links && t >= g.firstDay;
+    if (!m.visible) return;
     if (!reduceMotion) m.rotation.y = now / 1200;
-    m.userData.dim += ((focus && !focus.has(g) ? 1 : 0) - m.userData.dim) * smooth;
-    m.material.color.copy(C_HUB).lerp(C_HUB_DIM, m.userData.dim);
+    const lit = !!(focus && focus.has(g));
+    const hasRecent = g.members.some((r) => r.day <= t && t - r.day < RECENT_DAYS);
+    m.userData.dim += ((focus && !lit ? 1 : 0) - m.userData.dim) * smooth;
+    const base = lit || hasRecent ? C_HUB : C_HUB_OLD;
+    m.material.color.copy(base).lerp(C_HUB_DIM, m.userData.dim);
+    const s = lit ? 1.2 : hasRecent ? 1 : 0.75;
+    m.scale.setScalar(s);
   });
+
+  if (marker.visible) marker.position.y = SLAB + 0.006 + 0.046 * flat;
 
   const day = Math.floor(t);
   if (day !== state.lastDay) { state.lastDay = day; updateDay(day); }
@@ -648,12 +739,18 @@ function tick(now) {
     const p = (now - m.userData.t0) / 1400;
     if (p >= 1) { m.visible = false; return; }
     const s = m.userData.size * easeOut(p);
+    m.position.y = SLAB + 0.004 + 0.048 * flat;
     m.scale.set(s, 1, s);
     m.material.opacity = 0.9 * (1 - p);
   });
 
   stepFly(dt);
   controls.update();
+  if (mode === "3d") {
+    const camDist = camera.position.distanceTo(controls.target);
+    scene.fog.near = Math.max(70, camDist * 2.2);
+    scene.fog.far = Math.max(180, camDist * 4.8);
+  }
   renderer.render(scene, camera);
   requestAnimationFrame(tick);
 }
