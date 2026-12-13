@@ -496,6 +496,14 @@
       <description>県が看護職員向け研修を委託する愛知県看護協会が使う研修管理システム「manaable」への不正アクセスで、2021年4月〜2026年12月に受講申込した研修申込者の氏名（ふりがな）・メールアドレス・電話番号・生年月日・性別・住所が漏えいした可能性（12/9に判明）。パスワード・決済情報は含まない&lt;br&gt;&lt;br&gt;件数：約3,800人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
     </item>
     <item>
+      <title>常磐興産（スパリゾートハワイアンズ／アクティバリューズ「talkappi」経由）（合計1万150件（申込件数））</title>
+      <link>https://www.hawaiians.co.jp/news/4350/</link>
+      <guid isPermaLink="false">2026-12-10/常磐興産（スパリゾートハワイアンズ／アクティバリューズ「talkappi」経由）</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>予約・問い合わせ受付に使う外部システムの運営会社アクティバリューズで12/5に第三者による不正アクセスを確認。送迎バス予約申込10,144件・アクティビティー申込6件の氏名・住所・電話番号・メールアドレス・フォーム入力内容が漏えいした可能性。閲覧・取得の有無は調査中。カード情報は取得・保存していない&lt;br&gt;&lt;br&gt;件数：合計1万150件（申込件数）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクティバリューズ（talkappi）</description>
+    </item>
+    <item>
       <title>宮城県（国保加入者向け健康増進アプリ「kencom」／DeSCヘルスケア経由）（調査中（県内登録者4,173人））</title>
       <link>https://news.yahoo.co.jp/articles/9c6a2924e3b5af5ef8f29128613d250ffc749e0c</link>
       <guid isPermaLink="false">2026-12-09/宮城県（国保加入者向け健康増進アプリ「kencom」／DeSCヘルスケア経由）</guid>
@@ -798,14 +806,6 @@
       <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>県が看護職員向け研修を委託する和歌山県看護協会が使う研修管理システム「manaable」への11/25〜27の不正アクセスで、研修受講者の氏名・住所・メールアドレス・電話番号・生年月日・性別などが漏えいした可能性（一部は氏名のみ）。12/4に協会から県へ報告&lt;br&gt;&lt;br&gt;件数：約8,000件（約5,000件＋約3,000件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
-    </item>
-    <item>
-      <title>マイナビ（マイナビミドルシニア）（47人）</title>
-      <link>https://mynavi-ms.jp/informations/294</link>
-      <guid isPermaLink="false">2026-12-08/マイナビ（マイナビミドルシニア）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>フィッシング・乗っ取り</category>
-      <description>中高年向け求人サイトでパスワードリスト攻撃による不正ログインを11/25に検知。会員47人の氏名・年齢・性別・住所・電話番号・メールアドレスなどログイン後に閲覧できる情報が第三者に閲覧された可能性。12/8に全会員のパスワードをリセット&lt;br&gt;&lt;br&gt;件数：47人&lt;br&gt;原因：フィッシング・乗っ取り</description>
     </item>
   </channel>
 </rss>
