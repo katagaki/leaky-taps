@@ -16,6 +16,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Recruit (Jalan net / Jalan Rent-a-car) (4,559 records)</title>
+      <link>https://www.traicy.com/posts/20261214396374/</link>
+      <guid isPermaLink="false">2026-12-13/リクルート（じゃらんnet・じゃらんレンタカー）</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 4,559&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>The Chugoku Shimbun (Taru-Po members and event applicants, via eventos) (72,851 records)</title>
       <link>https://www.chugoku-np.co.jp/articles/-/938663</link>
       <guid isPermaLink="false">2026-12-12/中国新聞社（たるポ会員・イベント応募者／eventos経由）</guid>
@@ -256,6 +264,14 @@
       <description>Records affected: 7,005&lt;br&gt;Cause: Misconfiguration / human error</description>
     </item>
     <item>
+      <title>Rorze (Chinese subsidiary Rorze Createch) (count undisclosed)</title>
+      <link>https://www.rorze.com/news/2026/12/11/10971/</link>
+      <guid isPermaLink="false">2026-12-11/ローツェ（中国子会社RORZE CREATECH）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Ransomware</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
+    </item>
+    <item>
       <title>Nogi Town, Tochigi (My Number card appointment and online application systems, via TKC / Arara) (174 records)</title>
       <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
       <guid isPermaLink="false">2026-12-10/野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
@@ -272,12 +288,12 @@
       <description>Records affected: 2,625,279&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
-      <title>Cainz (CAINZ Reform website) (17,127 records)</title>
+      <title>Cainz (CAINZ Reform website and member management system) (405,262 records)</title>
       <link>https://www.cainz.co.jp/news/19269/</link>
-      <guid isPermaLink="false">2026-12-10/カインズ（リフォームサイト「CAINZ Reform」）</guid>
+      <guid isPermaLink="false">2026-12-10/カインズ（リフォームサイト「CAINZ Reform」・会員管理システム）</guid>
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
-      <description>Records affected: 17,127&lt;br&gt;Cause: Unauthorized access</description>
+      <description>Records affected: 405,262&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>for-it (afb affiliate service) (490,000 records)</title>
@@ -496,12 +512,12 @@
       <description>Records affected: 967&lt;br&gt;Cause: Phishing / account takeover</description>
     </item>
     <item>
-      <title>Ame Kaze Taiyo (Pocket Marche) (1,696 records)</title>
+      <title>Ame Kaze Taiyo (Pocket Marche) (393,450 records)</title>
       <link>https://ame-kaze-taiyo.jp/news/2026121022124596/</link>
       <guid isPermaLink="false">2026-12-10/雨風太陽（ポケットマルシェ）</guid>
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
-      <description>Records affected: 1,696&lt;br&gt;Cause: Unauthorized access</description>
+      <description>Records affected: 393,450&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Komehyo (KOMEHYO Auction system) (count undisclosed)</title>
@@ -566,6 +582,22 @@
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Bacchus (Ceres subsidiary, via logistics subcontractor Starks) (120 records)</title>
+      <link>https://ceres-inc.jp/news/detail/20261210-2/</link>
+      <guid isPermaLink="false">2026-12-10/バッカス（セレス子会社／物流再委託先スタークス経由）</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 120&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Funasho Shoji (business cloud service) (count undisclosed)</title>
+      <link>https://mediadogs.jp/2026/12/10/funasho-shoji-cloud-unauthorized-access/</link>
+      <guid isPermaLink="false">2026-12-10/船昌商事（業務用クラウドサービス）</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Phishing / account takeover</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Phishing / account takeover</description>
     </item>
     <item>
       <title>Miyagi Prefecture (kencom health app for NHI members, via DeSC Healthcare) (count undisclosed)</title>
@@ -774,38 +806,6 @@
       <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 845&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Staff Service Holdings (health-checkup booking, via Value HR) (1,386 records)</title>
-      <link>https://www.nikkei.com/article/DGXZQOUC0843Q0Y6A201C2000000/</link>
-      <guid isPermaLink="false">2026-12-08/スタッフサービス・ホールディングス（健診予約システム／バリューHR経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,386&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Parco Digital Marketing (PICTONA / SC Concierge) (139,377 records)</title>
-      <link>https://www.parco-digital.co.jp/detail/261208.html</link>
-      <guid isPermaLink="false">2026-12-08/パルコデジタルマーケティング（「PICTONA」「SCコンシェルジュ」）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 139,377&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Yamaichi Estate (rented server) (21,490 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261208593257.pdf</link>
-      <guid isPermaLink="false">2026-12-08/ヤマイチエステート（利用サーバー）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 21,490&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Hanamaki Onsen (shuttle bus, spa and cake orders, via ActiValues talkappi) (count undisclosed)</title>
-      <link>https://www.hanamakionsen.co.jp/news/851/</link>
-      <guid isPermaLink="false">2026-12-08/花巻温泉（送迎バス・エステ・ケーキの受付／アクティバリューズ「talkappi」経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
