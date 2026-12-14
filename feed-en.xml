@@ -6,7 +6,63 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Yodobashi Camera (external service integration system) (10,432,119 records)</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2164608.html</link>
+      <guid isPermaLink="false">2026-12-14/ヨドバシカメラ（外部サービス連携システム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 10,432,119&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>JustSystems (Just MyShop) (1,485,216 records)</title>
+      <link>https://www.justmyshop.com/top/info/info_2026121401.html</link>
+      <guid isPermaLink="false">2026-12-14/ジャストシステム（Just MyShop）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,485,216&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Libero (Shataku Rakutto NAVI employee portal) (4,558 records)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261214596253.pdf</link>
+      <guid isPermaLink="false">2026-12-14/リベロ（社宅ラクっとNAVI 従業員向けマイページ）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 4,558&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>JBCC (Qanat Universe data integration service) (count undisclosed)</title>
+      <link>https://www.jbcc.co.jp/news/2026/12/14/8674.html</link>
+      <guid isPermaLink="false">2026-12-14/JBCC（データ連携サービス「Qanat Universe」）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Manyo Club (booking forms at four Manyo-no-Yu spas, via Activalues) (3,132 records)</title>
+      <link>https://manyo.co.jp/onsen_news/oshirase-20261214-01/</link>
+      <guid isPermaLink="false">2026-12-14/万葉倶楽部（万葉の湯4施設の申込フォーム／アクティバリューズ経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 3,132&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Meijo University (certificate issuance, via NTT West) (count undisclosed)</title>
+      <link>https://www.meijo-u.ac.jp/news/detail_34113.html</link>
+      <guid isPermaLink="false">2026-12-14/名城大学（証明書発行サービス／NTT西日本経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Sapporo University (certificate issuance, via NTT West) (count undisclosed)</title>
+      <link>https://www.sapporo-u.ac.jp/news/su-news/2026/12145400.html</link>
+      <guid isPermaLink="false">2026-12-14/札幌大学（証明書発行サービス／NTT西日本経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
     <item>
       <title>Wantedly (Wantedly, Wantedly People and all other services) (count undisclosed)</title>
       <link>https://wantedlyinc.com/ja/news</link>
@@ -270,6 +326,14 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>Ransomware</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
+    </item>
+    <item>
+      <title>Starts Publishing (OZmall, December 2026 intrusion) (count undisclosed)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261214596050.pdf</link>
+      <guid isPermaLink="false">2026-12-11/スターツ出版（オズモール・2026年12月の不正アクセス）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Nogi Town, Tochigi (My Number card appointment and online application systems, via TKC / Arara) (174 records)</title>
@@ -742,70 +806,6 @@
       <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 2,997&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Chiba Prefecture (training applicants for projects run by Chiba Nursing Association, via manaable) (5,497 records)</title>
-      <link>https://www.pref.chiba.lg.jp/iryou/press/2026/mananaable.html</link>
-      <guid isPermaLink="false">2026-12-09/千葉県（看護協会委託事業の研修申込者／千葉県看護協会・manaable経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 5,497&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Mie Prefecture (nurse training, via Mie Nursing Association / manaable) (count undisclosed)</title>
-      <link>https://www.pref.mie.lg.jp/TOPICS/m0344000066.htm</link>
-      <guid isPermaLink="false">2026-12-09/三重県（看護職員等向け研修／三重県看護協会・manaable経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Miyagi Prefecture (nurse training, via Miyagi Nursing Association / manaable) (count undisclosed)</title>
-      <link>https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html</link>
-      <guid isPermaLink="false">2026-12-09/宮城県（看護職員向け研修／宮城県看護協会・manaable経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Japan Contract Bridge League (website forms, via contractor CMS) (11,107 records)</title>
-      <link>https://jcbl.sakura.ne.jp/jcbl/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf</link>
-      <guid isPermaLink="false">2026-12-09/日本コントラクトブリッジ連盟（Webサイトの入力フォーム／委託先CMS経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 11,107&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Osaka Kyoiku University (ANPIC safety-confirmation system, via Arara) (7,386 records)</title>
-      <link>https://www.osaka-kyoiku.ac.jp/news/detail.html?itemid=9907&amp;dispmid=5662</link>
-      <guid isPermaLink="false">2026-12-08/大阪教育大学（安否確認システムANPIC／アララ経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 7,386&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Niigata Prefecture (Heart Match Niigata matchmaking system) (6,529 records)</title>
-      <link>https://news.yahoo.co.jp/articles/83f89bdbdd103e82e0dfcc31a7955e182bd27230</link>
-      <guid isPermaLink="false">2026-12-08/新潟県（婚活マッチングシステム「ハートマッチにいがた」）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 6,529&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Himeji City (Himeji Welcard senior taxi subsidy, via Giftpad) (42,392 records)</title>
-      <link>https://www.kobe-np.co.jp/news/society/202612/0021116185.shtml</link>
-      <guid isPermaLink="false">2026-12-08/姫路市（高齢者交通優待助成「ひめじウェルカード」／ギフトパッド経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 42,392&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kagawa Nursing Association (training management system, via manaable) (845 records)</title>
-      <link>https://news.yahoo.co.jp/articles/493acd36df5597024075512a1e1c763f8e277fc1</link>
-      <guid isPermaLink="false">2026-12-08/香川県看護協会（研修管理システム「manaable」経由）</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 845&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
