@@ -96,6 +96,14 @@
       <description>Records affected: 772&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>I-NET (information systems for service stations) (count undisclosed)</title>
+      <link>https://www.inet.co.jp/news/2026/20261215.html</link>
+      <guid isPermaLink="false">2026-12-15/アイネット（サービスステーション向け情報系システム）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Yodobashi Camera (external service integration system) (10,432,119 records)</title>
       <link>https://www.watch.impress.co.jp/docs/news/2164608.html</link>
       <guid isPermaLink="false">2026-12-14/ヨドバシカメラ（外部サービス連携システム）</guid>
@@ -798,14 +806,6 @@
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 2,400&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Himaraya (EDISONE reservation system, via Beyond) (162,241 records)</title>
-      <link>https://www.hmry.jp/news/news-5275</link>
-      <guid isPermaLink="false">2026-12-10/ヒマラヤ（予約・問い合わせシステム「EDISONE」／ビヨンド経由）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 162,241&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>

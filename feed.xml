@@ -96,6 +96,14 @@
       <description>アプリの基盤を運営するフェリカポケットマーケティングから12/11に複数団体のアプリで不正なアカウント作成の一斉試行があったと報告を受け、新規登録を停止。12/13 19時すぎに不正アクセスで利用者1万6,187人のうち最大772人のニックネーム・生年月日・性別・郵便番号・メールアドレス・電話番号が第三者に閲覧された可能性を確認しアプリを停止&lt;br&gt;&lt;br&gt;件数：最大772人&lt;br&gt;原因：委託先・サプライチェーン</description>
     </item>
     <item>
+      <title>アイネット（サービスステーション向け情報系システム）（調査中（情報漏えいは未確認））</title>
+      <link>https://www.inet.co.jp/news/2026/20261215.html</link>
+      <guid isPermaLink="false">2026-12-15/アイネット（サービスステーション向け情報系システム）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>.NET Frameworkの脆弱性「NemesIIS」（CVE-2026-142748）とIISの脆弱性（CVE-2026-105519）を悪用され、ガソリンスタンドなどサービスステーション（SS）向け情報系システムの一部に不正アクセス。影響を受けた可能性のある顧客14社に個別連絡。現時点で情報漏えい等の被害は確認されておらず、影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中（情報漏えいは未確認）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>ヨドバシカメラ（外部サービス連携システム）（1,043万2,119件（メールアドレス））</title>
       <link>https://www.watch.impress.co.jp/docs/news/2164608.html</link>
       <guid isPermaLink="false">2026-12-14/ヨドバシカメラ（外部サービス連携システム）</guid>
@@ -798,14 +806,6 @@
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>保健医療介護部と生活福祉部が実施する看護研修などの研修・講習の受講者情報約2,400件が、11/25〜27の研修管理システム「manaable」への不正アクセスで漏えいした可能性&lt;br&gt;&lt;br&gt;件数：約2,400件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
-    </item>
-    <item>
-      <title>ヒマラヤ（予約・問い合わせシステム「EDISONE」／ビヨンド経由）（最大16万2,241件）</title>
-      <link>https://www.hmry.jp/news/news-5275</link>
-      <guid isPermaLink="false">2026-12-10/ヒマラヤ（予約・問い合わせシステム「EDISONE」／ビヨンド経由）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>ビヨンドが運用する予約システム「EDISONE」で12/4にアカウントロックを確認。12/4 3:13〜12/6 3:36の不正アクセスで、2026/4/1〜12/4に予約・問い合わせを登録した人の氏名・メールアドレス・電話番号・住所・生年月日・性別・予約や注文内容が閲覧・取得されたことを12/7に確認。KARTEの事案とは別&lt;br&gt;&lt;br&gt;件数：最大16万2,241件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ビヨンド（EDISONE）</description>
     </item>
   </channel>
 </rss>
