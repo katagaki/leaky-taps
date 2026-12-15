@@ -6,7 +6,23 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）（最大5,440件（予約代表者名を含む法人取引データ。ほかWeb請求データ最大677件））</title>
+      <link>https://www.netstars.co.jp/notification/20031/</link>
+      <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/8、システムのアクセス制御の不備を悪用した第三者の不正アクセスで、取引データが約50分間閲覧可能な状態となり外部に取得された可能性。予約代表者名・請求先名・請求先メールアドレス・備考欄の宿泊者名・携帯電話番号（1件）等が対象。決済履歴データ最大3,599件は個人情報を含まず、キャッシュレス決済「StarPay」は影響なし&lt;br&gt;&lt;br&gt;件数：最大5,440件（予約代表者名を含む法人取引データ。ほかWeb請求データ最大677件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>コーセー（オンラインカウンセリング「DECORTÉ Personal Beauty Concierge」）（5,752件（メールアドレス。ほか肌解析画像・肌解析結果））</title>
+      <link>https://koseholdings.co.jp/ja/kose/urgent/10373/</link>
+      <guid isPermaLink="false">2026-12-15/コーセー（オンラインカウンセリング「DECORTÉ Personal Beauty Concierge」）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/8夜に不正アクセスがあり、12/9に管理者のみが可能な操作が外部から行われていたことを検知しサービスを停止。認証制御の不備を突かれ、メールアドレス等の登録情報と肌解析画像・肌解析結果の漏えいを確認。12/10〜11に身に覚えのないパスワード再設定メールが送信された。パスワード・カード情報は漏えいなし&lt;br&gt;&lt;br&gt;件数：5,752件（メールアドレス。ほか肌解析画像・肌解析結果）&lt;br&gt;原因：不正アクセス</description>
+    </item>
     <item>
       <title>ヨドバシカメラ（外部サービス連携システム）（1,043万2,119件（メールアドレス））</title>
       <link>https://www.watch.impress.co.jp/docs/news/2164608.html</link>
@@ -62,6 +78,126 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>利用するNTT西日本の証明書発行サービスが第三者の不正アクセスを受けた可能性が判明し、サービスを停止。情報漏えいの有無はNTT西日本が調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
+    </item>
+    <item>
+      <title>ひとまいる（カクヤス ネットショッピング）（129万1,116アカウント）</title>
+      <link>https://www.hitomile.co.jp/topics/20261214_notice.html</link>
+      <guid isPermaLink="false">2026-12-14/ひとまいる（カクヤス ネットショッピング）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/11 20:40〜22:47、ECサイトの顧客情報管理システムのプログラムの不備を第三者に悪用され、氏名・生年月日・性別・住所・電話番号・メールアドレスが流出。7月の外部セキュリティテストでは見つからなかった不備。パスワード・カード情報・口座情報は漏えいなし&lt;br&gt;&lt;br&gt;件数：129万1,116アカウント&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ラコステ ジャパン（ラコステ公式オンラインストア）（2万6,701名（うちカード情報の一部1万9,612名））</title>
+      <link>https://www.lacoste.jp/important-annoucement</link>
+      <guid isPermaLink="false">2026-12-14/ラコステ ジャパン（ラコステ公式オンラインストア）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/8に第三者の不正アクセスで、2011/5〜2026/11の購入者の氏名・性別・生年月日・住所・電話番号・メールアドレス・会員ID・購入商品と、カードブランド・下4桁・名義人名が閲覧・取得されたことを確認。対象の約99%は2011〜2013年の注文。2025〜2026年の注文8件はセキュリティコードも漏えい&lt;br&gt;&lt;br&gt;件数：2万6,701名（うちカード情報の一部1万9,612名）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>デンサン（データ伝送業務・医療機関向けシステム）（34万8,329件（最大9万1,000人分の口座振替データ。ほか医療機関向けシステム2件））</title>
+      <link>https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/</link>
+      <guid isPermaLink="false">2026-12-14/デンサン（データ伝送業務・医療機関向けシステム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/11午前にサーバーの不審な動きを確認し、第三者の不正アクセスと判明。集金代行のデータ伝送業務の金融機関名・支店名・口座番号・口座名義（カナ）・振替金額等と、医療機関向けシステムの氏名・生年月日・住所・電話番号が持ち出された、またはそのおそれ。暗証番号・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：34万8,329件（最大9万1,000人分の口座振替データ。ほか医療機関向けシステム2件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>バローホールディングス（グループ従業員情報）（延べ14万536件）</title>
+      <link>https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf</link>
+      <guid isPermaLink="false">2026-12-14/バローホールディングス（グループ従業員情報）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>システム管理の委託先が不正アクセスを受けて管理者情報を窃取され、12/8に自社クラウド環境へ不正アクセス。在籍・退職従業員の氏名・住所・生年月日、2015年時点の在籍・退職者は電話番号・家族情報・給与情報・給与振込口座・雇用保険番号・健康保険番号・年金番号も漏えい。12/9に侵入経路を遮断&lt;br&gt;&lt;br&gt;件数：延べ14万536件&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>日本テレビ放送網（業務システム）（52人）</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/</link>
+      <guid isPermaLink="false">2026-12-14/日本テレビ放送網（業務システム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/9に一部業務システムへの不正アクセスを確認し、外部・関連システムから隔離。システム利用者52人のユーザー名やID等が漏えい。視聴者データは含まれず、放送への影響なし&lt;br&gt;&lt;br&gt;件数：52人&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>知多メディアスネットワーク（メディアスアプリ）（4件（調査継続中））</title>
+      <link>https://www.medias.co.jp/news/news0209556/</link>
+      <guid isPermaLink="false">2026-12-14/知多メディアスネットワーク（メディアスアプリ）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/13 3:39頃、アプリサーバーから設定情報を取得するシステムに不正アクセス。お客様番号・保有クーポン一覧等4件の漏えいと、うち1件で100ポイントの不正交換を確認。同日18時頃からアプリを停止&lt;br&gt;&lt;br&gt;件数：4件（調査継続中）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>日本損害保険協会（募集人・資格情報システム）（最大2万868件（損保18社のユーザー情報、報道）・募集人11名（閲覧の可能性））</title>
+      <link>https://www.sonpo-dairiten.jp/oshirase/incident20261214.html</link>
+      <guid isPermaLink="false">2026-12-14/日本損害保険協会（募集人・資格情報システム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/9に不正アクセスを受けシステムを停止。第三者が事前に入手した募集人ID・パスワードで不正ログインし、募集人11名分の募集人ID・氏名・生年月日等が閲覧された可能性。報道では損害保険会社18社のユーザーID・氏名・メールアドレス最大2万868件が取得されたとされる&lt;br&gt;&lt;br&gt;件数：最大2万868件（損保18社のユーザー情報、報道）・募集人11名（閲覧の可能性）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>北海道マラソン組織委員会（北海道マラソン公式アプリ／eventos経由）（調査中（アプリ登録者約4万人））</title>
+      <link>https://hokkaido-marathon.com/info/13943/</link>
+      <guid isPermaLink="false">2026-12-14/北海道マラソン組織委員会（北海道マラソン公式アプリ／eventos経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>アプリを提供するブレイブソフトの「eventos」管理システムへの不正アクセスで、12/9 6時頃に登録者の氏名・居住地域・年代・性別・メールアドレスが漏えい。件数は調査中。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：調査中（アプリ登録者約4万人）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ブレイブソフト（イベント管理プラットフォーム「eventos」）</description>
+    </item>
+    <item>
+      <title>忍者ツールズ（忍者ブログ）（非公表）</title>
+      <link>https://www.ninja.co.jp/information/all_category/14127/</link>
+      <guid isPermaLink="false">2026-12-14/忍者ツールズ（忍者ブログ）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/5から不具合を突いた不正アクセスがあり、12/7にメールアドレス・暗号化されたパスワード・ブログID・ニックネーム・社内管理用識別番号の流出を確認。12/11にパスワードを無効化&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>奥村組（公式サイトの問い合わせフォーム）（約3,800件）</title>
+      <link>https://www.okumuragumi.co.jp/newsrelease/2026/post-81.html</link>
+      <guid isPermaLink="false">2026-12-14/奥村組（公式サイトの問い合わせフォーム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/2〜8に公式サイトの脆弱性を悪用されたとみられる不正アクセスがあり、問い合わせフォームの氏名・メールアドレス・電話番号・住所・問い合わせ内容が漏えい、または漏えいしたおそれ。12/8にサイトを停止し12/14に再開&lt;br&gt;&lt;br&gt;件数：約3,800件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>テレビ東京・BSテレビ東京（通販番組のリフォーム申込者／ヤマダデンキ経由）（3,447人分）</title>
+      <link>https://www.tv-tokyo.co.jp/kaisha/pdf/20261214.pdf</link>
+      <guid isPermaLink="false">2026-12-14/テレビ東京・BSテレビ東京（通販番組のリフォーム申込者／ヤマダデンキ経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>ヤマダデンキのリフォーム管理システムへの不正アクセスにより、通販番組経由でリフォームを申し込んだ利用者の氏名・住所・電話番号・見積データ・見積に使った写真が漏えいしたおそれ。メールアドレス・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：3,447人分&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ヤマダデンキ（リフォームの管理システム）</description>
+    </item>
+    <item>
+      <title>やまだ屋（オンラインショップ／GoQSystem経由）（約1,300件）</title>
+      <link>https://www.chugoku-np.co.jp/articles/-/939493</link>
+      <guid isPermaLink="false">2026-12-14/やまだ屋（オンラインショップ／GoQSystem経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>オンラインショップで使う受注管理システムが11/10〜11に不正アクセスを受け、注文者・届け先の氏名・住所等が流出。カード情報は含まない。対象者への連絡は完了&lt;br&gt;&lt;br&gt;件数：約1,300件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：GoQSystem</description>
+    </item>
+    <item>
+      <title>長岡市（えちご川口温泉 予約フォーム／アクティバリューズ経由）（475件）</title>
+      <link>https://niikei.jp/2087366</link>
+      <guid isPermaLink="false">2026-12-14/長岡市（えちご川口温泉 予約フォーム／アクティバリューズ経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>指定管理者が使うアクティバリューズの予約システムで12/5に申込結果表示機能への不正アクセスがあり、7/1〜12/5に貸切風呂・貸切岩盤浴等の予約フォームに入力された氏名・電話番号・メールアドレスが漏えいした可能性。閲覧・取得の有無は調査中&lt;br&gt;&lt;br&gt;件数：475件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクティバリューズ（talkappi）</description>
+    </item>
+    <item>
+      <title>アドベンチャー（skyticket バス予約マイページ）（約3万5,760名（バス予約2万8,336件））</title>
+      <link>https://jp.adventurekk.com/news/skyticket-bus-unauthorized-access-notice/</link>
+      <guid isPermaLink="false">2026-12-14/アドベンチャー（skyticket バス予約マイページ）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>10月公表分とは別事案。12/5〜7、不具合により他人のバス予約マイページを閲覧できる状態を悪用され、予約者・同乗者の氏名・性別・年齢、予約者のメールアドレス・電話番号・会員ID・予約情報、一部の返金口座（153件）等が流出。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：約3万5,760名（バス予約2万8,336件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>バイタルネット（在庫管理・発注システム）（調査中）</title>
+      <link>https://www.vitalnet.jp/news/6969</link>
+      <guid isPermaLink="false">2026-12-14/バイタルネット（在庫管理・発注システム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/12に在庫管理システム・発注システムの外部公開サーバーへの不正アクセスを確認し、分割発注など5機能を停止。情報漏えいの有無を含め調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>ウォンテッドリー（Wantedly・Wantedly People等の全サービス）（調査中）</title>
@@ -334,6 +470,38 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/11にオズモール関連システムへの不正アクセスの可能性を確認し、通信を遮断してサービスを停止。12/14の第一報で、一部会員のメールアドレスが外部に漏えいした可能性を公表。実際の漏えいの有無と範囲は調査中。カード情報は保有していない。9月の不正アクセスとは別の事案&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>昭和女子大学（学内システム）（調査中）</title>
+      <link>https://office.swu.ac.jp/news/nid00012097.html</link>
+      <guid isPermaLink="false">2026-12-11/昭和女子大学（学内システム）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>ランサムウェア</category>
+      <description>12/9 1時に障害が判明し、DNS・認証・ファイル・業務・教育用システムに影響。ランサムウェアによるものとみられ、個人情報等が外部に漏えいした可能性があり調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：ランサムウェア</description>
+    </item>
+    <item>
+      <title>オリックス・ホテルマネジメント（15施設のWebフォーム／アクティバリューズ経由）（最大6万7,916件）</title>
+      <link>https://www.orix-realestate.co.jp/hotelmanagement/info/2026/12/article_003275.html</link>
+      <guid isPermaLink="false">2026-12-11/オリックス・ホテルマネジメント（15施設のWebフォーム／アクティバリューズ経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>杉乃井ホテル・ホテル ユニバーサル ポート等15施設が使うアクティバリューズのフォームシステムで、12/5に入力内容表示機能の不備を突く不正アクセス。2023/7〜2026/12の問い合わせ・採用エントリー・プラン予約・食事予約・忘れ物フォームの氏名・住所・電話番号・メールアドレス・入力内容が漏えいしたおそれ&lt;br&gt;&lt;br&gt;件数：最大6万7,916件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクティバリューズ（talkappi）</description>
+    </item>
+    <item>
+      <title>プラウドライフ（訪問介護・訪問看護8事業所／Care-wing経由）（非公表）</title>
+      <link>https://www.sonylifecare.co.jp/news/pdf/release20261211.pdf</link>
+      <guid isPermaLink="false">2026-12-11/プラウドライフ（訪問介護・訪問看護8事業所／Care-wing経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>ソニー・ライフケア傘下。利用する介護記録ソフト「Care-wing」の脆弱性を突いた不正アクセス（11/30確認）で、利用者の氏名・フリガナ・性別・生年月日・電話・住所・ICタグ管理ID等が漏えい。病歴・介護記録の漏えいは確認されていない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ロジック（介護記録ソフト「Care-wing 介護の翼」）</description>
+    </item>
+    <item>
+      <title>AQライフ（Web請求サービス「EGG-NAVI」）（約81万行（実人数は精査中））</title>
+      <link>https://aqlife.co.jp/post20261213-2/</link>
+      <guid isPermaLink="false">2026-12-11/AQライフ（Web請求サービス「EGG-NAVI」）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/9公表のMicrosoft IISの脆弱性（CVE-2026-142748）を悪用され、ガス会社等が使うWeb請求・顧客ポータルのデータが漏えい。氏名・住所・電話番号・メールアドレス・お客様番号・ログインID・パスワードを含む。行数は実人数ではない&lt;br&gt;&lt;br&gt;件数：約81万行（実人数は精査中）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）（174件（メールアドレス））</title>
@@ -638,174 +806,6 @@
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>くふう住まいが運営する「くらすマッチ」が不正アクセスを受け、同サービスで送付したファイルが流出したと11/19に連絡を受けた。運転免許証等の本人確認書類データ541件と、個人情報を含む可能性のあるファイル約8万件が対象で、件数は調査中。送付後のファイルを削除していれば防げた&lt;br&gt;&lt;br&gt;件数：本人確認書類541件（ほか個人情報を含む可能性のあるファイル約8万件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：くふう住まい（くらすマッチ）</description>
-    </item>
-    <item>
-      <title>クロノス（勤怠・申請承認クラウド「X&apos;sion」）（調査中）</title>
-      <link>https://www.xronos-inc.co.jp/corporate/aboutus/news/2026/1210/</link>
-      <guid isPermaLink="false">2026-12-10/クロノス（勤怠・申請承認クラウド「X&apos;sion」）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/9に不正アクセスを確認し、AWS側のガード機構による機能制限でサーバー増設ができずアクセス障害が発生。情報漏えいを示す履歴は現時点で確認されていないが、第三者による閲覧の有無は断定できず調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>バッカス（セレス子会社／物流再委託先スタークス経由）（120件）</title>
-      <link>https://ceres-inc.jp/news/detail/20261210-2/</link>
-      <guid isPermaLink="false">2026-12-10/バッカス（セレス子会社／物流再委託先スタークス経由）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>12/3に再委託先スタークスから、クラウド型EC物流サービス「クラウドロジ」が利用するBIツール「Metabase」への不正アクセスで情報が漏えいした可能性が極めて高いとの報告を受け、対象一覧（120件）の提供を受けた。過去の利用者の氏名・住所・電話番号・メールアドレス・生年月日・性別・配送先・注文/出荷情報・金額等が対象。カード番号は含まない。バッカスはクラウドロジの利用を終了済み&lt;br&gt;&lt;br&gt;件数：120件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：スタークス（クラウドロジ／Metabase）</description>
-    </item>
-    <item>
-      <title>船昌商事（業務用クラウドサービス）（非公表（ほか通販顧客1人））</title>
-      <link>https://mediadogs.jp/2026/12/10/funasho-shoji-cloud-unauthorized-access/</link>
-      <guid isPermaLink="false">2026-12-10/船昌商事（業務用クラウドサービス）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>フィッシング・乗っ取り</category>
-      <description>11/28に業務用クラウドサービス内の不審なアカウントとアプリを確認。9/29以降、社員1人のアカウントが第三者に悪用され、メール・添付ファイル・共有ファイル・社内チャットの一部が閲覧・取得されていた。取引先担当者の氏名・会社名・連絡先等が含まれる可能性があり、グループ会社ウェルネスの通販サイトの注文メール1通（1人分の氏名・住所・電話番号・メールアドレス・注文内容）も閲覧された。海外宛ての不審メール送信も確認。カード番号は含まない。12/3に個人情報保護委員会へ速報&lt;br&gt;&lt;br&gt;件数：非公表（ほか通販顧客1人）&lt;br&gt;原因：フィッシング・乗っ取り</description>
-    </item>
-    <item>
-      <title>宮城県（国保加入者向け健康増進アプリ「kencom」／DeSCヘルスケア経由）（調査中（県内登録者4,173人））</title>
-      <link>https://news.yahoo.co.jp/articles/9c6a2924e3b5af5ef8f29128613d250ffc749e0c</link>
-      <guid isPermaLink="false">2026-12-09/宮城県（国保加入者向け健康増進アプリ「kencom」／DeSCヘルスケア経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>県が運用を委託する健康増進アプリ「kencom」（DeSCヘルスケア運営）が12/4夜〜5日未明に不正アクセスを受け、ギフトコードの一部と紐付いた会員IDが取得された。県内利用者が含まれるかは不明（9月末時点の県内登録者4,173人）。氏名・生年月日・メールアドレス・健診結果の漏えいは未確認&lt;br&gt;&lt;br&gt;件数：調査中（県内登録者4,173人）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：DeSCヘルスケア（kencom）</description>
-    </item>
-    <item>
-      <title>ケルヒャー ジャパン（製品レビュー管理／Bazaarvoice経由）（非公表）</title>
-      <link>https://www.kaercher.com/jp/inside-kaercher/kaercher-newsroom/news/news202612.html</link>
-      <guid isPermaLink="false">2026-12-09/ケルヒャー ジャパン（製品レビュー管理／Bazaarvoice経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>公式オンラインショップの製品レビュー収集・管理に使う委託先Bazaarvoice社のクラウド環境（AWS）が10/15〜22に不正アクセスを受け、一部顧客の氏名またはユーザー名・メールアドレス・注文ID・購入商品・IPアドレスと概算位置情報が流出した可能性。自社システムへの侵入はなく、パスワードや決済情報は含まず&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Bazaarvoice</description>
-    </item>
-    <item>
-      <title>国民民主党（党サポマイページ「総合受付フォーム」）（924名（漏えい879名・おそれ45名））</title>
-      <link>https://new-kokumin.jp/news/business/20261209_1</link>
-      <guid isPermaLink="false">2026-12-09/国民民主党（党サポマイページ「総合受付フォーム」）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/3〜5に党員・サポーター向けマイページの総合受付フォームが数万回の攻撃を受け、既存会員の本人確認の仕組みの設計上の不備を悪用されて、会員番号・氏名・生年月日・性別・住所・電話番号・メールアドレス・党籍ステータス等が漏えい。カード・マイナンバー・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：924名（漏えい879名・おそれ45名）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>カーブスジャパン（広告問い合わせ情報／スカラコミュニケーションズ「i-entry」経由）（最大32万8,453件）</title>
-      <link>https://www.release.tdnet.info/inbs/140120261209593765.pdf</link>
-      <guid isPermaLink="false">2026-12-09/カーブスジャパン（広告問い合わせ情報／スカラコミュニケーションズ「i-entry」経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>広告の問い合わせ情報の管理を委託するスカラコミュニケーションズの「i-entry」への不正アクセスで、広告を見てコールセンター等に問い合わせた人の氏名（カナ）・電話番号・郵便番号・住所・性別・メールアドレスが漏えいした可能性。会員情報・決済情報は含まない&lt;br&gt;&lt;br&gt;件数：最大32万8,453件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：スカラコミュニケーションズ</description>
-    </item>
-    <item>
-      <title>北陸電力送配電（Bルートサービス申込システム）（339名）</title>
-      <link>https://www.rikuden.co.jp/nw_press/attach/26120901.pdf</link>
-      <guid isPermaLink="false">2026-12-09/北陸電力送配電（Bルートサービス申込システム）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>電力メーター情報発信サービス（Bルート）申込システムに12/3に不正な申し込みがあり12/4に停止。調査で不正アクセスにより2025年7月以降の申込者339名の本人確認書類（運転免許証・マイナンバーカードの写し等）の漏洩を12/8に確認&lt;br&gt;&lt;br&gt;件数：339名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>愛媛県（ふるさと納税受託業者サイバーレコード）（調査中）</title>
-      <link>https://news.yahoo.co.jp/articles/14417617e5a10a9144878c4a51bff32039471b45</link>
-      <guid isPermaLink="false">2026-12-09/愛媛県（ふるさと納税受託業者サイバーレコード）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>ふるさと納税支援業務の受託業者サイバーレコードの従業員のChatworkアカウントが11/17夕〜11/18昼に不正アクセスを受け、県とのチャット内容や寄付者の氏名・住所・寄付金額が第三者に閲覧可能な状態だった。対象人数は調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：サイバーレコード</description>
-    </item>
-    <item>
-      <title>東北電力（よりそうeねっとポイント交換／東急エージェンシー・ワイズポインツ経由）（65人（申込情報89件））</title>
-      <link>https://news.yahoo.co.jp/articles/6f208e1f89831bb9b362fb9a4001ed441821b677</link>
-      <guid isPermaLink="false">2026-12-09/東北電力（よりそうeねっとポイント交換／東急エージェンシー・ワイズポインツ経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>ポイント交換業務の委託先東急エージェンシーの再委託先ワイズポインツが管理するシステムへの12/5〜7の不正アクセスで、ポイント交換申込情報89件（会員65人分の氏名・メールアドレス、一部は配送先住所・電話番号・エムアイカード番号下4桁）が閲覧された可能性。12/7にサービス停止&lt;br&gt;&lt;br&gt;件数：65人（申込情報89件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ワイズポインツ</description>
-    </item>
-    <item>
-      <title>名古屋テレビ放送（番組取材用SDカード）（非公表（SDカード8枚））</title>
-      <link>https://news.yahoo.co.jp/articles/3856ef3b4823189f4c3a2f88913a211a9e85e18b</link>
-      <guid isPermaLink="false">2026-12-09/名古屋テレビ放送（番組取材用SDカード）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>番組「超町人!チョコレートサムネット」の撮影で委託先制作会社のスタッフが12/5に愛西市などで取材後、一般の人や取材協力者のインタビュー映像などを記録したSDカード8枚を紛失。第三者の閲覧は確認されていない&lt;br&gt;&lt;br&gt;件数：非公表（SDカード8枚）&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>東京電力エナジーパートナー（くらしサポートサイト）（最大91万5,976件（漏えい確認1,257件））</title>
-      <link>https://news.yahoo.co.jp/articles/6e656f7b12d7195632ee0a9a27d24a669599f24d</link>
-      <guid isPermaLink="false">2026-12-09/東京電力エナジーパートナー（くらしサポートサイト）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>家事代行や住宅設備・家電の修理駆けつけなどの生活支援サービス「くらしサポートサイト」の一部機能を担う委託先が不正アクセスを受けた。1,257件で顧客ID・住所・エコキュート等の設置機器情報の漏えいを確認し、別の顧客最大91万5,976人分は氏名・メールアドレス・電話番号なども漏えいした可能性。口座・カード情報は含まない。12/6からサイトを停止&lt;br&gt;&lt;br&gt;件数：最大91万5,976件（漏えい確認1,257件）&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>アットホーム（商圏情報レポート）（2,930名（加盟店担当者2,228名・社員702名）、利用履歴3,913社）</title>
-      <link>https://www.athome.co.jp/corporate/news/topics/oshirase-202612/</link>
-      <guid isPermaLink="false">2026-12-09/アットホーム（商圏情報レポート）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>不動産会社向け調査支援サービス「商圏情報レポート」の管理・運用システム（保守・運用は技研商事インターナショナルに委託）が11/19に第三者の不正アクセスを受け、加盟不動産会社3,913社の利用履歴（会員ID・会員名称・調査場所等）が漏えい。加盟店担当者2,228名と社員702名の担当者名・会社住所・電話番号なども漏えいした可能性。11月の賃貸管理システムの件とは別。サービス再開は12月下旬予定&lt;br&gt;&lt;br&gt;件数：2,930名（加盟店担当者2,228名・社員702名）、利用履歴3,913社&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>佛教大学（大学アカウント）（調査中）</title>
-      <link>https://www.bukkyo-u.ac.jp/news/info/20261209-29174.html</link>
-      <guid isPermaLink="false">2026-12-09/佛教大学（大学アカウント）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/8 10:40頃に大学アカウントにログインできなくなったことから調査し、第三者による不正アクセスを確認。認証を突破されたのは9アカウントで、うち4件でGmail（Google Workspace）や学生ポータルサイト等へのアクセス痕跡。保存されたメール・添付ファイル等が閲覧・取得された可能性があり、対象者数は調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ホテルポールスター札幌（宴会・法要・会議の問い合わせフォーム）（50件）</title>
-      <link>https://news.yahoo.co.jp/articles/32066d801c8982c0d9894c5bd37103b745c03684</link>
-      <guid isPermaLink="false">2026-12-09/ホテルポールスター札幌（宴会・法要・会議の問い合わせフォーム）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>予約や問い合わせの受付に使う外部システムが不正アクセスを受け、2026/6/12〜12/4に「宴会・法要・会議についてのお問い合わせフォーム」を利用した客の氏名・電話番号・メールアドレス・住所・回答内容が漏えいしたおそれ。カード情報は含まない。システムの不備は修正済み&lt;br&gt;&lt;br&gt;件数：50件&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>ニッセン（ニッセンオンライン）（調査中）</title>
-      <link>https://www.nissen.co.jp/oshirase/261208/</link>
-      <guid isPermaLink="false">2026-12-09/ニッセン（ニッセンオンライン）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>サイト内の一部機能を悪用され、11/26〜12/8にログイン状態でニッセンオンラインを閲覧した客の一部について、マイページの会員情報（氏名・住所・電話番号・生年月日・メールアドレス・カード番号の上6桁と下2桁・有効期限・名義）、訪問者ID、スマホアプリの認証トークンの一部が漏えい。12/7〜8には商品Q&amp;A機能の自動通知を悪用した不審なメール・プッシュ通知が配信された。対象件数は調査中。11月のKARTEの件とは別&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>まぐまぐ（メルマガ発行者向け機能・チケット販売サービス）（調査中（個人情報の流出は未確認））</title>
-      <link>https://www.release.tdnet.info/inbs/140120261209593926.pdf</link>
-      <guid isPermaLink="false">2026-12-09/まぐまぐ（メルマガ発行者向け機能・チケット販売サービス）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/6の侵入で短縮URLサービス「i.mag2.jp」の管理者認証情報が窃取され、12/6〜10にフィッシングメール用の短縮URLが作成された（約1,300件のアクセス）。短縮URL一覧の閲覧、チケットサービスの問い合わせ35件の閲覧も確認。12/11時点で保有する個人情報の流出は確認されていない&lt;br&gt;&lt;br&gt;件数：調査中（個人情報の流出は未確認）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>フィリップ・キャピタル証券（FX/CFD・セキュリティトークン取引システム／関係会社委託）（6,585名）</title>
-      <link>https://www.phillip.co.jp/information/info/11601</link>
-      <guid isPermaLink="false">2026-12-09/フィリップ・キャピタル証券（FX/CFD・セキュリティトークン取引システム／関係会社委託）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>AWS上のオンライン取引システムの管理・運用を委託する関係会社の管理系システムに12/3深夜〜4日未明に不正アクセスがあり、FX/CFD取引・セキュリティトークン取引を申し込んだ顧客6,585名の氏名・生年月日・住所・メールアドレス・携帯電話番号・入出金履歴・取引履歴等が漏えい。取引口座への不正ログインや不正取引は確認されず&lt;br&gt;&lt;br&gt;件数：6,585名&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>東急コミュニティー（マンション向けサイト「Life Time Portal」）（約20,000名）</title>
-      <link>https://www.tokyu-com.co.jp/wp-content/uploads/2026/12/20261209.pdf</link>
-      <guid isPermaLink="false">2026-12-09/東急コミュニティー（マンション向けサイト「Life Time Portal」）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>運営するマンション居住者向けサイト「Life Time Portal」で12/7に不正アクセスの兆候を確認しサービスを停止。12/8に登録会員約2万名の氏名・部屋番号・メールアドレスが漏えいした可能性が判明。ログインパスワードや口座情報は含まない&lt;br&gt;&lt;br&gt;件数：約20,000名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>SCREENクリエイティブコミュニケーションズ（「警告ラベル.com」）（最大3,187件（氏名・メールアドレス。ほか受注明細最大1万2,371件など））</title>
-      <link>https://www.screen.co.jp/cre/topics/info261209</link>
-      <guid isPermaLink="false">2026-12-09/SCREENクリエイティブコミュニケーションズ（「警告ラベル.com」）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>提供するサービス「警告ラベル.com」が不正アクセスを受け、12/8に個人情報の漏えいを確認。顧客の氏名・メールアドレス最大3,187件、受注明細最大12,371件、見積情報最大1,123件、送付メール最大3,155件、ログイン履歴最大3,354件が漏えいの可能性。サービスを停止&lt;br&gt;&lt;br&gt;件数：最大3,187件（氏名・メールアドレス。ほか受注明細最大1万2,371件など）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>出光興産（カーシェア「idemitsu オートシェア」）（2,997件（会員1,523件・緊急連絡先1,474件））</title>
-      <link>https://www.idemitsu.com/jp/information/2026/261209.pdf</link>
-      <guid isPermaLink="false">2026-12-09/出光興産（カーシェア「idemitsu オートシェア」）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>11/29に通常と異なるアクセスを検知し、12/3に会員の氏名・生年月日・性別・住所・電話番号・メールアドレス・運転免許証番号、緊急連絡先の氏名・続柄・電話番号の漏えいを確認（一部はカードブランドと下4桁も）。免許証画像やカード番号全桁は含まない。12/3からサービス停止&lt;br&gt;&lt;br&gt;件数：2,997件（会員1,523件・緊急連絡先1,474件）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>

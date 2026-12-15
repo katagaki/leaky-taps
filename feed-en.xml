@@ -6,7 +6,23 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Netstars (StarPay-Biz for Hotel billing and payment management) (5,440 records)</title>
+      <link>https://www.netstars.co.jp/notification/20031/</link>
+      <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 5,440&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>KOSÉ (DECORTÉ Personal Beauty Concierge online counseling) (5,752 records)</title>
+      <link>https://koseholdings.co.jp/ja/kose/urgent/10373/</link>
+      <guid isPermaLink="false">2026-12-15/コーセー（オンラインカウンセリング「DECORTÉ Personal Beauty Concierge」）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 5,752&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>Yodobashi Camera (external service integration system) (10,432,119 records)</title>
       <link>https://www.watch.impress.co.jp/docs/news/2164608.html</link>
@@ -62,6 +78,126 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Hitomile (Kakuyasu online shopping) (1,291,116 records)</title>
+      <link>https://www.hitomile.co.jp/topics/20261214_notice.html</link>
+      <guid isPermaLink="false">2026-12-14/ひとまいる（カクヤス ネットショッピング）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,291,116&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Lacoste Japan (official online store) (26,701 records)</title>
+      <link>https://www.lacoste.jp/important-annoucement</link>
+      <guid isPermaLink="false">2026-12-14/ラコステ ジャパン（ラコステ公式オンラインストア）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 26,701&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Densan (data transmission service and medical-institution system) (348,329 records)</title>
+      <link>https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/</link>
+      <guid isPermaLink="false">2026-12-14/デンサン（データ伝送業務・医療機関向けシステム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 348,329&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Valor Holdings (group employee data) (140,536 records)</title>
+      <link>https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf</link>
+      <guid isPermaLink="false">2026-12-14/バローホールディングス（グループ従業員情報）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 140,536&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Nippon Television Network (internal business system) (52 records)</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/</link>
+      <guid isPermaLink="false">2026-12-14/日本テレビ放送網（業務システム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 52&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Chita Medias Network (Medias app) (4 records)</title>
+      <link>https://www.medias.co.jp/news/news0209556/</link>
+      <guid isPermaLink="false">2026-12-14/知多メディアスネットワーク（メディアスアプリ）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 4&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>General Insurance Association of Japan (agent and qualification information system) (20,868 records)</title>
+      <link>https://www.sonpo-dairiten.jp/oshirase/incident20261214.html</link>
+      <guid isPermaLink="false">2026-12-14/日本損害保険協会（募集人・資格情報システム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 20,868&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hokkaido Marathon Organizing Committee (official app, via eventos) (count undisclosed)</title>
+      <link>https://hokkaido-marathon.com/info/13943/</link>
+      <guid isPermaLink="false">2026-12-14/北海道マラソン組織委員会（北海道マラソン公式アプリ／eventos経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Ninja Tools (Ninja Blog) (count undisclosed)</title>
+      <link>https://www.ninja.co.jp/information/all_category/14127/</link>
+      <guid isPermaLink="false">2026-12-14/忍者ツールズ（忍者ブログ）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Okumura Corporation (website inquiry form) (3,800 records)</title>
+      <link>https://www.okumuragumi.co.jp/newsrelease/2026/post-81.html</link>
+      <guid isPermaLink="false">2026-12-14/奥村組（公式サイトの問い合わせフォーム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 3,800&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>TV Tokyo / BS TV Tokyo (home shopping renovation applicants, via Yamada Denki) (3,447 records)</title>
+      <link>https://www.tv-tokyo.co.jp/kaisha/pdf/20261214.pdf</link>
+      <guid isPermaLink="false">2026-12-14/テレビ東京・BSテレビ東京（通販番組のリフォーム申込者／ヤマダデンキ経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 3,447&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Yamadaya (online shop, via GoQSystem) (1,300 records)</title>
+      <link>https://www.chugoku-np.co.jp/articles/-/939493</link>
+      <guid isPermaLink="false">2026-12-14/やまだ屋（オンラインショップ／GoQSystem経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 1,300&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Nagaoka City (Echigo Kawaguchi Onsen booking form, via Activalues) (475 records)</title>
+      <link>https://niikei.jp/2087366</link>
+      <guid isPermaLink="false">2026-12-14/長岡市（えちご川口温泉 予約フォーム／アクティバリューズ経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 475&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Adventure Inc. (skyticket bus booking My Page) (35,760 records)</title>
+      <link>https://jp.adventurekk.com/news/skyticket-bus-unauthorized-access-notice/</link>
+      <guid isPermaLink="false">2026-12-14/アドベンチャー（skyticket バス予約マイページ）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 35,760&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Vital Net (inventory management and ordering system) (count undisclosed)</title>
+      <link>https://www.vitalnet.jp/news/6969</link>
+      <guid isPermaLink="false">2026-12-14/バイタルネット（在庫管理・発注システム）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Wantedly (Wantedly, Wantedly People and all other services) (count undisclosed)</title>
@@ -331,6 +467,38 @@
       <title>Starts Publishing (OZmall, December 2026 intrusion) (count undisclosed)</title>
       <link>https://www.release.tdnet.info/inbs/140120261214596050.pdf</link>
       <guid isPermaLink="false">2026-12-11/スターツ出版（オズモール・2026年12月の不正アクセス）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Showa Women&apos;s University (campus systems) (count undisclosed)</title>
+      <link>https://office.swu.ac.jp/news/nid00012097.html</link>
+      <guid isPermaLink="false">2026-12-11/昭和女子大学（学内システム）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Ransomware</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
+    </item>
+    <item>
+      <title>ORIX Hotel Management (web forms at 15 hotels, via Activalues) (67,916 records)</title>
+      <link>https://www.orix-realestate.co.jp/hotelmanagement/info/2026/12/article_003275.html</link>
+      <guid isPermaLink="false">2026-12-11/オリックス・ホテルマネジメント（15施設のWebフォーム／アクティバリューズ経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 67,916&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Proud Life (8 home-care and nursing offices, via Care-wing) (count undisclosed)</title>
+      <link>https://www.sonylifecare.co.jp/news/pdf/release20261211.pdf</link>
+      <guid isPermaLink="false">2026-12-11/プラウドライフ（訪問介護・訪問看護8事業所／Care-wing経由）</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>AQ Life (EGG-NAVI web billing service) (count undisclosed)</title>
+      <link>https://aqlife.co.jp/post20261213-2/</link>
+      <guid isPermaLink="false">2026-12-11/AQライフ（Web請求サービス「EGG-NAVI」）</guid>
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
@@ -638,174 +806,6 @@
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 541&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Xronos (X&apos;sion attendance and approval cloud) (count undisclosed)</title>
-      <link>https://www.xronos-inc.co.jp/corporate/aboutus/news/2026/1210/</link>
-      <guid isPermaLink="false">2026-12-10/クロノス（勤怠・申請承認クラウド「X&apos;sion」）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Bacchus (Ceres subsidiary, via logistics subcontractor Starks) (120 records)</title>
-      <link>https://ceres-inc.jp/news/detail/20261210-2/</link>
-      <guid isPermaLink="false">2026-12-10/バッカス（セレス子会社／物流再委託先スタークス経由）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 120&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Funasho Shoji (business cloud service) (count undisclosed)</title>
-      <link>https://mediadogs.jp/2026/12/10/funasho-shoji-cloud-unauthorized-access/</link>
-      <guid isPermaLink="false">2026-12-10/船昌商事（業務用クラウドサービス）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Phishing / account takeover</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Phishing / account takeover</description>
-    </item>
-    <item>
-      <title>Miyagi Prefecture (kencom health app for NHI members, via DeSC Healthcare) (count undisclosed)</title>
-      <link>https://news.yahoo.co.jp/articles/9c6a2924e3b5af5ef8f29128613d250ffc749e0c</link>
-      <guid isPermaLink="false">2026-12-09/宮城県（国保加入者向け健康増進アプリ「kencom」／DeSCヘルスケア経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kärcher Japan (product review management, via Bazaarvoice) (count undisclosed)</title>
-      <link>https://www.kaercher.com/jp/inside-kaercher/kaercher-newsroom/news/news202612.html</link>
-      <guid isPermaLink="false">2026-12-09/ケルヒャー ジャパン（製品レビュー管理／Bazaarvoice経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Democratic Party For the People (member/supporter portal intake form) (924 records)</title>
-      <link>https://new-kokumin.jp/news/business/20261209_1</link>
-      <guid isPermaLink="false">2026-12-09/国民民主党（党サポマイページ「総合受付フォーム」）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 924&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Curves Japan (ad inquiry data, via Scala Communications i-entry) (328,453 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261209593765.pdf</link>
-      <guid isPermaLink="false">2026-12-09/カーブスジャパン（広告問い合わせ情報／スカラコミュニケーションズ「i-entry」経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 328,453&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Hokuriku Electric Power Transmission &amp; Distribution (B-route service application system) (339 records)</title>
-      <link>https://www.rikuden.co.jp/nw_press/attach/26120901.pdf</link>
-      <guid isPermaLink="false">2026-12-09/北陸電力送配電（Bルートサービス申込システム）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 339&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Ehime Prefecture (furusato nozei contractor Cyber Record) (count undisclosed)</title>
-      <link>https://news.yahoo.co.jp/articles/14417617e5a10a9144878c4a51bff32039471b45</link>
-      <guid isPermaLink="false">2026-12-09/愛媛県（ふるさと納税受託業者サイバーレコード）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Tohoku Electric Power (Yorisou e-net point exchange, via Tokyu Agency / Wise Points) (65 records)</title>
-      <link>https://news.yahoo.co.jp/articles/6f208e1f89831bb9b362fb9a4001ed441821b677</link>
-      <guid isPermaLink="false">2026-12-09/東北電力（よりそうeねっとポイント交換／東急エージェンシー・ワイズポインツ経由）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 65&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nagoya Broadcasting Network (program footage SD cards) (count undisclosed)</title>
-      <link>https://news.yahoo.co.jp/articles/3856ef3b4823189f4c3a2f88913a211a9e85e18b</link>
-      <guid isPermaLink="false">2026-12-09/名古屋テレビ放送（番組取材用SDカード）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Loss / theft</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Loss / theft</description>
-    </item>
-    <item>
-      <title>TEPCO Energy Partner (Kurashi Support site) (915,976 records)</title>
-      <link>https://news.yahoo.co.jp/articles/6e656f7b12d7195632ee0a9a27d24a669599f24d</link>
-      <guid isPermaLink="false">2026-12-09/東京電力エナジーパートナー（くらしサポートサイト）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 915,976&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>At Home (trade-area report service) (2,930 records)</title>
-      <link>https://www.athome.co.jp/corporate/news/topics/oshirase-202612/</link>
-      <guid isPermaLink="false">2026-12-09/アットホーム（商圏情報レポート）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,930&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Bukkyo University (university accounts) (count undisclosed)</title>
-      <link>https://www.bukkyo-u.ac.jp/news/info/20261209-29174.html</link>
-      <guid isPermaLink="false">2026-12-09/佛教大学（大学アカウント）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Hotel Polestar Sapporo (banquet/memorial/meeting inquiry form) (50 records)</title>
-      <link>https://news.yahoo.co.jp/articles/32066d801c8982c0d9894c5bd37103b745c03684</link>
-      <guid isPermaLink="false">2026-12-09/ホテルポールスター札幌（宴会・法要・会議の問い合わせフォーム）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 50&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nissen (Nissen Online) (count undisclosed)</title>
-      <link>https://www.nissen.co.jp/oshirase/261208/</link>
-      <guid isPermaLink="false">2026-12-09/ニッセン（ニッセンオンライン）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>MAG2 (newsletter publisher features and ticketing service) (count undisclosed)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261209593926.pdf</link>
-      <guid isPermaLink="false">2026-12-09/まぐまぐ（メルマガ発行者向け機能・チケット販売サービス）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Phillip Capital Securities (FX/CFD and security token trading systems, via affiliated contractor) (6,585 records)</title>
-      <link>https://www.phillip.co.jp/information/info/11601</link>
-      <guid isPermaLink="false">2026-12-09/フィリップ・キャピタル証券（FX/CFD・セキュリティトークン取引システム／関係会社委託）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 6,585&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Tokyu Community (Life Time Portal condominium site) (20,000 records)</title>
-      <link>https://www.tokyu-com.co.jp/wp-content/uploads/2026/12/20261209.pdf</link>
-      <guid isPermaLink="false">2026-12-09/東急コミュニティー（マンション向けサイト「Life Time Portal」）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 20,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>SCREEN Creative Communications (Keikoku Label.com) (3,187 records)</title>
-      <link>https://www.screen.co.jp/cre/topics/info261209</link>
-      <guid isPermaLink="false">2026-12-09/SCREENクリエイティブコミュニケーションズ（「警告ラベル.com」）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 3,187&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Idemitsu Kosan (idemitsu Auto Share car sharing) (2,997 records)</title>
-      <link>https://www.idemitsu.com/jp/information/2026/261209.pdf</link>
-      <guid isPermaLink="false">2026-12-09/出光興産（カーシェア「idemitsu オートシェア」）</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,997&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
