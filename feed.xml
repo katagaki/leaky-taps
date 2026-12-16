@@ -152,6 +152,22 @@
       <description>県教委企画の高校生海外研修の委託先・名鉄観光サービスが管理するシステムに12/10に不正アクセスがあり、韓国研修に参加する生徒の一部のパスポート番号・氏名・生年月日・住所などが漏えいした可能性。二次被害は未確認（報道）&lt;br&gt;&lt;br&gt;件数：最大85人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：名鉄観光サービス（旅行商品予約Webシステム）</description>
     </item>
     <item>
+      <title>こうべ未来都市機構（神戸ウェストメンバーズアプリ）（10件）</title>
+      <link>https://www.kobe-np.co.jp/news/society/202612/0021142220.shtml</link>
+      <guid isPermaLink="false">2026-12-16/こうべ未来都市機構（神戸ウェストメンバーズアプリ）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>市営地下鉄沿線の5商業施設（プレンティ・セリオ等）で使う「神戸ウェストメンバーズアプリ」の業務委託先が管理するサーバーで12/10に不正アクセスを確認。会員の氏名・生年月日・住所・電話番号・メールアドレスなどが漏えいした可能性。アプリの一部サービスを停止し詳細調査中（報道）&lt;br&gt;&lt;br&gt;件数：10件&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>リブインコンフォート（メールマガジン配信／E-Grant・NHNテコラス「MMDS」経由）（調査中）</title>
+      <link>https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/</link>
+      <guid isPermaLink="false">2026-12-16/リブインコンフォート（メールマガジン配信／E-Grant・NHNテコラス「MMDS」経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>オンラインショップのメールマガジン配信に使うE-Grant「うちでのこづち」連携のNHNテコラス「MMDS」への12/6〜8の不正アクセスで、メールの宛先・送信者アドレス、配信記録、アドレス帳・メール文書・配信除外リスト、配送待ちメールの件名・本文等が漏えいしたものとして扱われる。対象者・件数は確認中。決済情報は含まない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
+    </item>
+    <item>
       <title>ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）（最大5,440件（予約代表者名を含む法人取引データ。ほかWeb請求データ最大677件））</title>
       <link>https://www.netstars.co.jp/notification/20031/</link>
       <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
@@ -624,6 +640,14 @@
       <description>12/8からのレンタルサーバー「WADAX byGMO」の障害について、第2報で不正アクセスが原因と公表。10/8〜12/8に送受信した@ichiyukai.jpのメール（本文・添付含む）、問い合わせフォームの内容、手術室予定表・在院日数表・夜勤担当表・職員一覧表など患者・職員名を含むファイルが漏えいした恐れ。電子カルテへの影響はない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：GMOグローバルサイン・ホールディングス（WADAX「あんしんWPサーバー」）</description>
     </item>
     <item>
+      <title>GMOインターネット（お名前.com レンタルサーバー・ConoHa WING）（調査中（一部顧客のサーバー内データ））</title>
+      <link>https://internet.gmo/info/news/5/</link>
+      <guid isPermaLink="false">2026-12-14/GMOインターネット（お名前.com レンタルサーバー・ConoHa WING）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/12 19:50頃にレンタルサーバーへの第三者の不正アクセスが発生し、12/13から両サービスの全Webサーバーを停止。12/16の発表で、一部顧客のサーバーに不正なアクセスがあり、サーバー内に格納されたデータが閲覧された恐れがあると公表。メールサーバーへの痕跡はなし。新環境にバックアップから復元して順次再開、対象顧客には個別に連絡&lt;br&gt;&lt;br&gt;件数：調査中（一部顧客のサーバー内データ）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>ウォンテッドリー（Wantedly・Wantedly People等の全サービス）（調査中）</title>
       <link>https://wantedlyinc.com/ja/news</link>
       <guid isPermaLink="false">2026-12-13/ウォンテッドリー（Wantedly・Wantedly People等の全サービス）</guid>
@@ -782,30 +806,6 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/9にホームページと公売ページへの不正アクセスがあり、公売参加者5人の氏名・住所・生年月日・電話番号と227人のメールアドレスが漏えい。12/9夜から公売サイトを停止。e-Taxへの影響はなし&lt;br&gt;&lt;br&gt;件数：232人（氏名・住所等5人、メールアドレスのみ227件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>総務省統計局（ミクロデータ利用電子申出窓口「e-Micro」）（2,274件（アカウント情報））</title>
-      <link>https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html</link>
-      <guid isPermaLink="false">2026-12-11/総務省統計局（ミクロデータ利用電子申出窓口「e-Micro」）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>統計センターが運用するe-Microで、11/18〜22に認証ソフトウェアの脆弱性を突いた不正アクセスがあり12/1に検知・停止。利用者の氏名・メールアドレス・所属先2,274件と、うち2件の住所・生年月日・電話番号が漏えい。パスワードや調査票情報は含まない&lt;br&gt;&lt;br&gt;件数：2,274件（アカウント情報）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ブレイブソフト（イベント管理プラットフォーム「eventos」）（約198万件（利用企業74社、確認できた件数））</title>
-      <link>https://eventos.tokyo/information/20261211/</link>
-      <guid isPermaLink="false">2026-12-11/ブレイブソフト（イベント管理プラットフォーム「eventos」）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/7深夜から管理画面への総当たり攻撃があり、12/8 0:35に管理者アカウント1件を乗っ取られた。利用企業の担当者情報と接続用の鍵が閲覧され、12/8〜9に74社の会員データ（氏名・メールアドレス・電話番号・住所・生年月日・性別・勤務先・会員ID・チケット購入や決済履歴・アンケート回答等）が取得された。12/10に発覚。カード番号・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：約198万件（利用企業74社、確認できた件数）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>朝日放送テレビ・朝日放送ラジオ（ABC ID／eventos経由）（のべ約9万3,000名）</title>
-      <link>https://corp.asahi.co.jp/Portals/0/data/pdf/news/NR20261211TV・R_ABCID.pdf</link>
-      <guid isPermaLink="false">2026-12-11/朝日放送テレビ・朝日放送ラジオ（ABC ID／eventos経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>ファンクラブ等の「ABC ID」で使うbravesoftの「eventos」への不正アクセス（12/8〜9）で、チケット・グッズ購入やイベント応募をした会員の氏名・ふりがな・メールアドレス・性別・生年月日・住所・電話番号・職業が漏えい。パスワード・カード番号は含まない。12/10にABC IDを停止&lt;br&gt;&lt;br&gt;件数：のべ約9万3,000名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ブレイブソフト（イベント管理プラットフォーム「eventos」）</description>
     </item>
   </channel>
 </rss>

@@ -152,6 +152,22 @@
       <description>Records affected: 85&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Kobe Future City Co. (Kobe West Members app) (10 records)</title>
+      <link>https://www.kobe-np.co.jp/news/society/202612/0021142220.shtml</link>
+      <guid isPermaLink="false">2026-12-16/こうべ未来都市機構（神戸ウェストメンバーズアプリ）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 10&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Live in Comfort (newsletter delivery, via E-Grant / NHN Techorus MMDS) (count undisclosed)</title>
+      <link>https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/</link>
+      <guid isPermaLink="false">2026-12-16/リブインコンフォート（メールマガジン配信／E-Grant・NHNテコラス「MMDS」経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Netstars (StarPay-Biz for Hotel billing and payment management) (5,440 records)</title>
       <link>https://www.netstars.co.jp/notification/20031/</link>
       <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
@@ -624,6 +640,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>GMO Internet (Onamae.com Rental Server and ConoHa WING) (count undisclosed)</title>
+      <link>https://internet.gmo/info/news/5/</link>
+      <guid isPermaLink="false">2026-12-14/GMOインターネット（お名前.com レンタルサーバー・ConoHa WING）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Wantedly (Wantedly, Wantedly People and all other services) (count undisclosed)</title>
       <link>https://wantedlyinc.com/ja/news</link>
       <guid isPermaLink="false">2026-12-13/ウォンテッドリー（Wantedly・Wantedly People等の全サービス）</guid>
@@ -782,30 +806,6 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 232&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>MIC Statistics Bureau (e-Micro microdata application portal) (2,274 records)</title>
-      <link>https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html</link>
-      <guid isPermaLink="false">2026-12-11/総務省統計局（ミクロデータ利用電子申出窓口「e-Micro」）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,274&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>bravesoft (eventos event management platform) (1,980,000 records)</title>
-      <link>https://eventos.tokyo/information/20261211/</link>
-      <guid isPermaLink="false">2026-12-11/ブレイブソフト（イベント管理プラットフォーム「eventos」）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,980,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Asahi Broadcasting TV &amp; Radio (ABC ID, via eventos) (93,000 records)</title>
-      <link>https://corp.asahi.co.jp/Portals/0/data/pdf/news/NR20261211TV・R_ABCID.pdf</link>
-      <guid isPermaLink="false">2026-12-11/朝日放送テレビ・朝日放送ラジオ（ABC ID／eventos経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 93,000&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
