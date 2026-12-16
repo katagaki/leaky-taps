@@ -6,7 +6,47 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Takenaka Corporation (internal system) (980 records)</title>
+      <link>https://www.takenaka.co.jp/newslog/2026/12/03/</link>
+      <guid isPermaLink="false">2026-12-16/竹中工務店（社内利用システム）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 980&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>JERA (task management app for power plant staff) (395 records)</title>
+      <link>https://www.jera.co.jp/news/notice/20261216_2634</link>
+      <guid isPermaLink="false">2026-12-16/JERA（発電所員向けタスク管理アプリ）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 395&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Nihon Ki-in (Yugen no Ma online Go service) (284 records)</title>
+      <link>https://www.nihonkiin.or.jp/news/etc/post_1040.html</link>
+      <guid isPermaLink="false">2026-12-16/日本棋院（ネット対局「幽玄の間」）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 284&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>AEON Retail (MySCUE care information site) (203 records)</title>
+      <link>https://mall.myscue.com/client_info/MYSCUE0907/infoimage/20261216R_myscue.pdf</link>
+      <guid isPermaLink="false">2026-12-16/イオンリテール（介護情報サイト「MySCUE情報サイト」）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 203&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>MK Group (MK Taxi airport flat-rate and charter booking system) (count undisclosed)</title>
+      <link>https://www.mk-group.co.jp/about/news/261216system-outage</link>
+      <guid isPermaLink="false">2026-12-16/エムケイ（MKタクシー 空港定額・貸切の受注システム）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>Netstars (StarPay-Biz for Hotel billing and payment management) (5,440 records)</title>
       <link>https://www.netstars.co.jp/notification/20031/</link>
@@ -150,6 +190,30 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
       <category>Misconfiguration / human error</category>
       <description>Records affected: 40,660&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>Densan System (payment gateway server) (9,435 records)</title>
+      <link>https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf</link>
+      <guid isPermaLink="false">2026-12-15/電算システム（決済ゲートウェイサーバー）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 9,435&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Japan Finance Corporation (e-contract service, JFC Direct, etc.) (13 records)</title>
+      <link>https://www.jfc.go.jp/n/info/info_bn/news261215b.html</link>
+      <guid isPermaLink="false">2026-12-15/日本政策金融公庫（電子契約サービス・日本公庫ダイレクト等）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Phishing / account takeover</category>
+      <description>Records affected: 13&lt;br&gt;Cause: Phishing / account takeover</description>
+    </item>
+    <item>
+      <title>Tokai Television (Aichi Kenmin no Hi 2026 event applicants, via LivePocket and NHN Techorus) (2,602 records)</title>
+      <link>https://www.pref.aichi.jp/press-release/aichiday20261215.html</link>
+      <guid isPermaLink="false">2026-12-15/東海テレビ放送（あいち県民の日記念イベント2026の申込者／LivePocket・NHNテコラス経由）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 2,602&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>Yodobashi Camera (external service integration system) (10,432,119 records)</title>
@@ -403,6 +467,30 @@
       <title>UR Linkage (email security service, via Digital Arts) (count undisclosed)</title>
       <link>https://www.urlk.co.jp/information_list/2026/information_20261220.html</link>
       <guid isPermaLink="false">2026-12-14/URリンケージ（メール誤送信防止サービス／デジタルアーツ経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Super Hotel (official booking system, via NCS&amp;A) (55,079 records)</title>
+      <link>https://www.superhotel.co.jp/top_information/#news-910</link>
+      <guid isPermaLink="false">2026-12-14/スーパーホテル（公式予約システム／NCS&amp;A経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 55,079&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Hotel Oyaizu (reservation system, via Check Inn) (count undisclosed)</title>
+      <link>https://hoteloyaizu.com/news/386</link>
+      <guid isPermaLink="false">2026-12-14/ほてる小栁津（予約管理システム／Check Inn経由）</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Fujimoto Hospital (Ichiyukai, via WADAX by GMO) (count undisclosed)</title>
+      <link>https://www.fujimoto-hp.com/</link>
+      <guid isPermaLink="false">2026-12-14/藤本病院（医療法人一祐会／WADAX byGMO経由）</guid>
       <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
@@ -718,94 +806,6 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>Ransomware</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
-    </item>
-    <item>
-      <title>ORIX Hotel Management (web forms at 15 hotels, via Activalues) (67,916 records)</title>
-      <link>https://www.orix-realestate.co.jp/hotelmanagement/info/2026/12/article_003275.html</link>
-      <guid isPermaLink="false">2026-12-11/オリックス・ホテルマネジメント（15施設のWebフォーム／アクティバリューズ経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 67,916&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Proud Life (8 home-care and nursing offices, via Care-wing) (count undisclosed)</title>
-      <link>https://www.sonylifecare.co.jp/news/pdf/release20261211.pdf</link>
-      <guid isPermaLink="false">2026-12-11/プラウドライフ（訪問介護・訪問看護8事業所／Care-wing経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>AQ Life (EGG-NAVI web billing service) (count undisclosed)</title>
-      <link>https://aqlife.co.jp/post20261213-2/</link>
-      <guid isPermaLink="false">2026-12-11/AQライフ（Web請求サービス「EGG-NAVI」）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Everidge (Bizcrew exhibition visitors, via eventos) (count undisclosed)</title>
-      <link>https://www.everidge.co.jp/news/article/H4qrObem</link>
-      <guid isPermaLink="false">2026-12-11/エバーリッジ（展示会「Bizcrew」来場者／eventos経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kyoto Marathon Organizing Committee (Kyoto Marathon app, via eventos) (4,457 records)</title>
-      <link>https://www.city.kyoto.lg.jp/bunshi/page/0000360969.html</link>
-      <guid isPermaLink="false">2026-12-11/京都マラソン実行委員会（京都マラソンアプリ／eventos経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 4,457&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nogi Town, Tochigi (My Number card appointment and online application systems, via TKC / Arara) (174 records)</title>
-      <link>https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html</link>
-      <guid isPermaLink="false">2026-12-10/野木町（マイナンバーカード交付予約・オンライン申請システム／TKC・アララ経由）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 174&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Gakken Holdings (Gakken ID common member ID) (2,625,279 records)</title>
-      <link>https://www.gakken.co.jp/ja/news/20269370289940480.html</link>
-      <guid isPermaLink="false">2026-12-10/学研ホールディングス（共通会員ID「Gakken ID」）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,625,279&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Cainz (CAINZ Reform website and member management system) (405,262 records)</title>
-      <link>https://www.cainz.co.jp/news/19269/</link>
-      <guid isPermaLink="false">2026-12-10/カインズ（リフォームサイト「CAINZ Reform」・会員管理システム）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 405,262&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>for-it (afb affiliate service) (490,000 records)</title>
-      <link>https://www.afi-b.com/notice/20261210/</link>
-      <guid isPermaLink="false">2026-12-10/フォーイット（アフィリエイトサービス「afb」）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 490,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Jupiter Shop Channel (Shop Channel EC, Uchinone and CanauBi sites) (51,411 records)</title>
-      <link>https://www.shopch.jp/pc/cmn/a/info/notice261210</link>
-      <guid isPermaLink="false">2026-12-10/ジュピターショップチャンネル（ショップチャンネルECサイト・うちのね、・CanauBi）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 51,411&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>every, Inc. (DELISH KITCHEN) (4,289 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261210594569.pdf</link>
-      <guid isPermaLink="false">2026-12-10/エブリー（デリッシュキッチン）</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 4,289&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
