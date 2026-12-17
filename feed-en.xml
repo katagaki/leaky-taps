@@ -120,6 +120,54 @@
       <description>Records affected: 16&lt;br&gt;Cause: Misconfiguration / human error</description>
     </item>
     <item>
+      <title>Hamee (iFace Japan official site, via Yotpo) (267,982 records)</title>
+      <link>https://jp.iface.com/blogs/news/info-10021</link>
+      <guid isPermaLink="false">2026-12-17/Hamee（iFace日本公式サイト／Yotpo経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 267,982&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Fujikyu Travel (travel booking system) (count undisclosed)</title>
+      <link>https://www.fujikyu-travel.co.jp/news/20261217.html</link>
+      <guid isPermaLink="false">2026-12-17/富士急トラベル（旅行予約システム）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hikone City (coming-of-age ceremony pre-registration, via LivePocket / NHN Techorus) (count undisclosed)</title>
+      <link>https://www.city.hikone.lg.jp/shisei/koho/press_release/8/12/31414.html</link>
+      <guid isPermaLink="false">2026-12-17/彦根市（二十歳のつどいの事前申込／LivePocket・NHNテコラス経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Ebina City (lost care-needs assessment forms, contractor) (3 records)</title>
+      <link>https://www.city.ebina.kanagawa.jp/koho/1007115/press/1018489/1019458/1019536.html</link>
+      <guid isPermaLink="false">2026-12-17/海老名市（介護認定調査票の紛失／委託事業者）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Loss / theft</category>
+      <description>Records affected: 3&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
+      <title>Azumino City (staff member&apos;s private use of personal data) (count undisclosed)</title>
+      <link>https://www.shinmai.co.jp/news/article/gf01dchrkio6gaeo67bqlc2g</link>
+      <guid isPermaLink="false">2026-12-17/安曇野市（職員による個人情報の私的閲覧・利用）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Insider misconduct</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Insider misconduct</description>
+    </item>
+    <item>
+      <title>Hiroo Town, Hokkaido (nursery teacher leaked a family&apos;s information) (count undisclosed)</title>
+      <link>https://www.hokkaido-np.co.jp/article/1428817/</link>
+      <guid isPermaLink="false">2026-12-17/広尾町（保育士による家庭の情報漏えい）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Insider misconduct</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Insider misconduct</description>
+    </item>
+    <item>
       <title>Takenaka Corporation (internal system) (980 records)</title>
       <link>https://www.takenaka.co.jp/newslog/2026/12/03/</link>
       <guid isPermaLink="false">2026-12-16/竹中工務店（社内利用システム）</guid>
@@ -411,6 +459,14 @@
       <title>Expert (legacy Chapro service) (count undisclosed)</title>
       <link>https://rocket-boys.co.jp/security-measures-lab/expert-chapro-old-system-api-key-data-breach-2026/</link>
       <guid isPermaLink="false">2026-12-16/エキスパート（旧「チャプロ」）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Lawson Bank (Pontama ATM and ATM stamp card system) (count undisclosed)</title>
+      <link>https://www.lawsonbank.jp/news/pdf/20261216_02_news.pdf</link>
+      <guid isPermaLink="false">2026-12-16/ローソン銀行（ぽんたまATM・ATMスタンプカードのシステム）</guid>
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
@@ -750,62 +806,6 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Ninja Tools (Ninja Blog) (count undisclosed)</title>
-      <link>https://www.ninja.co.jp/information/all_category/14127/</link>
-      <guid isPermaLink="false">2026-12-14/忍者ツールズ（忍者ブログ）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Okumura Corporation (website inquiry form) (3,800 records)</title>
-      <link>https://www.okumuragumi.co.jp/newsrelease/2026/post-81.html</link>
-      <guid isPermaLink="false">2026-12-14/奥村組（公式サイトの問い合わせフォーム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 3,800&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>TV Tokyo / BS TV Tokyo (home shopping renovation applicants, via Yamada Denki) (3,447 records)</title>
-      <link>https://www.tv-tokyo.co.jp/kaisha/pdf/20261214.pdf</link>
-      <guid isPermaLink="false">2026-12-14/テレビ東京・BSテレビ東京（通販番組のリフォーム申込者／ヤマダデンキ経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 3,447&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Yamadaya (online shop, via GoQSystem) (1,300 records)</title>
-      <link>https://www.chugoku-np.co.jp/articles/-/939493</link>
-      <guid isPermaLink="false">2026-12-14/やまだ屋（オンラインショップ／GoQSystem経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,300&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nagaoka City (Echigo Kawaguchi Onsen booking form, via Activalues) (475 records)</title>
-      <link>https://niikei.jp/2087366</link>
-      <guid isPermaLink="false">2026-12-14/長岡市（えちご川口温泉 予約フォーム／アクティバリューズ経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 475&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Adventure Inc. (skyticket bus booking My Page) (35,760 records)</title>
-      <link>https://jp.adventurekk.com/news/skyticket-bus-unauthorized-access-notice/</link>
-      <guid isPermaLink="false">2026-12-14/アドベンチャー（skyticket バス予約マイページ）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 35,760&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Vital Net (inventory management and ordering system) (count undisclosed)</title>
-      <link>https://www.vitalnet.jp/news/6969</link>
-      <guid isPermaLink="false">2026-12-14/バイタルネット（在庫管理・発注システム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

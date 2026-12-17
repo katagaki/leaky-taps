@@ -120,6 +120,54 @@
       <description>公害等調整委員会と調査の申立人に送った資料「家屋調査所有者一覧表」に、非公開とすべき16人の氏名・住所・電話番号・建物の構造・調査面積等が含まれていた。11/25に指摘を受けて判明&lt;br&gt;&lt;br&gt;件数：16人&lt;br&gt;原因：設定不備・人為的ミス</description>
     </item>
     <item>
+      <title>Hamee（iFace日本公式サイト／Yotpo経由）（26万7,982件（メールアドレス単位））</title>
+      <link>https://jp.iface.com/blogs/news/info-10021</link>
+      <guid isPermaLink="false">2026-12-17/Hamee（iFace日本公式サイト／Yotpo経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>レビュー等で利用する海外サービスYotpoから12/13に不正アクセスの連絡を受け、12/16に照合。購入者の氏名・メールアドレス・電話番号・注文番号・注文日時・購入商品名が漏えい。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：26万7,982件（メールアドレス単位）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Yotpo</description>
+    </item>
+    <item>
+      <title>富士急トラベル（旅行予約システム）（調査中）</title>
+      <link>https://www.fujikyu-travel.co.jp/news/20261217.html</link>
+      <guid isPermaLink="false">2026-12-17/富士急トラベル（旅行予約システム）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/9 21時〜12/10 9時半、サーバーソフトウェアの脆弱性を突いた不正アクセスを受け、予約データ（旅行商品名・期間・申込者名・電話番号・代金）が持ち出されたおそれ&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>彦根市（二十歳のつどいの事前申込／LivePocket・NHNテコラス経由）（調査中）</title>
+      <link>https://www.city.hikone.lg.jp/shisei/koho/press_release/8/12/31414.html</link>
+      <guid isPermaLink="false">2026-12-17/彦根市（二十歳のつどいの事前申込／LivePocket・NHNテコラス経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>事前申込に使うLivePocketのメール配信委託先NHNテコラスのサーバーへの不正アクセスで、申込者のメール送信記録（宛先アドレス）と12/6 20時半〜12/7 22時に送信したメールの件名・本文が漏えいしたおそれ。申込受付を中止&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
+    </item>
+    <item>
+      <title>海老名市（介護認定調査票の紛失／委託事業者）（3人）</title>
+      <link>https://www.city.ebina.kanagawa.jp/koho/1007115/press/1018489/1019458/1019536.html</link>
+      <guid isPermaLink="false">2026-12-17/海老名市（介護認定調査票の紛失／委託事業者）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>紛失・盗難</category>
+      <description>介護認定調査の委託先調査員が12/16、調査後に立ち寄ったスーパーで氏名・生年月日・施設名が記載された調査票を含むカバンを紛失。対象は市の申請者1人と他市の対象者2人&lt;br&gt;&lt;br&gt;件数：3人&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
+      <title>安曇野市（職員による個人情報の私的閲覧・利用）（非公表）</title>
+      <link>https://www.shinmai.co.jp/news/article/gf01dchrkio6gaeo67bqlc2g</link>
+      <guid isPermaLink="false">2026-12-17/安曇野市（職員による個人情報の私的閲覧・利用）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>内部不正</category>
+      <description>職員が業務で扱う個人情報を私的な目的で閲覧・利用していたとして、市長らが減給&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：内部不正</description>
+    </item>
+    <item>
+      <title>広尾町（保育士による家庭の情報漏えい）（非公表（1家族））</title>
+      <link>https://www.hokkaido-np.co.jp/article/1428817/</link>
+      <guid isPermaLink="false">2026-12-17/広尾町（保育士による家庭の情報漏えい）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>内部不正</category>
+      <description>会計年度任用職員の保育士が園児の家庭の情報を外部に漏らしたとして減給処分&lt;br&gt;&lt;br&gt;件数：非公表（1家族）&lt;br&gt;原因：内部不正</description>
+    </item>
+    <item>
       <title>竹中工務店（社内利用システム）（約980名（顧客・設計事務所約160名、協力会社約530名、従業員等約290名））</title>
       <link>https://www.takenaka.co.jp/newslog/2026/12/03/</link>
       <guid isPermaLink="false">2026-12-16/竹中工務店（社内利用システム）</guid>
@@ -414,6 +462,14 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>過去に提供していたサービス「旧チャプロ」のシステムが不正アクセスを受け、一部の販売代理店に関する情報の流出を確認。APIキーも漏えいした恐れがあり、不正利用料金は全額補償する（報道）&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ローソン銀行（ぽんたまATM・ATMスタンプカードのシステム）（調査中）</title>
+      <link>https://www.lawsonbank.jp/news/pdf/20261216_02_news.pdf</link>
+      <guid isPermaLink="false">2026-12-16/ローソン銀行（ぽんたまATM・ATMスタンプカードのシステム）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/15に「ぽんたまATM」等のシステムへの不正アクセスを検知しサービスを停止。12/17の続報でPontaポイント付与やクーポン発券も停止。情報漏えいの有無や影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）（最大5,440件（予約代表者名を含む法人取引データ。ほかWeb請求データ最大677件））</title>
@@ -750,62 +806,6 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>アプリを提供するブレイブソフトの「eventos」管理システムへの不正アクセスで、12/9 6時頃に登録者の氏名・居住地域・年代・性別・メールアドレスが漏えい。件数は調査中。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：調査中（アプリ登録者約4万人）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ブレイブソフト（イベント管理プラットフォーム「eventos」）</description>
-    </item>
-    <item>
-      <title>忍者ツールズ（忍者ブログ）（非公表）</title>
-      <link>https://www.ninja.co.jp/information/all_category/14127/</link>
-      <guid isPermaLink="false">2026-12-14/忍者ツールズ（忍者ブログ）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/5から不具合を突いた不正アクセスがあり、12/7にメールアドレス・暗号化されたパスワード・ブログID・ニックネーム・社内管理用識別番号の流出を確認。12/11にパスワードを無効化&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>奥村組（公式サイトの問い合わせフォーム）（約3,800件）</title>
-      <link>https://www.okumuragumi.co.jp/newsrelease/2026/post-81.html</link>
-      <guid isPermaLink="false">2026-12-14/奥村組（公式サイトの問い合わせフォーム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/2〜8に公式サイトの脆弱性を悪用されたとみられる不正アクセスがあり、問い合わせフォームの氏名・メールアドレス・電話番号・住所・問い合わせ内容が漏えい、または漏えいしたおそれ。12/8にサイトを停止し12/14に再開&lt;br&gt;&lt;br&gt;件数：約3,800件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>テレビ東京・BSテレビ東京（通販番組のリフォーム申込者／ヤマダデンキ経由）（3,447人分）</title>
-      <link>https://www.tv-tokyo.co.jp/kaisha/pdf/20261214.pdf</link>
-      <guid isPermaLink="false">2026-12-14/テレビ東京・BSテレビ東京（通販番組のリフォーム申込者／ヤマダデンキ経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>ヤマダデンキのリフォーム管理システムへの不正アクセスにより、通販番組経由でリフォームを申し込んだ利用者の氏名・住所・電話番号・見積データ・見積に使った写真が漏えいしたおそれ。メールアドレス・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：3,447人分&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ヤマダデンキ（リフォームの管理システム）</description>
-    </item>
-    <item>
-      <title>やまだ屋（オンラインショップ／GoQSystem経由）（約1,300件）</title>
-      <link>https://www.chugoku-np.co.jp/articles/-/939493</link>
-      <guid isPermaLink="false">2026-12-14/やまだ屋（オンラインショップ／GoQSystem経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>オンラインショップで使う受注管理システムが11/10〜11に不正アクセスを受け、注文者・届け先の氏名・住所等が流出。カード情報は含まない。対象者への連絡は完了&lt;br&gt;&lt;br&gt;件数：約1,300件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：GoQSystem</description>
-    </item>
-    <item>
-      <title>長岡市（えちご川口温泉 予約フォーム／アクティバリューズ経由）（475件）</title>
-      <link>https://niikei.jp/2087366</link>
-      <guid isPermaLink="false">2026-12-14/長岡市（えちご川口温泉 予約フォーム／アクティバリューズ経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>指定管理者が使うアクティバリューズの予約システムで12/5に申込結果表示機能への不正アクセスがあり、7/1〜12/5に貸切風呂・貸切岩盤浴等の予約フォームに入力された氏名・電話番号・メールアドレスが漏えいした可能性。閲覧・取得の有無は調査中&lt;br&gt;&lt;br&gt;件数：475件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクティバリューズ（talkappi）</description>
-    </item>
-    <item>
-      <title>アドベンチャー（skyticket バス予約マイページ）（約3万5,760名（バス予約2万8,336件））</title>
-      <link>https://jp.adventurekk.com/news/skyticket-bus-unauthorized-access-notice/</link>
-      <guid isPermaLink="false">2026-12-14/アドベンチャー（skyticket バス予約マイページ）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>10月公表分とは別事案。12/5〜7、不具合により他人のバス予約マイページを閲覧できる状態を悪用され、予約者・同乗者の氏名・性別・年齢、予約者のメールアドレス・電話番号・会員ID・予約情報、一部の返金口座（153件）等が流出。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：約3万5,760名（バス予約2万8,336件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>バイタルネット（在庫管理・発注システム）（調査中）</title>
-      <link>https://www.vitalnet.jp/news/6969</link>
-      <guid isPermaLink="false">2026-12-14/バイタルネット（在庫管理・発注システム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/12に在庫管理システム・発注システムの外部公開サーバーへの不正アクセスを確認し、分割発注など5機能を停止。情報漏えいの有無を含め調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
