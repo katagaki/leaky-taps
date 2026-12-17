@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）（非公表（調査中））</title>
+      <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
+      <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>12/17未明、アプリの運営を委託するSBIネオバンキングシステムから不正アクセスにより情報が漏えいしたとの報告を受けた。メールアドレス、振込先（銀行・支店・口座番号・振込金額）、アプリに登録した取引メモ、アクセストークンが対象。ひめぎんアプリの利用を停止&lt;br&gt;&lt;br&gt;件数：非公表（調査中）&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
     <item>
       <title>竹中工務店（社内利用システム）（約980名（顧客・設計事務所約160名、協力会社約530名、従業員等約290名））</title>
       <link>https://www.takenaka.co.jp/newslog/2026/12/03/</link>
@@ -174,6 +182,62 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/13 11:30〜16:40頃、署名者向け画面の認証の仕組みを悪用され、契約の署名者・CC宛先の氏名・メールアドレス・電話番号・会社名、作成者の氏名・メールアドレスが閲覧された（可能性含む）。5社6件は契約書PDFの中身も表示された。社内システムの従業員・退職者の個人情報も閲覧された。全サービスを停止し、ジンジャーサインは停止継続&lt;br&gt;&lt;br&gt;件数：159名（41社81件の契約。うち31名は閲覧をログで確認）＋従業員・退職者&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>サードウェーブ（ドスパラ／商品レビューサービス「Yotpo」経由）（メールアドレス90万7,217件（ニックネーム75,258件））</title>
+      <link>https://www.dospara.co.jp/event/info-261216.html</link>
+      <guid isPermaLink="false">2026-12-16/サードウェーブ（ドスパラ／商品レビューサービス「Yotpo」経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>12/13に商品レビューサービスを提供するYotpoから、同社の内部データシステムへの不正アクセスの報告を受けた。2015/12/28〜2026/11/20の注文に関するメールアドレス・ニックネーム・注文日時・注文番号・商品名が漏えいした可能性。氏名・住所・電話番号・カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：メールアドレス90万7,217件（ニックネーム75,258件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Yotpo</description>
+    </item>
+    <item>
+      <title>アドウェイズ（グループのメールサーバー）（4,871件（アドウェイズ4,446件・ADWAYS DEEE 425件））</title>
+      <link>https://adways.net/caution/20261216_mail/</link>
+      <guid isPermaLink="false">2026-12-16/アドウェイズ（グループのメールサーバー）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>グループのメールサーバーが10/29〜12/3に外部から接続可能な状態となっており不正アクセスを受けた。10/24〜12/1に送受信したメールのメールアドレス（従業員・元従業員・取引先・ADWAYS DEEEのサービス利用者）が外部へ漏えいしたことが判明&lt;br&gt;&lt;br&gt;件数：4,871件（アドウェイズ4,446件・ADWAYS DEEE 425件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>宇都宮市上下水道局（PAYSLE／電算システム経由）（最大約6,400人）</title>
+      <link>https://www.city.utsunomiya.lg.jp/josuido/user/ryokin/1050472.html</link>
+      <guid isPermaLink="false">2026-12-16/宇都宮市上下水道局（PAYSLE／電算システム経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>料金支払いに使うPAYSLEの決済を担う電算システムの決済ゲートウェイサーバーへの不正アクセスにより、PAYSLE登録者の氏名（漢字）と上下水道料金の請求金額が漏えいしたおそれ&lt;br&gt;&lt;br&gt;件数：最大約6,400人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
+    </item>
+    <item>
+      <title>下関市上下水道局（決済サービス／電算システム経由）（推定27件）</title>
+      <link>https://www.city.shimonoseki.lg.jp/site/kisya/167376.html</link>
+      <guid isPermaLink="false">2026-12-16/下関市上下水道局（決済サービス／電算システム経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>12/15に決済サービス事業者の電算システムから決済ゲートウェイサーバーへの不正アクセスの報告を受けた。利用者の氏名・決済金額が漏えいしたおそれ&lt;br&gt;&lt;br&gt;件数：推定27件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
+    </item>
+    <item>
+      <title>富士市（全国自治体シンポジウム2026富士市の決済／電算システム経由）（最大215名）</title>
+      <link>https://www.city.fuji.shizuoka.jp/1023050000/p007759.html</link>
+      <guid isPermaLink="false">2026-12-16/富士市（全国自治体シンポジウム2026富士市の決済／電算システム経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>11/7〜8の「地方自治と子ども施策」全国自治体シンポジウム2026富士市で決済サービスを利用した参加者の氏名・電話番号・注文番号・決済金額・支払期限・決済用URL等が、電算システムの決済ゲートウェイサーバーへの不正アクセスで漏えいしたおそれ（契約は実行委員会）&lt;br&gt;&lt;br&gt;件数：最大215名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
+    </item>
+    <item>
+      <title>鹿角市（マイナンバーカード受取予約等／アララ経由）（31件（メールアドレス））</title>
+      <link>https://news.ntv.co.jp/n/abs/category/society/ab855abd8249964651be2b393cd8e8a140</link>
+      <guid isPermaLink="false">2026-12-16/鹿角市（マイナンバーカード受取予約等／アララ経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>市のサイトで7/1〜10/31にマイナンバーカードの受け取り予約等をした市民のメールアドレス31件が、委託先のメール配信サービス「アララメッセージ」への不正アクセスで漏えい。氏名・マイナンバーは含まない&lt;br&gt;&lt;br&gt;件数：31件（メールアドレス）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アララ（アララメッセージ）</description>
+    </item>
+    <item>
+      <title>セルソース（Signaliftオンラインストア等／物流委託先スタークス経由）（約20,000件）</title>
+      <link>https://www.signalift.com/news/news-733/</link>
+      <guid isPermaLink="false">2026-12-16/セルソース（Signaliftオンラインストア等／物流委託先スタークス経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>物流委託先スタークスのクラウドロジが利用するBIツール「Metabase」への不正アクセスにより、Signalift・PAJUUオンラインストアと一部提携ECで10/23以前に配送した顧客の氏名・住所・生年月日・電話番号・メールアドレスが漏えいした可能性が極めて高い&lt;br&gt;&lt;br&gt;件数：約20,000件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：スタークス（クラウドロジ／Metabase）</description>
     </item>
     <item>
       <title>ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）（最大5,440件（予約代表者名を含む法人取引データ。ほかWeb請求データ最大677件））</title>
@@ -374,6 +438,14 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>ニュースサイト「The Bunka News」に、使用していない旧会員管理システムを経由した不正アクセスがあり（12/9判明）、会員の氏名・メールアドレス・勤務先・ログインパスワード、カードブランド・下4桁などが漏えい。12/11にサイト再開、パスワードログインを廃止しメール認証に切替&lt;br&gt;&lt;br&gt;件数：9,805件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>finetrack（ブランドサイトの公開領域）（183件）</title>
+      <link>https://www.finetrack.com/news/post-107292/</link>
+      <guid isPermaLink="false">2026-12-15/finetrack（ブランドサイトの公開領域）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>設定不備・人為的ミス</category>
+      <description>ブランドサイトの公開領域に置いたままだった2016年のメディア関係者名簿（氏名・メールアドレス・法人名）が第三者にダウンロードされ流出。12/1にサーバー管理会社が攻撃を検知&lt;br&gt;&lt;br&gt;件数：183件&lt;br&gt;原因：設定不備・人為的ミス</description>
     </item>
     <item>
       <title>ヨドバシカメラ（外部サービス連携システム）（1,043万2,119件（メールアドレス））</title>
@@ -734,78 +806,6 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>11/27にシステムの異常を検知。第三者が業務システムの脆弱性を悪用して会員情報の一部を取得し、外部への漏えいを確認。メールアドレス・氏名・プロフィール画像URL・ソーシャルログイン連携用の内部ID、一部は法人名、ごく一部は電話番号・生年月日・部署名・役職・業種・職種・所有車情報。ログインパスワード・クレジットカード情報は含まない。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：計3万8,765名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>西松屋チェーン（西松屋アプリ）（最大約214万件）</title>
-      <link>https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf</link>
-      <guid isPermaLink="false">2026-12-11/西松屋チェーン（西松屋アプリ）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/7〜8にアプリシステムへの第三者による不正アクセスがあり12/8に検知、アプリを停止。会員番号・メールアドレス・ニックネーム・郵便番号・出産予定月・子ども（最大5人）の性別と生年月・会員ランク・保有ポイント・識別IDが外部へ流出。氏名・住所・電話番号・カード情報は保有しておらず、パスワードも流出していない&lt;br&gt;&lt;br&gt;件数：最大約214万件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>トライアルホールディングス（SU-PAY電子マネー顧客管理システム）（約1万300名）</title>
-      <link>https://trial-holdings.inc/news/release/3714/</link>
-      <guid isPermaLink="false">2026-12-11/トライアルホールディングス（SU-PAY電子マネー顧客管理システム）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/7にSU-PAYの電子マネーサービス顧客管理システムへの不正アクセスを検知。メールアドレス約9,700件・会員番号約1,900件・氏名・電話番号・生年月日各約1,400件・住所約70件・性別約30件・マイナンバーカード表面画像1件の外部への漏えいを確認。カード・口座情報や残高への影響はなし。11月のプレイド経由の事案とは別&lt;br&gt;&lt;br&gt;件数：約1万300名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>パルミー（お絵かき講座パルミー）（最大7万9,057件（平文メールアドレス。ほかに暗号化メールアドレス最大25万2,675件・ハッシュ化パスワード最大15万5,471件））</title>
-      <link>https://www.palmie.jp/subscription_informations/586</link>
-      <guid isPermaLink="false">2026-12-11/パルミー（お絵かき講座パルミー）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/3 20:16〜20:30に第三者による不正アクセスがあり、暗号化されていないメールアドレス最大79,057件、暗号化されたメールアドレス最大252,675件、ハッシュ化パスワード最大155,471件が閲覧されたおそれ。その他の個人情報は対象外&lt;br&gt;&lt;br&gt;件数：最大7万9,057件（平文メールアドレス。ほかに暗号化メールアドレス最大25万2,675件・ハッシュ化パスワード最大15万5,471件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>東京テアトル（コーポレートサイトの外部サーバー）（約1,100件）</title>
-      <link>https://tdnet-pdf.kabutan.jp/20261211/140120261211595595.pdf</link>
-      <guid isPermaLink="false">2026-12-11/東京テアトル（コーポレートサイトの外部サーバー）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/5にコーポレートサイトの外部サーバーへの不正アクセスを検知し、サイト内の顧客等登録情報（氏名・メールアドレス）約1,100件が漏えいした可能性。12/4検知のTCGメンバーズ会員システムの事案との関連は調査中&lt;br&gt;&lt;br&gt;件数：約1,100件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>利府町（マイナンバーカード予約管理システム／TKC・アララ経由）（281件（メールアドレス））</title>
-      <link>https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html</link>
-      <guid isPermaLink="false">2026-12-11/利府町（マイナンバーカード予約管理システム／TKC・アララ経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>TKCのマイナンバーカード予約管理システムが使うメール配信サービス「アララメッセージ」への不正アクセスで、7/1〜10/31に予約完了・リマインドメールを受け取った281件のメールアドレスが漏えい。氏名・住所・電話番号は含まない。オンライン予約を停止&lt;br&gt;&lt;br&gt;件数：281件（メールアドレス）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アララ（アララメッセージ）</description>
-    </item>
-    <item>
-      <title>南部町（マイナンバーカード交付予約／アララ経由）（13件（メールアドレス））</title>
-      <link>https://news.yahoo.co.jp/articles/9cbbaaaff7cb62f4d71f59edebbbef72f7c7043f</link>
-      <guid isPermaLink="false">2026-12-11/南部町（マイナンバーカード交付予約／アララ経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>八戸市と同じメール配信サービス「アララメッセージ」への不正アクセスで、マイナンバーカード交付予約で登録されたメールアドレス13件が漏えい&lt;br&gt;&lt;br&gt;件数：13件（メールアドレス）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アララ（アララメッセージ）</description>
-    </item>
-    <item>
-      <title>仙台銀行（顧客情報記載書類の紛失）（6,520件）</title>
-      <link>https://www.sendaibank.co.jp/cms/view.php?no=20261211063001</link>
-      <guid isPermaLink="false">2026-12-11/仙台銀行（顧客情報記載書類の紛失）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>店舗統合に伴う誤廃棄の可能性で、佐沼支店の振込依頼書6,216件や融資稟議書・完済書類など1998/11〜2021/3の書類を紛失。氏名（社名）・住所・電話番号・生年月日・性別・口座番号・印影・借入内容を含む。外部流出の可能性は極めて低いとしている&lt;br&gt;&lt;br&gt;件数：6,520件&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>山形県（看護職員向け研修／山形県看護協会・manaable経由）（延べ3,633人）</title>
-      <link>https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangokensyusystem-fuseiaccess.html</link>
-      <guid isPermaLink="false">2026-12-11/山形県（看護職員向け研修／山形県看護協会・manaable経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>県が委託する山形県看護協会が使う研修管理システム「manaable」への不正アクセスで、受講者の氏名（ふりがな）・生年月日・性別・住所・メールアドレス・電話番号が漏えいした可能性&lt;br&gt;&lt;br&gt;件数：延べ3,633人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：manaable</description>
-    </item>
-    <item>
-      <title>NTT西日本（大学向け証明書発行サービス）（調査中）</title>
-      <link>https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf</link>
-      <guid isPermaLink="false">2026-12-11/NTT西日本（大学向け証明書発行サービス）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>コンビニ等で卒業証明書などを発行できる大学向けサービスで12/10に不審なアクセスログを確認し、サービスを停止。一部の大学で学生等の証明書が不正にダウンロードされた可能性&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>

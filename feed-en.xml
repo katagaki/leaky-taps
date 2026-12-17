@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ehime Bank (Himegin app, via SBI Neo Banking System) (count undisclosed)</title>
+      <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
+      <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
     <item>
       <title>Takenaka Corporation (internal system) (980 records)</title>
       <link>https://www.takenaka.co.jp/newslog/2026/12/03/</link>
@@ -174,6 +182,62 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 159&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Thirdwave (Dospara, via review service Yotpo) (907,217 records)</title>
+      <link>https://www.dospara.co.jp/event/info-261216.html</link>
+      <guid isPermaLink="false">2026-12-16/サードウェーブ（ドスパラ／商品レビューサービス「Yotpo」経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 907,217&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Adways (group mail server) (4,871 records)</title>
+      <link>https://adways.net/caution/20261216_mail/</link>
+      <guid isPermaLink="false">2026-12-16/アドウェイズ（グループのメールサーバー）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 4,871&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Utsunomiya City Waterworks Bureau (PAYSLE, via Densan System) (6,400 records)</title>
+      <link>https://www.city.utsunomiya.lg.jp/josuido/user/ryokin/1050472.html</link>
+      <guid isPermaLink="false">2026-12-16/宇都宮市上下水道局（PAYSLE／電算システム経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 6,400&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Shimonoseki City Waterworks Bureau (payment service, via Densan System) (27 records)</title>
+      <link>https://www.city.shimonoseki.lg.jp/site/kisya/167376.html</link>
+      <guid isPermaLink="false">2026-12-16/下関市上下水道局（決済サービス／電算システム経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 27&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Fuji City (payments for the 2026 national municipal symposium, via Densan System) (215 records)</title>
+      <link>https://www.city.fuji.shizuoka.jp/1023050000/p007759.html</link>
+      <guid isPermaLink="false">2026-12-16/富士市（全国自治体シンポジウム2026富士市の決済／電算システム経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 215&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kazuno City, Akita (My Number card pickup reservations, via Arara) (31 records)</title>
+      <link>https://news.ntv.co.jp/n/abs/category/society/ab855abd8249964651be2b393cd8e8a140</link>
+      <guid isPermaLink="false">2026-12-16/鹿角市（マイナンバーカード受取予約等／アララ経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 31&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Cellsource (Signalift online store etc., via logistics contractor Starks) (20,000 records)</title>
+      <link>https://www.signalift.com/news/news-733/</link>
+      <guid isPermaLink="false">2026-12-16/セルソース（Signaliftオンラインストア等／物流委託先スタークス経由）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 20,000&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>Netstars (StarPay-Biz for Hotel billing and payment management) (5,440 records)</title>
@@ -374,6 +438,14 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 9,805&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>finetrack (brand website public area) (183 records)</title>
+      <link>https://www.finetrack.com/news/post-107292/</link>
+      <guid isPermaLink="false">2026-12-15/finetrack（ブランドサイトの公開領域）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 183&lt;br&gt;Cause: Misconfiguration / human error</description>
     </item>
     <item>
       <title>Yodobashi Camera (external service integration system) (10,432,119 records)</title>
@@ -734,78 +806,6 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 38,765&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Nishimatsuya Chain (Nishimatsuya app) (2,140,000 records)</title>
-      <link>https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf</link>
-      <guid isPermaLink="false">2026-12-11/西松屋チェーン（西松屋アプリ）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,140,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Trial Holdings (SU-PAY e-money customer management system) (10,300 records)</title>
-      <link>https://trial-holdings.inc/news/release/3714/</link>
-      <guid isPermaLink="false">2026-12-11/トライアルホールディングス（SU-PAY電子マネー顧客管理システム）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 10,300&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Palmie (online drawing courses) (79,057 records)</title>
-      <link>https://www.palmie.jp/subscription_informations/586</link>
-      <guid isPermaLink="false">2026-12-11/パルミー（お絵かき講座パルミー）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 79,057&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Tokyo Theatres (corporate site external server) (1,100 records)</title>
-      <link>https://tdnet-pdf.kabutan.jp/20261211/140120261211595595.pdf</link>
-      <guid isPermaLink="false">2026-12-11/東京テアトル（コーポレートサイトの外部サーバー）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,100&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Rifu Town, Miyagi (My Number card reservation system, via TKC / Arara) (281 records)</title>
-      <link>https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html</link>
-      <guid isPermaLink="false">2026-12-11/利府町（マイナンバーカード予約管理システム／TKC・アララ経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 281&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nanbu Town, Aomori (My Number card reservations, via Arara) (13 records)</title>
-      <link>https://news.yahoo.co.jp/articles/9cbbaaaff7cb62f4d71f59edebbbef72f7c7043f</link>
-      <guid isPermaLink="false">2026-12-11/南部町（マイナンバーカード交付予約／アララ経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 13&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Sendai Bank (loss of documents with customer data) (6,520 records)</title>
-      <link>https://www.sendaibank.co.jp/cms/view.php?no=20261211063001</link>
-      <guid isPermaLink="false">2026-12-11/仙台銀行（顧客情報記載書類の紛失）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Loss / theft</category>
-      <description>Records affected: 6,520&lt;br&gt;Cause: Loss / theft</description>
-    </item>
-    <item>
-      <title>Yamagata Prefecture (nurse training, via Yamagata Nursing Association / manaable) (3,633 records)</title>
-      <link>https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangokensyusystem-fuseiaccess.html</link>
-      <guid isPermaLink="false">2026-12-11/山形県（看護職員向け研修／山形県看護協会・manaable経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 3,633&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>NTT West (certificate issuance service for universities) (count undisclosed)</title>
-      <link>https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf</link>
-      <guid isPermaLink="false">2026-12-11/NTT西日本（大学向け証明書発行サービス）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
