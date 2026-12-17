@@ -168,6 +168,14 @@
       <description>オンラインショップのメールマガジン配信に使うE-Grant「うちでのこづち」連携のNHNテコラス「MMDS」への12/6〜8の不正アクセスで、メールの宛先・送信者アドレス、配信記録、アドレス帳・メール文書・配信除外リスト、配送待ちメールの件名・本文等が漏えいしたものとして扱われる。対象者・件数は確認中。決済情報は含まない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
     </item>
     <item>
+      <title>jinjer（電子契約サービス「ジンジャーサイン」）（159名（41社81件の契約。うち31名は閲覧をログで確認）＋従業員・退職者）</title>
+      <link>https://jinjer.co.jp/news/post-14956/</link>
+      <guid isPermaLink="false">2026-12-16/jinjer（電子契約サービス「ジンジャーサイン」）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/13 11:30〜16:40頃、署名者向け画面の認証の仕組みを悪用され、契約の署名者・CC宛先の氏名・メールアドレス・電話番号・会社名、作成者の氏名・メールアドレスが閲覧された（可能性含む）。5社6件は契約書PDFの中身も表示された。社内システムの従業員・退職者の個人情報も閲覧された。全サービスを停止し、ジンジャーサインは停止継続&lt;br&gt;&lt;br&gt;件数：159名（41社81件の契約。うち31名は閲覧をログで確認）＋従業員・退職者&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）（最大5,440件（予約代表者名を含む法人取引データ。ほかWeb請求データ最大677件））</title>
       <link>https://www.netstars.co.jp/notification/20031/</link>
       <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
@@ -358,6 +366,14 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
       <category>設定不備・人為的ミス</category>
       <description>情報公開請求で開示したPDFが見た目上は黒塗りでもデータ上に元の文字が残っており、障害福祉サービス事業所への苦情・相談記録の通報者・受付者等1,487件が閲覧できる状態に。2020年以降の公開文書の調査で他に573件の同様の不備（報道）&lt;br&gt;&lt;br&gt;件数：計2,060件&lt;br&gt;原因：設定不備・人為的ミス</description>
+    </item>
+    <item>
+      <title>文化通信社（The Bunka News）（9,805件）</title>
+      <link>https://www.bunkanews.jp/article/information/486082/</link>
+      <guid isPermaLink="false">2026-12-15/文化通信社（The Bunka News）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>ニュースサイト「The Bunka News」に、使用していない旧会員管理システムを経由した不正アクセスがあり（12/9判明）、会員の氏名・メールアドレス・勤務先・ログインパスワード、カードブランド・下4桁などが漏えい。12/11にサイト再開、パスワードログインを廃止しメール認証に切替&lt;br&gt;&lt;br&gt;件数：9,805件&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>ヨドバシカメラ（外部サービス連携システム）（1,043万2,119件（メールアドレス））</title>
@@ -790,22 +806,6 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>コンビニ等で卒業証明書などを発行できる大学向けサービスで12/10に不審なアクセスログを確認し、サービスを停止。一部の大学で学生等の証明書が不正にダウンロードされた可能性&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>京都産業大学（証明書発行サービス／NTT西日本経由）（調査中）</title>
-      <link>https://www.kyoto-su.ac.jp/news/news-003943.html</link>
-      <guid isPermaLink="false">2026-12-11/京都産業大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>利用するNTT西日本の証明書発行サービスへの不正アクセスを受け、12/10にコンビニでの証明書発行を停止。在学生・卒業生の情報が漏えいしたかは確認中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
-    </item>
-    <item>
-      <title>国税庁（公売サイト・電子入札システム）（232人（氏名・住所等5人、メールアドレスのみ227件））</title>
-      <link>https://www.nikkei.com/article/DGXZQOUD11BGU0R11C26A2000000/</link>
-      <guid isPermaLink="false">2026-12-11/国税庁（公売サイト・電子入札システム）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/9にホームページと公売ページへの不正アクセスがあり、公売参加者5人の氏名・住所・生年月日・電話番号と227人のメールアドレスが漏えい。12/9夜から公売サイトを停止。e-Taxへの影響はなし&lt;br&gt;&lt;br&gt;件数：232人（氏名・住所等5人、メールアドレスのみ227件）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>

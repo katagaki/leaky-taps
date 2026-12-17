@@ -168,6 +168,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>jinjer (Jinjer Sign e-contract service) (159 records)</title>
+      <link>https://jinjer.co.jp/news/post-14956/</link>
+      <guid isPermaLink="false">2026-12-16/jinjer（電子契約サービス「ジンジャーサイン」）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 159&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Netstars (StarPay-Biz for Hotel billing and payment management) (5,440 records)</title>
       <link>https://www.netstars.co.jp/notification/20031/</link>
       <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
@@ -358,6 +366,14 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
       <category>Misconfiguration / human error</category>
       <description>Records affected: 2,060&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>Bunka Tsushinsha (The Bunka News) (9,805 records)</title>
+      <link>https://www.bunkanews.jp/article/information/486082/</link>
+      <guid isPermaLink="false">2026-12-15/文化通信社（The Bunka News）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 9,805&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Yodobashi Camera (external service integration system) (10,432,119 records)</title>
@@ -790,22 +806,6 @@
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Kyoto Sangyo University (certificate issuance, via NTT West) (count undisclosed)</title>
-      <link>https://www.kyoto-su.ac.jp/news/news-003943.html</link>
-      <guid isPermaLink="false">2026-12-11/京都産業大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>National Tax Agency (public auction site / e-bidding system) (232 records)</title>
-      <link>https://www.nikkei.com/article/DGXZQOUD11BGU0R11C26A2000000/</link>
-      <guid isPermaLink="false">2026-12-11/国税庁（公売サイト・電子入札システム）</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 232&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
