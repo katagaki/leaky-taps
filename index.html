@@ -54,6 +54,7 @@
             <button type="button" data-view="calendar" aria-pressed="true">日別</button>
             <button type="button" data-view="total" aria-pressed="false">累計</button>
             <button type="button" data-view="sector" aria-pressed="false">業種別</button>
+            <button type="button" data-view="vendor" aria-pressed="false">委託先別</button>
           </div>
         </div>
       </div>
@@ -66,6 +67,10 @@
       <div id="view-sector" class="sector-view" hidden>
         <div id="sector-chart" class="sector-chart"></div>
         <p class="chart-foot">業種は組織名から推定しています。委託先経由の事案は、委託元の組織の業種に含めています。「計」は公表された件数の単純合計です。</p>
+      </div>
+      <div id="view-vendor" class="vendor-view" hidden>
+        <div id="vendor-chart" class="vendor-chart"></div>
+        <p class="chart-foot">委託元が3組織以上ある委託先を、影響を受けた組織の数が多い順に並べています。点にカーソルを合わせると組織名と公表日を表示します。白い線は委託先自身が公表した日です。横軸は初報からの日数で、60日を超えた分は右端にまとめています。</p>
       </div>
     </section>
 

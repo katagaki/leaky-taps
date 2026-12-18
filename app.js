@@ -9,7 +9,7 @@
     .map((r) => ({ ...r, sector: sectorOf(r), src: r.src.map((s) => (s.startsWith("rb:") ? RB + s.slice(3) : s)) }));
   const SECTOR_LABEL = Object.fromEntries(SECTORS);
 
-  const state = { q: "", month: "", cause: "", sector: "", size: "", day: "", sortKey: "d", sortDir: -1 };
+  const state = { q: "", month: "", cause: "", sector: "", via: "", size: "", day: "", sortKey: "d", sortDir: -1 };
 
   const $ = (sel) => document.querySelector(sel);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -256,10 +256,55 @@
     render();
   });
 
+  // ── Vendor cascades ──────────────────────────────────────────
+  const vendorBox = $("#vendor-chart");
+  const SPAN = 60, VENDOR_TOP = 20;
+  const xPos = (days) => (Math.sqrt(Math.min(days, SPAN) / SPAN) * 100).toFixed(2);
+  function buildVendors() {
+    if (vendorBox.childElementCount) return;
+    const groups = new Map();
+    rows.forEach((r) => { if (r.via) { if (!groups.has(r.via)) groups.set(r.via, []); groups.get(r.via).push(r); } });
+    const list = [...groups].filter(([, c]) => c.length >= 3).map(([via, clients]) => {
+      const self = rows.find((r) => r.ja === via);
+      const t0 = Math.min(...clients.map((r) => toUTC(r.d)), self ? toUTC(self.d) : Infinity);
+      const off = (iso) => Math.round((toUTC(iso) - t0) / 864e5);
+      const last = Math.max(...clients.map((r) => off(r.d)), self ? off(self.d) : 0);
+      return { via, clients, self, off, last };
+    }).sort((x, y) => y.clients.length - x.clients.length);
+    const shortCount = {};
+    list.forEach((v) => { shortCount[orgName(v.via)] = (shortCount[orgName(v.via)] || 0) + 1; });
+    const label = (via) => (shortCount[orgName(via)] > 1 ? via : orgName(via));
+    const ticks = [0, 1, 7, 14, 30, 60];
+    vendorBox.innerHTML = `<div class="vendor-axis" aria-hidden="true"><span></span><span></span><span class="vendor-ticks">${ticks.map((t) => `<b class="t${t}" style="left: ${xPos(t)}%">${t === SPAN ? t + "日〜" : t ? t + "日" : "初報"}</b>`).join("")}</span><span></span></div>` +
+      list.map((v, i) => `<button type="button" class="vendor-row"${i >= VENDOR_TOP ? " hidden" : ""} data-via="${esc(v.via)}" aria-pressed="false" aria-label="${esc(label(v.via))}：${v.clients.length}組織、${v.last}日間">
+        <span class="vendor-name">${esc(label(v.via))}</span>
+        <span class="vendor-count">${fmt(v.clients.length)}組織</span>
+        <span class="vendor-strip">${v.self ? `<i class="vendor-self" style="left: ${xPos(v.off(v.self.d))}%" title="${esc(fmtDate(v.self.d))}　委託先の公表"></i>` : ""}${v.clients.map((r) => `<i style="left: ${xPos(v.off(r.d))}%" title="${esc(fmtDate(r.d))}　${esc(orgName(r.ja))}"></i>`).join("")}</span>
+        <span class="vendor-span">${v.last ? `${fmt(v.last)}日間` : "同日"}</span>
+      </button>`).join("") +
+      (list.length > VENDOR_TOP ? `<button type="button" class="ghost vendor-more">すべて表示（${list.length}社）</button>` : "");
+    markVendor();
+  }
+  function markVendor() {
+    vendorBox.querySelectorAll(".vendor-row").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.via === state.via)));
+  }
+  vendorBox.addEventListener("click", (e) => {
+    if (e.target.closest(".vendor-more")) {
+      vendorBox.querySelectorAll(".vendor-row[hidden]").forEach((r) => { r.hidden = false; });
+      e.target.closest(".vendor-more").remove();
+      return;
+    }
+    const b = e.target.closest(".vendor-row");
+    if (!b) return;
+    state.via = state.via === b.dataset.via ? "" : b.dataset.via;
+    render();
+  });
+
   // ── Calendar / cumulative switch ─────────────────────────────
   const VIEWS = {
     calendar: { title: "日別の公表件数", hint: "日付をクリックすると表を絞り込みます。もう一度クリックすると解除します。" },
     total: { title: "漏えい件数の累計", hint: "グラフをクリックすると、その日の事案で表を絞り込みます。もう一度クリックすると解除します。" },
+    vendor: { title: "委託先ごとの被害の広がり", hint: "点は委託元の組織が公表した日で、委託先の初報からの日数で並べています。委託先をクリックすると表を絞り込みます。" },
     sector: { title: "業種別の事案数", hint: "業種をクリックすると表を絞り込みます。もう一度クリックすると解除します。" },
   };
   function setView(view) {
@@ -268,12 +313,14 @@
     $("#view-calendar").hidden = view !== "calendar";
     $("#view-total").hidden = view !== "total";
     $("#view-sector").hidden = view !== "sector";
+    $("#view-vendor").hidden = view !== "vendor";
     $("#cal-legend").hidden = view !== "calendar";
     $("#cal-title").textContent = VIEWS[view].title;
     $("#view-hint").textContent = VIEWS[view].hint;
     tip.hidden = true;
     if (view === "total") buildTotal();
     if (view === "sector") buildSectors();
+    if (view === "vendor") buildVendors();
     try { localStorage.setItem("view", view); } catch {}
   }
   document.querySelectorAll(".switcher button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
@@ -298,7 +345,7 @@
   causeSel.addEventListener("change", (e) => { state.cause = e.target.value; render(); });
   $("#f-size").addEventListener("change", (e) => { state.size = e.target.value; render(); });
   $("#clear").addEventListener("click", () => {
-    Object.assign(state, { q: "", month: "", cause: "", sector: "", size: "", day: "" });
+    Object.assign(state, { q: "", month: "", cause: "", sector: "", via: "", size: "", day: "" });
     $("#q").value = ""; monthSel.value = ""; causeSel.value = ""; sectorSel.value = ""; $("#f-size").value = "";
     render();
   });
@@ -317,6 +364,7 @@
     if (state.month && !r.d.startsWith(state.month)) return false;
     if (state.cause && r.cause !== state.cause) return false;
     if (state.sector && r.sector !== state.sector) return false;
+    if (state.via && r.via !== state.via && r.ja !== state.via) return false;
     if (state.size === "known" && r.n == null) return false;
     if (state.size === "unknown" && r.n != null) return false;
     if (/^\d+$/.test(state.size) && !(r.n >= Number(state.size))) return false;
@@ -451,6 +499,7 @@
     if (state.day) cal.querySelector(`.day[data-date="${state.day}"]`)?.classList.add("selected");
     markTotalDay();
     markSector();
+    markVendor();
   }
 
   buildCalendar();
