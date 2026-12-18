@@ -430,7 +430,7 @@ scrub.addEventListener("input", () => { state.t = Number(scrub.value); setPlayin
 addEventListener("keydown", (e) => {
   if (e.code === "Space" && !e.target.closest("input, select, button")) { e.preventDefault(); setPlaying(!state.playing); }
 });
-$("#links").addEventListener("change", (e) => { state.links = e.target.checked; if (!state.links) setFocus(null); });
+$("#links").addEventListener("change", (e) => { state.links = e.target.checked; refreshFocus(); });
 
 // ── Side panel ───────────────────────────────────────────────
 const recent = $("#recent");
@@ -512,10 +512,26 @@ function showTip(target, x, y) {
 function hideTip() { tip.hidden = true; tip.style.pointerEvents = ""; marker.visible = false; }
 
 // Hovering or pinning anything that belongs to a chain lights up the whole chain.
+// `groups` lights chains; `leaks`, when set, narrows the lit columns and arcs to one selected leak's own chain.
 let focus = null;
-function setFocus(g) { focus = g && state.links ? downstream(g) : null; }
+function setFocus(g) { focus = g && state.links ? { groups: downstream(g), leaks: null } : null; }
+function leakFocus(r) {
+  const leaks = new Set([r]), lit = new Set();
+  if (state.links) {
+    for (let g = r.group, seen = new Set(); g && !seen.has(g); g = g.hub && g.hub.group) {
+      seen.add(g);
+      lit.add(g);
+      if (g.hub) leaks.add(g.hub);
+    }
+    if (r.hubOf) downstream(r.hubOf).forEach((g) => { lit.add(g); g.members.forEach((m) => leaks.add(m)); });
+  }
+  return { groups: lit, leaks };
+}
 const groupOf = (target) => target && (target.g || target.r.hubOf || target.r.group) || null;
-function refreshFocus() { setFocus(state.pinGroup || groupOf(pinned) || groupOf(hovered)); }
+function refreshFocus() {
+  if (pinned && pinned.r && !state.pinGroup) { focus = leakFocus(pinned.r); return; }
+  setFocus(state.pinGroup || groupOf(pinned) || groupOf(hovered));
+}
 
 function pick(e) {
   const rect = renderer.domElement.getBoundingClientRect();
@@ -611,7 +627,7 @@ groupsEl.addEventListener("click", (e) => {
 const GROW_MS = 450, ARC_MS = 700, FADE_SEC = 0.09;
 const COL_W = 0.035;
 const C_HUB = new THREE.Color(0xffd7d9), C_HUB_OLD = new THREE.Color(0x9e6368), C_HUB_DIM = new THREE.Color(0x3a2a2b);
-const inFocus = (r) => focus && ((r.group && focus.has(r.group)) || (r.hubOf && focus.has(r.hubOf)));
+const inFocus = (r) => focus && (focus.leaks ? focus.leaks.has(r) : (r.group && focus.groups.has(r.group)) || (r.hubOf && focus.groups.has(r.hubOf)));
 const dimTarget = (r) => (focus && !inFocus(r) ? 1 : 0);
 const clamp01 = (x) => Math.min(1, Math.max(0, x));
 let last = performance.now();
@@ -687,7 +703,7 @@ function tick(now) {
     const since = now - a.r.born;
     const prog = Math.min(1, since / ARC_MS);
     a.line.geometry.setDrawRange(0, Math.ceil(prog * (ARC_N + 1)));
-    const lit = !!(focus && focus.has(a.g));
+    const lit = !!(focus && focus.groups.has(a.g) && (!focus.leaks || focus.leaks.has(a.r)));
     const fade = clamp01((age - RECENT_DAYS) / 30);
     const litOp = Math.max(0.55, 0.92 - a.g.members.length * 0.0012);
     const baseOp = (freshOp - (freshOp - oldOp) * fade) * (1 - 0.3 * flat * fade);
@@ -723,7 +739,7 @@ function tick(now) {
     m.visible = state.links && t >= g.firstDay;
     if (!m.visible) return;
     if (!reduceMotion) m.rotation.y = now / 1200;
-    const lit = !!(focus && focus.has(g));
+    const lit = !!(focus && focus.groups.has(g));
     const hasRecent = g.members.some((r) => r.day <= t && t - r.day < RECENT_DAYS);
     m.userData.dim += ((focus && !lit ? 1 : 0) - m.userData.dim) * smooth;
     const base = lit || hasRecent ? C_HUB : C_HUB_OLD;
