@@ -678,7 +678,7 @@ function tick(now) {
     if (r.n == null) tmpC.copy(C_UNK_FRESH).lerp(C_UNK_OLD, colorFade);
     else tmpC.copy(C_FRESH).lerp(C_OLD, colorFade);
     r.dim += (dimTarget(r) - r.dim) * smooth;
-    tmpC.multiplyScalar(1 - 0.82 * r.dim);
+    tmpC.multiplyScalar(1 - 0.95 * r.dim);
     columns.setColorAt(i, tmpC);
   }
   columns.count = count;
