@@ -6,7 +6,151 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Care Work Foundation (seminar application system, via Resaien) (21,943 records)</title>
+      <link>https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf</link>
+      <guid isPermaLink="false">2026-12-18/介護労働安定センター（各種セミナー等の申込システム／リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 21,943&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Ministry of Health, Labour and Welfare (care employer training, via Resaien) (992 records)</title>
+      <link>https://www.mhlw.go.jp/stf/newpage_78151.html</link>
+      <guid isPermaLink="false">2026-12-18/厚生労働省（介護労働者雇用管理責任者講習／リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 992&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Ministry of Health, Labour and Welfare / All-Japan Federation of National Health Insurance Organizations (care service systems) (count undisclosed)</title>
+      <link>https://www.mhlw.go.jp/stf/newpage_78152.html</link>
+      <guid isPermaLink="false">2026-12-18/厚生労働省・国民健康保険中央会（介護サービス情報公表システム・電子請求受付システム）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Ehime Prefecture (care and disability welfare training, via Resaien) (4,092 records)</title>
+      <link>https://www.pref.ehime.jp/page/167123.html</link>
+      <guid isPermaLink="false">2026-12-18/愛媛県（介護・障がい福祉の研修／介護労働安定センター・リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 4,092&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Gifu Prefecture (care and disability welfare training, via Resaien) (883 records)</title>
+      <link>https://www.pref.gifu.lg.jp/site/pressrelease/532916.html</link>
+      <guid isPermaLink="false">2026-12-18/岐阜県（介護・障害福祉研修／リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 883&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Mie Prefecture (care training, via Resaien) (270 records)</title>
+      <link>https://www.pref.mie.lg.jp/TOPICS/m0015900144.htm</link>
+      <guid isPermaLink="false">2026-12-18/三重県（介護関係研修／介護労働安定センター・リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 270&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Yamagata Prefecture (introductory care training, via Resaien) (128 records)</title>
+      <link>https://www.pref.yamagata.jp/090002/kourei.html</link>
+      <guid isPermaLink="false">2026-12-18/山形県（介護未経験者向け入門研修／リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 128&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kagawa Prefecture (care worker seminars, via Resaien) (123 records)</title>
+      <link>https://news.yahoo.co.jp/articles/d7a8418bf9ccbda28c7eae64bbebae4d4d64958b</link>
+      <guid isPermaLink="false">2026-12-18/香川県（介護職員向けセミナー／リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 123&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Miyazaki Prefecture (introductory care training, via Resaien) (count undisclosed)</title>
+      <link>https://www.pref.miyazaki.lg.jp/choju/press/2026/12/20261218151428.html</link>
+      <guid isPermaLink="false">2026-12-18/宮崎県（介護に関する入門的研修／リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Okayama Prefecture (care training, via Resaien) (count undisclosed)</title>
+      <link>https://www.pref.okayama.lg.jp/page/1071505.html</link>
+      <guid isPermaLink="false">2026-12-18/岡山県（介護関係研修／リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Gifu Prefectural Board of Education (overseas programs for high school students, via Meitetsu World Travel) (114 records)</title>
+      <link>https://www.pref.gifu.lg.jp/site/pressrelease/532896.html</link>
+      <guid isPermaLink="false">2026-12-18/岐阜県教育委員会（農業高校生海外実習派遣・海外交流支援／名鉄観光サービス経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 114&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>JR East (eki-net / JRE ID) (13,336 records)</title>
+      <link>https://internet.watch.impress.co.jp/docs/news/2166125.html</link>
+      <guid isPermaLink="false">2026-12-18/JR東日本（えきねっと／JRE ID）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 13,336&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Mercari (service usage status management system) (7,216 records)</title>
+      <link>https://about.mercari.com/press/news/articles/20261218_incidentreport/</link>
+      <guid isPermaLink="false">2026-12-18/メルカリ（サービス利用状態の管理システム）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 7,216&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>M3 (overseas subsidiaries&apos; physician panel research) (count undisclosed)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261218599466.pdf</link>
+      <guid isPermaLink="false">2026-12-18/エムスリー（海外子会社の医師パネル市場調査）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>FCE (FCE Prompt Gate) (8,202 records)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261218599517.pdf</link>
+      <guid isPermaLink="false">2026-12-18/FCE（FCEプロンプトゲート）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 8,202&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Sodick (Sodick Supply online ordering system) (count undisclosed)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261218599492.pdf</link>
+      <guid isPermaLink="false">2026-12-18/ソディック（ソディックサプライWeb注文システム）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Meiko Network Japan (Meiko Career Partners&apos; Japany) (30,085 records)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261218599331.pdf</link>
+      <guid isPermaLink="false">2026-12-18/明光ネットワークジャパン（明光キャリアパートナーズ「Japany」）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 30,085&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Flobal (piping parts online store, via Yotpo) (82,653 records)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261218599246.pdf</link>
+      <guid isPermaLink="false">2026-12-18/フローバル（配管部品EC／Yotpo経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 82,653&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
     <item>
       <title>Ehime Bank (Himegin app, via SBI Neo Banking System) (count undisclosed)</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
@@ -214,6 +358,62 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Furyu (FURYU HOBBY MALL) (129,000 records)</title>
+      <link>https://www.furyu.jp/news/2026/12/information/</link>
+      <guid isPermaLink="false">2026-12-17/フリュー（FURYU HOBBY MALL）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 129,000&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>At Home (Members Point for member agencies, via Creansmaerd) (93,093 records)</title>
+      <link>https://www.athome.co.jp/corporate/news/topics/oshirase2-202612/</link>
+      <guid isPermaLink="false">2026-12-17/アットホーム（加盟店向け「メンバーズポイント」／クレアンスメアード経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 93,093&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>SS Bodyguard (security goods online store) (634 records)</title>
+      <link>https://www.body-guard.jp/blog/page-27269.html</link>
+      <guid isPermaLink="false">2026-12-17/エスエスボディーガード（防犯グッズの販売店ボディーガード）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 634&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Kyoritsu Women&apos;s University / Junior College (kyonet campus portal) (count undisclosed)</title>
+      <link>https://www.kyoritsu-wu.ac.jp/emergency/detail.html?id=6511</link>
+      <guid isPermaLink="false">2026-12-17/共立女子大学・共立女子短期大学（学内ポータル「kyonet」等）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Tokyo Metropolitan Government (psychiatric care training, via manaable) (1,190 records)</title>
+      <link>https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121741</link>
+      <guid isPermaLink="false">2026-12-17/東京都（措置入院者退院後支援研修等／日本精神科看護協会・manaable経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 1,190&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Gifu Prefecture (national reservoir forum, via Meitetsu World Travel) (537 records)</title>
+      <link>https://www.pref.gifu.lg.jp/site/pressrelease/532583.html</link>
+      <guid isPermaLink="false">2026-12-17/岐阜県（全国ため池フォーラム／名鉄観光サービス経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 537&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Gifu Prefecture (decarbonization study tour, via Meitetsu World Travel) (330 records)</title>
+      <link>https://www.pref.gifu.lg.jp/site/pressrelease/532667.html</link>
+      <guid isPermaLink="false">2026-12-17/岐阜県（脱炭素社会ぎふを支える人づくりツアー／名鉄観光サービス経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 330&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>Takenaka Corporation (internal system) (980 records)</title>
@@ -480,12 +680,12 @@
       <description>Records affected: 1,536&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
-      <title>FiNANCiE (Oshikatsu Plus) (count undisclosed)</title>
-      <link>https://rocket-boys.co.jp/security-measures-lab/financie-oshikatsu-plus-data-breach-3723-2026/</link>
+      <title>FiNANCiE (Oshikatsu Plus) (3,723 records)</title>
+      <link>https://www.corp.financie.jp/posts/KcGQABpK</link>
       <guid isPermaLink="false">2026-12-16/フィナンシェ（推し活プラス）</guid>
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+      <description>Records affected: 3,723&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Shiro (SHIRO online store) (count undisclosed)</title>
@@ -534,6 +734,14 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 16,689&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Takakuwa Art Printing (Hako Meister) (15,641 records)</title>
+      <link>https://hako.wave.jp/news/news_20261216_1</link>
+      <guid isPermaLink="false">2026-12-16/高桑美術印刷（箱マイスター）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 15,641&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Yao Kumagawa (via Check Inn) (count undisclosed)</title>
@@ -598,214 +806,6 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 357&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Fukagawa City, Hokkaido (furusato nozei contractor Cyber Record) (13,000 records)</title>
-      <link>https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html</link>
-      <guid isPermaLink="false">2026-12-15/深川市（ふるさと納税受託業者サイバーレコード）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 13,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kikuchi City, Kumamoto (two municipal nurseries, via UniFa Lukumi) (count undisclosed)</title>
-      <link>https://www.kumanichi.com/articles/2069017</link>
-      <guid isPermaLink="false">2026-12-15/菊池市（市立保育園2園／ユニファ「ルクミー」経由）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Mitsubishi Motors Finance (website chat service, via ChatPlus) (27,082 records)</title>
-      <link>https://www.mmc-dia-finance.com/news/pdf/news_261215.pdf</link>
-      <guid isPermaLink="false">2026-12-15/三菱自動車ファイナンス（ホームページのチャットサービス／チャットプラス経由）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 27,082&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Sapporo City (Sapporo-ken Smart App) (772 records)</title>
-      <link>https://news.yahoo.co.jp/articles/e7d19025a027ac8cfc9f559da91e0833a75217dd</link>
-      <guid isPermaLink="false">2026-12-15/札幌市（さっぽろ圏スマートアプリ）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 772&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>I-NET (information systems for service stations) (count undisclosed)</title>
-      <link>https://www.inet.co.jp/news/2026/20261215.html</link>
-      <guid isPermaLink="false">2026-12-15/アイネット（サービスステーション向け情報系システム）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Nikkei HR (CareerEdu and Shakaijin Kisoryoku Shindan) (count undisclosed)</title>
-      <link>https://www.nikkeihr.co.jp/news/2026/1215646.html</link>
-      <guid isPermaLink="false">2026-12-15/日経HR（キャリエデュ・社会人基礎力診断）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>OBC (event registrants, via eventos) (10,515 records)</title>
-      <link>https://corp.obc.co.jp/news/info261215</link>
-      <guid isPermaLink="false">2026-12-15/オービックビジネスコンサルタント（イベント登録者／eventos経由）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 10,515&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Chiba Prefectural University of Health Sciences (academic affairs system) (count undisclosed)</title>
-      <link>https://www.pref.chiba.lg.jp/hoidai/sotsugyose/system-sotsugyose-information.html</link>
-      <guid isPermaLink="false">2026-12-15/千葉県立保健医療大学（教務システム）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Orico Auto Leasing (lease calculation system) (count undisclosed)</title>
-      <link>https://www.oal-net.co.jp/topics/pdf/news20261215.pdf</link>
-      <guid isPermaLink="false">2026-12-15/オリコオートリース（リース料計算システム）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>COLOPL (some work devices, via Josys) (146 records)</title>
-      <link>https://i.colopl.co.jp/news/other/2026121502.php</link>
-      <guid isPermaLink="false">2026-12-15/コロプラ（一部の業務用端末／ジョーシス経由）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 146&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Ties (registration page data sent to analytics service) (40,660 records)</title>
-      <link>https://www.ee-ties.com/news/435984/</link>
-      <guid isPermaLink="false">2026-12-15/タイズ（登録ページの個人情報を分析サービスへ送信）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 40,660&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Densan System (payment gateway server) (9,435 records)</title>
-      <link>https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf</link>
-      <guid isPermaLink="false">2026-12-15/電算システム（決済ゲートウェイサーバー）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 9,435&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Japan Finance Corporation (e-contract service, JFC Direct, etc.) (13 records)</title>
-      <link>https://www.jfc.go.jp/n/info/info_bn/news261215b.html</link>
-      <guid isPermaLink="false">2026-12-15/日本政策金融公庫（電子契約サービス・日本公庫ダイレクト等）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Phishing / account takeover</category>
-      <description>Records affected: 13&lt;br&gt;Cause: Phishing / account takeover</description>
-    </item>
-    <item>
-      <title>Tokai Television (Aichi Kenmin no Hi 2026 event applicants, via LivePocket and NHN Techorus) (2,602 records)</title>
-      <link>https://www.pref.aichi.jp/press-release/aichiday20261215.html</link>
-      <guid isPermaLink="false">2026-12-15/東海テレビ放送（あいち県民の日記念イベント2026の申込者／LivePocket・NHNテコラス経由）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 2,602&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Comdesign (CT-e1 cloud CTI) (3 records)</title>
-      <link>https://comdesign.co.jp/news/20261215/</link>
-      <guid isPermaLink="false">2026-12-15/コムデザイン（クラウドCTI「CT-e1」）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 3&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>dinos (LINE messaging contractor FLINTERS misconfiguration) (4,036,002 records)</title>
-      <link>https://dinos-corp.co.jp/whatsnew/2026/12/post-61.html</link>
-      <guid isPermaLink="false">2026-12-15/dinos（LINEメッセージ配信の委託先FLINTERSの設定不備）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 4,036,002&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Osaka City (improper redaction in disclosed documents) (2,060 records)</title>
-      <link>https://news.yahoo.co.jp/articles/03502e6158930693a04764999bd9f94d2e3e2cc3</link>
-      <guid isPermaLink="false">2026-12-15/大阪市（情報公開文書の黒塗り処理不備）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 2,060&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Bunka Tsushinsha (The Bunka News) (9,805 records)</title>
-      <link>https://www.bunkanews.jp/article/information/486082/</link>
-      <guid isPermaLink="false">2026-12-15/文化通信社（The Bunka News）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 9,805&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>finetrack (brand website public area) (183 records)</title>
-      <link>https://www.finetrack.com/news/post-107292/</link>
-      <guid isPermaLink="false">2026-12-15/finetrack（ブランドサイトの公開領域）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 183&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>JEED (online interviews for vocational training, via Uchida Human Development) (1,056 records)</title>
-      <link>https://www.jeed.go.jp/js/topics/f4p65v000000bmzu-att/f4p65v000000bn19.pdf</link>
-      <guid isPermaLink="false">2026-12-15/高齢・障害・求職者雇用支援機構（職業訓練のオンライン面談／ウチダ人材開発センタ）</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 1,056&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Yodobashi Camera (external service integration system) (10,432,119 records)</title>
-      <link>https://www.watch.impress.co.jp/docs/news/2164608.html</link>
-      <guid isPermaLink="false">2026-12-14/ヨドバシカメラ（外部サービス連携システム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 10,432,119&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>JustSystems (Just MyShop) (1,485,216 records)</title>
-      <link>https://www.justmyshop.com/top/info/info_2026121401.html</link>
-      <guid isPermaLink="false">2026-12-14/ジャストシステム（Just MyShop）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,485,216&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Libero (Shataku Rakutto NAVI employee portal) (4,558 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261214596253.pdf</link>
-      <guid isPermaLink="false">2026-12-14/リベロ（社宅ラクっとNAVI 従業員向けマイページ）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 4,558&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>JBCC (Qanat Universe data integration service) (count undisclosed)</title>
-      <link>https://www.jbcc.co.jp/news/2026/12/14/8674.html</link>
-      <guid isPermaLink="false">2026-12-14/JBCC（データ連携サービス「Qanat Universe」）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Manyo Club (booking forms at four Manyo-no-Yu spas, via Activalues) (3,132 records)</title>
-      <link>https://manyo.co.jp/onsen_news/oshirase-20261214-01/</link>
-      <guid isPermaLink="false">2026-12-14/万葉倶楽部（万葉の湯4施設の申込フォーム／アクティバリューズ経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 3,132&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Meijo University (certificate issuance, via NTT West) (count undisclosed)</title>
-      <link>https://www.meijo-u.ac.jp/news/detail_34113.html</link>
-      <guid isPermaLink="false">2026-12-14/名城大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
