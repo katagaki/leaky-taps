@@ -80,12 +80,12 @@
       <description>Records affected: 222,409&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
-      <title>VisasQ (group services) (count undisclosed)</title>
+      <title>VisasQ (group services) (6,900 records)</title>
       <link>https://www.release.tdnet.info/inbs/140120261217598083.pdf</link>
       <guid isPermaLink="false">2026-12-17/ビザスク（グループサービス）</guid>
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+      <description>Records affected: 6,900&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Yoji Katsudo Kenkyukai (official website defacement) (count undisclosed)</title>
@@ -166,6 +166,54 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>Insider misconduct</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Insider misconduct</description>
+    </item>
+    <item>
+      <title>Konami Digital Entertainment (Konami Style) (2,240,000 records)</title>
+      <link>https://www.konami.com/games/corporate/ja/news/notice/20261217/</link>
+      <guid isPermaLink="false">2026-12-17/コナミデジタルエンタテインメント（コナミスタイル）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 2,240,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Konami Sports (former online shop, via Konami Digital Entertainment) (390,000 records)</title>
+      <link>https://www.konami.com/sportsclub/corporate/notice/2026/12/17/</link>
+      <guid isPermaLink="false">2026-12-17/コナミスポーツ（旧オンラインショップ／コナミデジタルエンタテインメント経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 390,000&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>BANDAI SPIRITS (Premium Bandai event venue pickup, vendor&apos;s event management service) (41,807 records)</title>
+      <link>https://bandai-a.akamaihd.net/corp/press/100001508625908.pdf</link>
+      <guid isPermaLink="false">2026-12-17/BANDAI SPIRITS（プレミアムバンダイのイベント会場受取機能／委託先のイベント管理サービス）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 41,807&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Association for Real Estate Securitization (ARES Certified Master program system) (5,410 records)</title>
+      <link>https://www.ares.or.jp/news/uploads/20261217_kojinjoho.pdf</link>
+      <guid isPermaLink="false">2026-12-17/不動産証券化協会（認定マスター資格制度の情報管理システム）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 5,410&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Willgate (content production platform &quot;Editoru&quot;) (2,300 records)</title>
+      <link>https://www.willgate.co.jp/10541/</link>
+      <guid isPermaLink="false">2026-12-17/ウィルゲート（コンテンツ制作プラットフォーム「エディトル」）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 2,300&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Video Research (data delivery system &quot;VR-CIP&quot;) (count undisclosed)</title>
+      <link>https://www.videor.co.jp/press/2026/261217.html</link>
+      <guid isPermaLink="false">2026-12-17/ビデオリサーチ（データ提供システム「VR-CIP」）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Takenaka Corporation (internal system) (980 records)</title>
@@ -472,6 +520,22 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Obayashi Road (construction daily report system) (count undisclosed)</title>
+      <link>https://www.obayashi-road.co.jp/news/10142.html</link>
+      <guid isPermaLink="false">2026-12-16/大林道路（工事日報システム）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Japan Health Insurance Association Kyoto Branch (unauthorized subcontracting by health checkup provider) (16,689 records)</title>
+      <link>https://www.kyoukaikenpo.or.jp/shibu/kyoto/news/r08_dec/7451.html</link>
+      <guid isPermaLink="false">2026-12-16/全国健康保険協会京都支部（健診実施機関の無断再委託）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 16,689&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Netstars (StarPay-Biz for Hotel billing and payment management) (5,440 records)</title>
       <link>https://www.netstars.co.jp/notification/20031/</link>
       <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
@@ -739,70 +803,6 @@
       <title>Sapporo University (certificate issuance, via NTT West) (count undisclosed)</title>
       <link>https://www.sapporo-u.ac.jp/news/su-news/2026/12145400.html</link>
       <guid isPermaLink="false">2026-12-14/札幌大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Hitomile (Kakuyasu online shopping) (1,291,116 records)</title>
-      <link>https://www.hitomile.co.jp/topics/20261214_notice.html</link>
-      <guid isPermaLink="false">2026-12-14/ひとまいる（カクヤス ネットショッピング）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,291,116&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Lacoste Japan (official online store) (26,701 records)</title>
-      <link>https://www.lacoste.jp/important-annoucement</link>
-      <guid isPermaLink="false">2026-12-14/ラコステ ジャパン（ラコステ公式オンラインストア）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 26,701&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Densan (data transmission service and medical-institution system) (348,329 records)</title>
-      <link>https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/</link>
-      <guid isPermaLink="false">2026-12-14/デンサン（データ伝送業務・医療機関向けシステム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 348,329&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Valor Holdings (group employee data) (140,536 records)</title>
-      <link>https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf</link>
-      <guid isPermaLink="false">2026-12-14/バローホールディングス（グループ従業員情報）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 140,536&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nippon Television Network (internal business system) (52 records)</title>
-      <link>https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/</link>
-      <guid isPermaLink="false">2026-12-14/日本テレビ放送網（業務システム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 52&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Chita Medias Network (Medias app) (4 records)</title>
-      <link>https://www.medias.co.jp/news/news0209556/</link>
-      <guid isPermaLink="false">2026-12-14/知多メディアスネットワーク（メディアスアプリ）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 4&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>General Insurance Association of Japan (agent and qualification information system) (20,868 records)</title>
-      <link>https://www.sonpo-dairiten.jp/oshirase/incident20261214.html</link>
-      <guid isPermaLink="false">2026-12-14/日本損害保険協会（募集人・資格情報システム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 20,868&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Hokkaido Marathon Organizing Committee (official app, via eventos) (count undisclosed)</title>
-      <link>https://hokkaido-marathon.com/info/13943/</link>
-      <guid isPermaLink="false">2026-12-14/北海道マラソン組織委員会（北海道マラソン公式アプリ／eventos経由）</guid>
       <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>

@@ -80,12 +80,12 @@
       <description>12/7に開発環境への外部からの不正アクセスを確認。検証用に残っていた【en】チャレンジ！はたらく（2011〜12年）のユーザー23,371件・企業1,722社、エン派遣・エンバイトのユーザー71件、配信エラーのメールアドレス198,967件（2019年時点）が流出した可能性&lt;br&gt;&lt;br&gt;件数：22万2,409件（ほか企業1,722社）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
-      <title>ビザスク（グループサービス）（調査中）</title>
+      <title>ビザスク（グループサービス）（約6,900名（うち流出確認262名））</title>
       <link>https://www.release.tdnet.info/inbs/140120261217598083.pdf</link>
       <guid isPermaLink="false">2026-12-17/ビザスク（グループサービス）</guid>
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
-      <description>12/16にグループのサービスへの第三者の不正アクセスを確認し外部アクセスを停止。管理する情報の一部が外部に流出したことを確認し、範囲を調査中。クレジットカード情報は保有していない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+      <description>12/16にグループのサービスへの第三者の不正アクセスを確認し外部アクセスを停止。管理する情報の一部が外部に流出したことを確認し、範囲を調査中。クレジットカード情報は保有していない。12/17の第二報で、12/16に認証機能の不備を悪用され業務用アカウント1件に不正ログインされたと判明。262名の流出を確認し、国内外約6,900名（エキスパート・顧客企業担当者）の氏名・所在国・経歴・勤務先・役職・メールアドレス・電話番号が流出した可能性が高い&lt;br&gt;&lt;br&gt;件数：約6,900名（うち流出確認262名）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>幼児活動研究会（公式サイトの改ざん）（非公表（問い合わせフォームのメールアドレス））</title>
@@ -166,6 +166,54 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>内部不正</category>
       <description>会計年度任用職員の保育士が園児の家庭の情報を外部に漏らしたとして減給処分&lt;br&gt;&lt;br&gt;件数：非公表（1家族）&lt;br&gt;原因：内部不正</description>
+    </item>
+    <item>
+      <title>コナミデジタルエンタテインメント（コナミスタイル）（最大約224万件（ほか配送情報延べ最大約600万件））</title>
+      <link>https://www.konami.com/games/corporate/ja/news/notice/20261217/</link>
+      <guid isPermaLink="false">2026-12-17/コナミデジタルエンタテインメント（コナミスタイル）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/16にオンラインショッピングサービス「コナミスタイル」へ不正アクセス。2003/7/24〜2026/12/16の顧客登録情報（氏名・生年月日・電話番号・住所・メールアドレス・購入履歴・ログインID）最大約224万件と配送情報（氏名・電話番号・住所）延べ最大約600万件が流出した可能性。販売済みを含むゲームのデジタルコードの一部も対象。パスワード・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：最大約224万件（ほか配送情報延べ最大約600万件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>コナミスポーツ（旧オンラインショップ／コナミデジタルエンタテインメント経由）（約39万件（ほか期限切れカード情報約2,800件））</title>
+      <link>https://www.konami.com/sportsclub/corporate/notice/2026/12/17/</link>
+      <guid isPermaLink="false">2026-12-17/コナミスポーツ（旧オンラインショップ／コナミデジタルエンタテインメント経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>2023年まで運営し、運営をグループ会社コナミデジタルエンタテインメントに委託していた旧オンラインショップの顧客情報が、同社への12/16の不正アクセスで流出。2018/4/15までの登録者の氏名・生年月日・電話番号・住所・メールアドレス・購入履歴・性別約39万件と、有効期限切れのカード番号・有効期限・セキュリティコード約2,800件。スポーツクラブ会員システムへの影響はなし&lt;br&gt;&lt;br&gt;件数：約39万件（ほか期限切れカード情報約2,800件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：コナミデジタルエンタテインメント（コナミスタイル）</description>
+    </item>
+    <item>
+      <title>BANDAI SPIRITS（プレミアムバンダイのイベント会場受取機能／委託先のイベント管理サービス）（最大41,807人）</title>
+      <link>https://bandai-a.akamaihd.net/corp/press/100001508625908.pdf</link>
+      <guid isPermaLink="false">2026-12-17/BANDAI SPIRITS（プレミアムバンダイのイベント会場受取機能／委託先のイベント管理サービス）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>イベント会場受取機能で使う委託先のイベント管理サービスで、11/28〜11/30に第三者が会員情報を取得。2017年11月以降に会場受取を利用した客のプレミアムバンダイ会員ID・生年月日・性別・CLUB TAMASHII MEMBERS会員番号が漏えい。氏名・住所・電話番号・メールアドレス・パスワード・カード番号は含まない&lt;br&gt;&lt;br&gt;件数：最大41,807人&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>不動産証券化協会（認定マスター資格制度の情報管理システム）（約5,410名（資格更新対象者約4,800名・受講者レポート約600名・申請書等約10名））</title>
+      <link>https://www.ares.or.jp/news/uploads/20261217_kojinjoho.pdf</link>
+      <guid isPermaLink="false">2026-12-17/不動産証券化協会（認定マスター資格制度の情報管理システム）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/2、認定マスター資格制度の情報管理システムのクラウド上のファイル保存領域が不正アクセスを受けたことが判明。資格更新対象者一覧の氏名・認定番号約4,800名分、2015年度受講者レポート約600名分、申請書・証明書等の氏名・生年月日・勤務先・連絡先等約10名分の漏えいを確認&lt;br&gt;&lt;br&gt;件数：約5,410名（資格更新対象者約4,800名・受講者レポート約600名・申請書等約10名）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ウィルゲート（コンテンツ制作プラットフォーム「エディトル」）（最大2,300件）</title>
+      <link>https://www.willgate.co.jp/10541/</link>
+      <guid isPermaLink="false">2026-12-17/ウィルゲート（コンテンツ制作プラットフォーム「エディトル」）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/6、新規登録アカウントから管理者専用の機能が不正に呼び出され、登録ユーザー（発注企業担当者・クリエイター）のユーザーID・ユーザー名（氏名・会社名を含む場合あり）・プロフィール画像URL・アカウント種別が取得された可能性。管理者向け機能の利用者制限の設定漏れが原因。メールアドレス・パスワード・決済情報は含まない&lt;br&gt;&lt;br&gt;件数：最大2,300件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ビデオリサーチ（データ提供システム「VR-CIP」）（調査中）</title>
+      <link>https://www.videor.co.jp/press/2026/261217.html</link>
+      <guid isPermaLink="false">2026-12-17/ビデオリサーチ（データ提供システム「VR-CIP」）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>契約社向けの視聴率などのデータ提供システム「VR-CIP」の基盤が不正アクセスを受けたことを確認し、12/17 13:30から同基盤を使う全サービスを停止。情報漏えいの有無を調査中。調査協力者の個人情報の漏えいは確認されていない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>竹中工務店（社内利用システム）（約980名（顧客・設計事務所約160名、協力会社約530名、従業員等約290名））</title>
@@ -472,6 +520,22 @@
       <description>12/15に「ぽんたまATM」等のシステムへの不正アクセスを検知しサービスを停止。12/17の続報でPontaポイント付与やクーポン発券も停止。情報漏えいの有無や影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>大林道路（工事日報システム）（調査中）</title>
+      <link>https://www.obayashi-road.co.jp/news/10142.html</link>
+      <guid isPermaLink="false">2026-12-16/大林道路（工事日報システム）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/10に工事日報システムのサーバーへの不正アクセスを検知し隔離。同サーバー経由で参照できるDBに保存された協力会社担当者の氏名・所属会社名・メールアドレスと、従業員の氏名・ログインパスワードが漏えいした可能性を否定できない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>全国健康保険協会京都支部（健診実施機関の無断再委託）（1万6,689件（うち第三者へ14件））</title>
+      <link>https://www.kyoukaikenpo.or.jp/shibu/kyoto/news/r08_dec/7451.html</link>
+      <guid isPermaLink="false">2026-12-16/全国健康保険協会京都支部（健診実施機関の無断再委託）</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>健診業務の委託先の健診実施機関が契約に反して外部業者に再委託し、被扶養者の郵便番号・住所・氏名1万6,689件を提供。さらに外部業者の事務処理誤りで14件が第三者に漏えい（全件回収）&lt;br&gt;&lt;br&gt;件数：1万6,689件（うち第三者へ14件）&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
       <title>ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）（最大5,440件（予約代表者名を含む法人取引データ。ほかWeb請求データ最大677件））</title>
       <link>https://www.netstars.co.jp/notification/20031/</link>
       <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
@@ -742,70 +806,6 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>利用するNTT西日本の証明書発行サービスが第三者の不正アクセスを受けた可能性が判明し、サービスを停止。情報漏えいの有無はNTT西日本が調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
-    </item>
-    <item>
-      <title>ひとまいる（カクヤス ネットショッピング）（129万1,116アカウント）</title>
-      <link>https://www.hitomile.co.jp/topics/20261214_notice.html</link>
-      <guid isPermaLink="false">2026-12-14/ひとまいる（カクヤス ネットショッピング）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/11 20:40〜22:47、ECサイトの顧客情報管理システムのプログラムの不備を第三者に悪用され、氏名・生年月日・性別・住所・電話番号・メールアドレスが流出。7月の外部セキュリティテストでは見つからなかった不備。パスワード・カード情報・口座情報は漏えいなし&lt;br&gt;&lt;br&gt;件数：129万1,116アカウント&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ラコステ ジャパン（ラコステ公式オンラインストア）（2万6,701名（うちカード情報の一部1万9,612名））</title>
-      <link>https://www.lacoste.jp/important-annoucement</link>
-      <guid isPermaLink="false">2026-12-14/ラコステ ジャパン（ラコステ公式オンラインストア）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/8に第三者の不正アクセスで、2011/5〜2026/11の購入者の氏名・性別・生年月日・住所・電話番号・メールアドレス・会員ID・購入商品と、カードブランド・下4桁・名義人名が閲覧・取得されたことを確認。対象の約99%は2011〜2013年の注文。2025〜2026年の注文8件はセキュリティコードも漏えい&lt;br&gt;&lt;br&gt;件数：2万6,701名（うちカード情報の一部1万9,612名）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>デンサン（データ伝送業務・医療機関向けシステム）（34万8,329件（最大9万1,000人分の口座振替データ。ほか医療機関向けシステム2件））</title>
-      <link>https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/</link>
-      <guid isPermaLink="false">2026-12-14/デンサン（データ伝送業務・医療機関向けシステム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/11午前にサーバーの不審な動きを確認し、第三者の不正アクセスと判明。集金代行のデータ伝送業務の金融機関名・支店名・口座番号・口座名義（カナ）・振替金額等と、医療機関向けシステムの氏名・生年月日・住所・電話番号が持ち出された、またはそのおそれ。暗証番号・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：34万8,329件（最大9万1,000人分の口座振替データ。ほか医療機関向けシステム2件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>バローホールディングス（グループ従業員情報）（延べ14万536件）</title>
-      <link>https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf</link>
-      <guid isPermaLink="false">2026-12-14/バローホールディングス（グループ従業員情報）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>システム管理の委託先が不正アクセスを受けて管理者情報を窃取され、12/8に自社クラウド環境へ不正アクセス。在籍・退職従業員の氏名・住所・生年月日、2015年時点の在籍・退職者は電話番号・家族情報・給与情報・給与振込口座・雇用保険番号・健康保険番号・年金番号も漏えい。12/9に侵入経路を遮断&lt;br&gt;&lt;br&gt;件数：延べ14万536件&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>日本テレビ放送網（業務システム）（52人）</title>
-      <link>https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/</link>
-      <guid isPermaLink="false">2026-12-14/日本テレビ放送網（業務システム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/9に一部業務システムへの不正アクセスを確認し、外部・関連システムから隔離。システム利用者52人のユーザー名やID等が漏えい。視聴者データは含まれず、放送への影響なし&lt;br&gt;&lt;br&gt;件数：52人&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>知多メディアスネットワーク（メディアスアプリ）（4件（調査継続中））</title>
-      <link>https://www.medias.co.jp/news/news0209556/</link>
-      <guid isPermaLink="false">2026-12-14/知多メディアスネットワーク（メディアスアプリ）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/13 3:39頃、アプリサーバーから設定情報を取得するシステムに不正アクセス。お客様番号・保有クーポン一覧等4件の漏えいと、うち1件で100ポイントの不正交換を確認。同日18時頃からアプリを停止&lt;br&gt;&lt;br&gt;件数：4件（調査継続中）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>日本損害保険協会（募集人・資格情報システム）（最大2万868件（損保18社のユーザー情報、報道）・募集人11名（閲覧の可能性））</title>
-      <link>https://www.sonpo-dairiten.jp/oshirase/incident20261214.html</link>
-      <guid isPermaLink="false">2026-12-14/日本損害保険協会（募集人・資格情報システム）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/9に不正アクセスを受けシステムを停止。第三者が事前に入手した募集人ID・パスワードで不正ログインし、募集人11名分の募集人ID・氏名・生年月日等が閲覧された可能性。報道では損害保険会社18社のユーザーID・氏名・メールアドレス最大2万868件が取得されたとされる&lt;br&gt;&lt;br&gt;件数：最大2万868件（損保18社のユーザー情報、報道）・募集人11名（閲覧の可能性）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>北海道マラソン組織委員会（北海道マラソン公式アプリ／eventos経由）（調査中（アプリ登録者約4万人））</title>
-      <link>https://hokkaido-marathon.com/info/13943/</link>
-      <guid isPermaLink="false">2026-12-14/北海道マラソン組織委員会（北海道マラソン公式アプリ／eventos経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>アプリを提供するブレイブソフトの「eventos」管理システムへの不正アクセスで、12/9 6時頃に登録者の氏名・居住地域・年代・性別・メールアドレスが漏えい。件数は調査中。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：調査中（アプリ登録者約4万人）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ブレイブソフト（イベント管理プラットフォーム「eventos」）</description>
     </item>
   </channel>
 </rss>
