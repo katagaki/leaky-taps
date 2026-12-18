@@ -64,8 +64,8 @@ const MODES = {
   "3d": "柱の高さは影響件数（対数）です。線は委託先・共通基盤からの波及を表し、柱や線の起点にカーソルを合わせると関係する事案が強調されます。ドラッグで回転、右ドラッグ・2本指で移動、ホイール・ピンチで拡大できます。",
   "2d": "円の大きさは影響件数（対数）です。線は委託先・共通基盤からの波及を表し、円や線の起点にカーソルを合わせると関係する事案が強調されます。ドラッグで移動、ホイール・ピンチで拡大できます。",
 };
-let mode = "3d";
-try { if (localStorage.getItem("mapMode") === "2d") mode = "2d"; } catch {}
+let mode = "2d";
+try { if (localStorage.getItem("mapMode") === "3d") mode = "3d"; } catch {}
 let flat = mode === "2d" ? 1 : 0;
 
 // ── Relationships: leaks that came through a shared vendor or platform ──
