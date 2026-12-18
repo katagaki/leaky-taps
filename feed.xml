@@ -304,6 +304,22 @@
       <description>NTT西日本の証明書発行サービスへの不正アクセスで、在学生・卒業生等の証明書のPDFデータが漏えいしたとの連絡を受けた。2025年3月以降に同サービスで発行した人が対象となる可能性。対象者と件数は調査中&lt;br&gt;&lt;br&gt;件数：調査中（漏えいを確認）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
     </item>
     <item>
+      <title>島根県（介護関係の研修・セミナー／介護労働安定センター・リザエン経由）（調査中）</title>
+      <link>https://www.pref.shimane.lg.jp/press_release/2026/emul8jcbkgfw.html</link>
+      <guid isPermaLink="false">2026-12-18/島根県（介護関係の研修・セミナー／介護労働安定センター・リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>介護労働安定センター島根支部に委託した令和6〜8年度の介護助手導入・活用セミナー、生活援助従事者研修、生産性向上研修会などの受講者の情報が、申込システム「リザエン」への不正アクセスで漏えいした可能性&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：鈴与シンワート（リザエン）</description>
+    </item>
+    <item>
+      <title>出雲市（介護関係研修／介護労働安定センター・リザエン経由）（調査中）</title>
+      <link>https://www.city.izumo.shimane.jp/www/contents/1797582830624/index.html</link>
+      <guid isPermaLink="false">2026-12-18/出雲市（介護関係研修／介護労働安定センター・リザエン経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>介護労働安定センター島根支部に委託した2025年7月〜2026年11月のケアマネ試験対策研修、介護認定調査員研修、介護の入門的研修などの受講者の情報が、申込システム「リザエン」への不正アクセスで漏えいした可能性&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：鈴与シンワート（リザエン）</description>
+    </item>
+    <item>
       <title>愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）（非公表（調査中））</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -649,11 +665,11 @@
     </item>
     <item>
       <title>藤田医科大学（受験生・在学生・卒業生の情報）（約2万件）</title>
-      <link>https://news.yahoo.co.jp/articles/fd654a7756af6b902582fd5237ab725d1d9fffa1</link>
+      <link>https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html</link>
       <guid isPermaLink="false">2026-12-16/藤田医科大学（受験生・在学生・卒業生の情報）</guid>
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
-      <description>11/24に大学のシステムが異常を検知。不正アクセスにより受験生の住所・氏名、在学生の出身校や持病に関する情報などを含む約2万件が漏えいした恐れ。銀行口座・カード情報は含まず（報道）&lt;br&gt;&lt;br&gt;件数：約2万件&lt;br&gt;原因：不正アクセス</description>
+      <description>11/24に大学のシステムが異常を検知。不正アクセスにより受験生の住所・氏名、在学生の出身校や持病に関する情報などを含む約2万件が漏えいした恐れ。銀行口座・カード情報は含まず（報道）。12/17の大学発表で、学務情報システムへの不正アクセスで保護者ポータルのパスワードが平文で保存されていたと公表&lt;br&gt;&lt;br&gt;件数：約2万件&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>水島ガス（Web検針票サービス「エッグナビ」／AQライフ経由）（1,968件）</title>
@@ -790,22 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>12/15に決済サービス事業者の電算システムから決済ゲートウェイサーバーへの不正アクセスの報告を受けた。利用者の氏名・決済金額が漏えいしたおそれ&lt;br&gt;&lt;br&gt;件数：推定27件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
-    </item>
-    <item>
-      <title>富士市（全国自治体シンポジウム2026富士市の決済／電算システム経由）（最大215名）</title>
-      <link>https://www.city.fuji.shizuoka.jp/1023050000/p007759.html</link>
-      <guid isPermaLink="false">2026-12-16/富士市（全国自治体シンポジウム2026富士市の決済／電算システム経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>11/7〜8の「地方自治と子ども施策」全国自治体シンポジウム2026富士市で決済サービスを利用した参加者の氏名・電話番号・注文番号・決済金額・支払期限・決済用URL等が、電算システムの決済ゲートウェイサーバーへの不正アクセスで漏えいしたおそれ（契約は実行委員会）&lt;br&gt;&lt;br&gt;件数：最大215名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
-    </item>
-    <item>
-      <title>鹿角市（マイナンバーカード受取予約等／アララ経由）（31件（メールアドレス））</title>
-      <link>https://news.ntv.co.jp/n/abs/category/society/ab855abd8249964651be2b393cd8e8a140</link>
-      <guid isPermaLink="false">2026-12-16/鹿角市（マイナンバーカード受取予約等／アララ経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>市のサイトで7/1〜10/31にマイナンバーカードの受け取り予約等をした市民のメールアドレス31件が、委託先のメール配信サービス「アララメッセージ」への不正アクセスで漏えい。氏名・マイナンバーは含まない&lt;br&gt;&lt;br&gt;件数：31件（メールアドレス）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アララ（アララメッセージ）</description>
     </item>
   </channel>
 </rss>
