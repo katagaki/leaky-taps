@@ -199,6 +199,8 @@ colMat.onBeforeCompile = (shader) => {
 const columns = new THREE.InstancedMesh(colGeom, colMat, placed.length);
 columns.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
 columns.count = 0;
+// Instances move every frame, so the cached bounds go stale and zooming in culls them all.
+columns.frustumCulled = false;
 scene.add(columns);
 
 const C_FRESH = new THREE.Color(0xff3340), C_OLD = new THREE.Color(0x6d1218);
@@ -665,6 +667,7 @@ function tick(now) {
   }
   columns.count = count;
   columns.instanceMatrix.needsUpdate = true;
+  columns.computeBoundingSphere();
   if (columns.instanceColor) columns.instanceColor.needsUpdate = true;
 
   // Arcs draw themselves from the vendor outwards as each affected leak is announced.
