@@ -536,6 +536,14 @@
       <description>健診業務の委託先の健診実施機関が契約に反して外部業者に再委託し、被扶養者の郵便番号・住所・氏名1万6,689件を提供。さらに外部業者の事務処理誤りで14件が第三者に漏えい（全件回収）&lt;br&gt;&lt;br&gt;件数：1万6,689件（うち第三者へ14件）&lt;br&gt;原因：委託先・サプライチェーン</description>
     </item>
     <item>
+      <title>八百熊川（Check Inn経由）（非公表）</title>
+      <link>https://yao-kumagawa.com/topics/hotel/093/</link>
+      <guid isPermaLink="false">2026-12-15/八百熊川（Check Inn経由）</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>若狭町・熊川宿の古民家宿。利用する予約管理システム「Check Inn」で宿泊客の個人情報が外部に漏洩した可能性。予約確認を装うWhatsApp等の不審なメッセージに注意喚起。カード番号は保存されておらず対象外&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Check Inn（宿泊予約管理システム）</description>
+    </item>
+    <item>
       <title>ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）（最大5,440件（予約代表者名を含む法人取引データ。ほかWeb請求データ最大677件））</title>
       <link>https://www.netstars.co.jp/notification/20031/</link>
       <guid isPermaLink="false">2026-12-15/ネットスターズ（ホテル向け請求・支払い管理「StarPay-Biz for Hotel」）</guid>
@@ -798,14 +806,6 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>利用するNTT西日本の証明書発行サービスに第三者の不正アクセスが発生した可能性があると連絡を受けた。サービスは停止済みで、現時点で大学のデータが漏えいしたとの報告はなく、範囲は同社が調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
-    </item>
-    <item>
-      <title>札幌大学（証明書発行サービス／NTT西日本経由）（調査中）</title>
-      <link>https://www.sapporo-u.ac.jp/news/su-news/2026/12145400.html</link>
-      <guid isPermaLink="false">2026-12-14/札幌大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>利用するNTT西日本の証明書発行サービスが第三者の不正アクセスを受けた可能性が判明し、サービスを停止。情報漏えいの有無はNTT西日本が調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
     </item>
   </channel>
 </rss>
