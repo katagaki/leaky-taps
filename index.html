@@ -53,6 +53,7 @@
           <div class="switcher" role="group" aria-label="表示の切り替え">
             <button type="button" data-view="calendar" aria-pressed="true">日別</button>
             <button type="button" data-view="total" aria-pressed="false">累計</button>
+            <button type="button" data-view="sector" aria-pressed="false">業種別</button>
           </div>
         </div>
       </div>
@@ -62,6 +63,10 @@
         <div id="total-chart" class="total-chart" role="img" aria-label="漏えい件数の累計の推移"></div>
         <p class="chart-foot">公表された件数を単純に足し合わせた値です。同じ人や同じデータが複数の事案に含まれていても重複は除いていません。件数が非公表の事案は含まず、人・件・アカウントなどの単位も区別していません。</p>
       </div>
+      <div id="view-sector" class="sector-view" hidden>
+        <div id="sector-chart" class="sector-chart"></div>
+        <p class="chart-foot">業種は組織名から推定しています。委託先経由の事案は、委託元の組織の業種に含めています。「計」は公表された件数の単純合計です。</p>
+      </div>
     </section>
 
     <section class="card" aria-label="漏えい一覧">
@@ -69,6 +74,7 @@
         <input id="q" type="search" placeholder="組織名・情報の種類で検索…" aria-label="検索">
         <select id="f-month" aria-label="月"><option value="">すべての月</option></select>
         <select id="f-cause" aria-label="原因"><option value="">すべての原因</option></select>
+        <select id="f-sector" aria-label="業種"><option value="">すべての業種</option></select>
         <select id="f-size" aria-label="規模">
           <option value="">すべての規模</option>
           <option value="1000000">100万件以上</option>
@@ -93,6 +99,10 @@
           <tbody></tbody>
         </table>
       </div>
+      <div class="table-foot">
+        <span id="count" class="muted"></span>
+        <button id="more" class="ghost" type="button" hidden>さらに表示</button>
+      </div>
     </section>
 
     <section class="notes">
@@ -109,7 +119,8 @@
 
   <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
 
-  <script src="leaks.js"></script>
-  <script src="app.js"></script>
+  <script src="leaks.js" defer></script>
+  <script src="sectors.js" defer></script>
+  <script src="app.js" defer></script>
 </body>
 </html>

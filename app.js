@@ -6,9 +6,10 @@
 
   const rows = LEAKS
     .filter((r) => r.d >= RANGE_START && r.d <= RANGE_END)
-    .map((r) => ({ ...r, src: r.src.map((s) => (s.startsWith("rb:") ? RB + s.slice(3) : s)) }));
+    .map((r) => ({ ...r, sector: sectorOf(r), src: r.src.map((s) => (s.startsWith("rb:") ? RB + s.slice(3) : s)) }));
+  const SECTOR_LABEL = Object.fromEntries(SECTORS);
 
-  const state = { q: "", month: "", cause: "", size: "", day: "", sortKey: "d", sortDir: -1 };
+  const state = { q: "", month: "", cause: "", sector: "", size: "", day: "", sortKey: "d", sortDir: -1 };
 
   const $ = (sel) => document.querySelector(sel);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -223,21 +224,56 @@
   totalBox.addEventListener("click", (e) => { if (chart.x) toggleDay(series[indexAt(e.clientX)].iso); });
   new ResizeObserver(() => buildTotal()).observe(totalBox);
 
+  // ── Sector breakdown ─────────────────────────────────────────
+  const sectorBox = $("#sector-chart");
+  const sig3 = new Intl.NumberFormat("ja-JP", { notation: "compact", maximumSignificantDigits: 3 });
+  function buildSectors() {
+    if (sectorBox.childElementCount) return;
+    const stats = SECTORS.map(([key, label]) => {
+      const list = rows.filter((r) => r.sector === key);
+      return { key, label, count: list.length, total: list.reduce((s, r) => s + (r.n || 0), 0) };
+    }).filter((s) => s.count);
+    const ranked = stats.filter((s) => s.key !== "other").sort((a, b) => b.count - a.count);
+    const other = stats.find((s) => s.key === "other");
+    if (other) ranked.push(other);
+    const max = Math.max(...ranked.map((s) => s.count));
+    sectorBox.innerHTML = ranked.map((s) => `<button type="button" class="sector-row" data-sector="${s.key}" aria-pressed="false">
+        <span class="sector-name">${esc(s.label)}</span>
+        <span class="sector-bar"><i style="width: ${(s.count / max * 100).toFixed(1)}%"></i></span>
+        <span class="sector-count">${fmt(s.count)}件</span>
+        <span class="sector-total">${s.total ? `計 ${sig3.format(s.total)}` : ""}</span>
+      </button>`).join("");
+    markSector();
+  }
+  function markSector() {
+    sectorBox.querySelectorAll(".sector-row").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.sector === state.sector)));
+  }
+  sectorBox.addEventListener("click", (e) => {
+    const b = e.target.closest(".sector-row");
+    if (!b) return;
+    state.sector = state.sector === b.dataset.sector ? "" : b.dataset.sector;
+    sectorSel.value = state.sector;
+    render();
+  });
+
   // ── Calendar / cumulative switch ─────────────────────────────
   const VIEWS = {
     calendar: { title: "日別の公表件数", hint: "日付をクリックすると表を絞り込みます。もう一度クリックすると解除します。" },
     total: { title: "漏えい件数の累計", hint: "グラフをクリックすると、その日の事案で表を絞り込みます。もう一度クリックすると解除します。" },
+    sector: { title: "業種別の事案数", hint: "業種をクリックすると表を絞り込みます。もう一度クリックすると解除します。" },
   };
   function setView(view) {
     if (!VIEWS[view]) view = "calendar";
     document.querySelectorAll(".switcher button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
     $("#view-calendar").hidden = view !== "calendar";
     $("#view-total").hidden = view !== "total";
+    $("#view-sector").hidden = view !== "sector";
     $("#cal-legend").hidden = view !== "calendar";
     $("#cal-title").textContent = VIEWS[view].title;
     $("#view-hint").textContent = VIEWS[view].hint;
     tip.hidden = true;
     if (view === "total") buildTotal();
+    if (view === "sector") buildSectors();
     try { localStorage.setItem("view", view); } catch {}
   }
   document.querySelectorAll(".switcher button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
@@ -253,13 +289,17 @@
   const causeSel = $("#f-cause");
   [...new Set(rows.map((r) => r.cause))].sort((a, b) => a.localeCompare(b, "ja")).forEach((c) => causeSel.add(new Option(c, c)));
 
+  const sectorSel = $("#f-sector");
+  SECTORS.forEach(([key, label]) => { if (rows.some((r) => r.sector === key)) sectorSel.add(new Option(label, key)); });
+  sectorSel.addEventListener("change", (e) => { state.sector = e.target.value; render(); });
+
   $("#q").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); render(); });
   monthSel.addEventListener("change", (e) => { state.month = e.target.value; state.day = ""; render(); });
   causeSel.addEventListener("change", (e) => { state.cause = e.target.value; render(); });
   $("#f-size").addEventListener("change", (e) => { state.size = e.target.value; render(); });
   $("#clear").addEventListener("click", () => {
-    Object.assign(state, { q: "", month: "", cause: "", size: "", day: "" });
-    $("#q").value = ""; monthSel.value = ""; causeSel.value = ""; $("#f-size").value = "";
+    Object.assign(state, { q: "", month: "", cause: "", sector: "", size: "", day: "" });
+    $("#q").value = ""; monthSel.value = ""; causeSel.value = ""; sectorSel.value = ""; $("#f-size").value = "";
     render();
   });
 
@@ -276,11 +316,12 @@
     if (state.day && r.d !== state.day) return false;
     if (state.month && !r.d.startsWith(state.month)) return false;
     if (state.cause && r.cause !== state.cause) return false;
+    if (state.sector && r.sector !== state.sector) return false;
     if (state.size === "known" && r.n == null) return false;
     if (state.size === "unknown" && r.n != null) return false;
     if (/^\d+$/.test(state.size) && !(r.n >= Number(state.size))) return false;
     if (state.q) {
-      const hay = `${r.en} ${r.ja} ${r.info} ${r.cause} ${r.nl}`.toLowerCase();
+      const hay = `${r.en} ${r.ja} ${r.info} ${r.cause} ${r.nl} ${SECTOR_LABEL[r.sector]}`.toLowerCase();
       if (!hay.includes(state.q)) return false;
     }
     return true;
@@ -373,16 +414,33 @@
       <td class="date">${fmtDate(r.d)}</td>
       <td class="org">${orgHTML(r.ja)}</td>
       <td class="num">${records}</td>
-      <td class="cause"><span class="tag">${esc(r.cause)}</span></td>
+      <td class="cause"><span class="tag">${esc(r.cause)}</span><span class="sector-label">${esc(SECTOR_LABEL[r.sector])}</span></td>
       <td class="src">${sources}</td>
     </tr>`;
   }
 
+  // Rows are added in pages as the end of the table nears the viewport.
+  const PAGE = 60;
+  const more = $("#more");
+  let current = [], shown = 0;
+  function appendPage() {
+    const next = current.slice(shown, shown + PAGE);
+    tbody.insertAdjacentHTML("beforeend", next.map(rowHTML).join(""));
+    shown += next.length;
+    more.hidden = shown >= current.length;
+    // Re-observing re-checks the sentinel, so a tall viewport keeps filling.
+    io.unobserve(more);
+    if (!more.hidden) io.observe(more);
+    $("#count").textContent = current.length ? `${fmt(current.length)}件${shown < current.length ? `中 ${fmt(shown)}件を表示` : ""}` : "";
+  }
+  const io = new IntersectionObserver((entries) => { if (entries[0].isIntersecting && shown < current.length) appendPage(); }, { rootMargin: "800px 0px" });
+  more.addEventListener("click", appendPage);
+
   function render() {
-    const list = rows.filter(matches).sort(compare);
-    $("#leaks tbody").innerHTML = list.length
-      ? list.map(rowHTML).join("")
-      : `<tr class="empty-row"><td colspan="5">条件に一致する事案はありません。</td></tr>`;
+    current = rows.filter(matches).sort(compare);
+    shown = 0;
+    tbody.innerHTML = current.length ? "" : `<tr class="empty-row"><td colspan="5">条件に一致する事案はありません。</td></tr>`;
+    appendPage();
 
     document.querySelectorAll("thead button[data-sort]").forEach((btn) => {
       const active = btn.dataset.sort === state.sortKey;
@@ -392,6 +450,7 @@
     cal.querySelectorAll(".day.selected").forEach((c) => c.classList.remove("selected"));
     if (state.day) cal.querySelector(`.day[data-date="${state.day}"]`)?.classList.add("selected");
     markTotalDay();
+    markSector();
   }
 
   buildCalendar();
