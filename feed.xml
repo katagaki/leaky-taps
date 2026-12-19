@@ -448,6 +448,22 @@
       <description>市内の公立学校で、子ども1人の個人情報が記載された「成績連絡票」を紛失。二次被害は確認されていない&lt;br&gt;&lt;br&gt;件数：1人&lt;br&gt;原因：紛失・盗難</description>
     </item>
     <item>
+      <title>東京大学（証明書発行サービス／NTT西日本経由）（調査中（漏えいを確認））</title>
+      <link>https://www.u-tokyo.ac.jp/focus/ja/articles/z1304_00215.html</link>
+      <guid isPermaLink="false">2026-12-18/東京大学（証明書発行サービス／NTT西日本経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>利用するNTT西日本の証明書発行サービスへの不正アクセスで、同大学に関する情報の一部が漏えいしたとNTT西日本から報告。対象人数・証明書の種類・範囲は調査中&lt;br&gt;&lt;br&gt;件数：調査中（漏えいを確認）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
+    </item>
+    <item>
+      <title>静岡刑務所（看守による受刑者情報の漏えい）（非公表）</title>
+      <link>https://www.at-s.com/snews/article/ats/2123372.html</link>
+      <guid isPermaLink="false">2026-12-18/静岡刑務所（看守による受刑者情報の漏えい）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>内部不正</category>
+      <description>20代の看守が2024年12月頃〜2025年7月、浜松拘置支所の収容者の親族が営む飲食店で、本の差し入れや面会を希望していることなど収容者の情報を親族に伝えていた。私用スマートフォンを収容区域に持ち込んだことも判明し、減給3か月の懲戒処分&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：内部不正</description>
+    </item>
+    <item>
       <title>愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）（非公表（調査中））</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -790,22 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/15にシステム内で不審なアクセスの痕跡を確認しシステム停止・ネットワーク遮断。システム管理会社から登録個人情報が外部に漏えいした可能性があると報告。氏名・生年月日・性別・住所・職業・電話番号・メールアドレス・ポイント利用履歴・会員ID・会員パスワード等（氏名・住所・電話・メール・パスワードは暗号化）。カード番号・口座情報は含まず。マイページ・アプリ「名鉄ミューズ Touch」・券売機でのポイントチャージ等を停止&lt;br&gt;&lt;br&gt;件数：最大約60万件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>りそな銀行（マンション管理会社・管理組合向け「りそな振込承認サービス」）（約3万4,000件（支払先の口座番号・支払金額等約3万件ほか））</title>
-      <link>https://news.yahoo.co.jp/articles/14be582d9babe3bd2b909d451214418c1f3f144f</link>
-      <guid isPermaLink="false">2026-12-16/りそな銀行（マンション管理会社・管理組合向け「りそな振込承認サービス」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/10に不正アクセスを確認し12/11にサービスを一時停止。管理組合の支払先業者の口座番号・支払金額等約3万件、4,077組合の名称・口座情報・担当者氏名・メールアドレス等、管理会社10社の担当者氏名・電話番号等が漏えいした可能性。銀行本体と独立したサービスで、資金移動・残高照会は不可。二次被害は未確認（報道）&lt;br&gt;&lt;br&gt;件数：約3万4,000件（支払先の口座番号・支払金額等約3万件ほか）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>藤田医科大学（受験生・在学生・卒業生の情報）（約2万件）</title>
-      <link>https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html</link>
-      <guid isPermaLink="false">2026-12-16/藤田医科大学（受験生・在学生・卒業生の情報）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>11/24に大学のシステムが異常を検知。不正アクセスにより受験生の住所・氏名、在学生の出身校や持病に関する情報などを含む約2万件が漏えいした恐れ。銀行口座・カード情報は含まず（報道）。12/17の大学発表で、学務情報システムへの不正アクセスで保護者ポータルのパスワードが平文で保存されていたと公表&lt;br&gt;&lt;br&gt;件数：約2万件&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>

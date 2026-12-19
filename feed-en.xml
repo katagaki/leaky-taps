@@ -448,6 +448,22 @@
       <description>Records affected: 1&lt;br&gt;Cause: Loss / theft</description>
     </item>
     <item>
+      <title>University of Tokyo (certificate issuance, via NTT West) (count undisclosed)</title>
+      <link>https://www.u-tokyo.ac.jp/focus/ja/articles/z1304_00215.html</link>
+      <guid isPermaLink="false">2026-12-18/東京大学（証明書発行サービス／NTT西日本経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Shizuoka Prison (guard disclosed inmate information) (count undisclosed)</title>
+      <link>https://www.at-s.com/snews/article/ats/2123372.html</link>
+      <guid isPermaLink="false">2026-12-18/静岡刑務所（看守による受刑者情報の漏えい）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Insider misconduct</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Insider misconduct</description>
+    </item>
+    <item>
       <title>Ehime Bank (Himegin app, via SBI Neo Banking System) (count undisclosed)</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -790,22 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 600,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Resona Bank (Resona transfer approval service for condominium managers) (34,000 records)</title>
-      <link>https://news.yahoo.co.jp/articles/14be582d9babe3bd2b909d451214418c1f3f144f</link>
-      <guid isPermaLink="false">2026-12-16/りそな銀行（マンション管理会社・管理組合向け「りそな振込承認サービス」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 34,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Fujita Health University (applicant, student and alumni data) (20,000 records)</title>
-      <link>https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html</link>
-      <guid isPermaLink="false">2026-12-16/藤田医科大学（受験生・在学生・卒業生の情報）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 20,000&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
