@@ -24,6 +24,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Gifu Prefecture (volunteer fire corps portal site) (480 records)</title>
+      <link>https://www.pref.gifu.lg.jp/site/pressrelease/532986.html</link>
+      <guid isPermaLink="false">2026-12-19/岐阜県（ぎふの消防団ポータルサイト）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 480&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Care Work Foundation (seminar application system, via Resaien) (21,943 records)</title>
       <link>https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf</link>
       <guid isPermaLink="false">2026-12-18/介護労働安定センター（各種セミナー等の申込システム／リザエン経由）</guid>
@@ -400,6 +408,46 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Impress Holdings (CLUB Impress, CLUB YAMAKEI and Rittor Music memberships) (count undisclosed)</title>
+      <link>https://www.impressholdings.com/pdf.php?neid=950</link>
+      <guid isPermaLink="false">2026-12-18/インプレスホールディングス（CLUB Impress・CLUB YAMAKEI・リットーミュージック会員）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Fujisawa City (bulky waste booking chatbot, via ChatPlus) (count undisclosed)</title>
+      <link>https://www.city.fujisawa.kanagawa.jp/kankyo-j/press/fuseiaccess.html</link>
+      <guid isPermaLink="false">2026-12-18/藤沢市（大型ごみ予約システムのチャットボット／チャットプラス経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kamakura City (after-school facilities&apos; hugmo system, via Gakken ID) (count undisclosed)</title>
+      <link>https://shonanjin.com/news/kamakura-gakken-id-data-leak/</link>
+      <guid isPermaLink="false">2026-12-18/鎌倉市（放課後かまくらっ子5施設の入退室管理「hugmo」／Gakken ID経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Corona World (Castle Inn Komaki, Toyokawa and Sendai hotels, via Wincal) (count undisclosed)</title>
+      <link>https://www.korona.co.jp/hotel/important/detail/136</link>
+      <guid isPermaLink="false">2026-12-18/コロナワールド（キャッスルイン小牧・豊川・仙台／Wincal経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Iwaki City (lost student grade report at a public school) (1 records)</title>
+      <link>https://www.minpo.jp/articles/-/303153</link>
+      <guid isPermaLink="false">2026-12-18/いわき市（市内公立学校の成績連絡票の紛失）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Loss / theft</category>
+      <description>Records affected: 1&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
       <title>Ehime Bank (Himegin app, via SBI Neo Banking System) (count undisclosed)</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -758,54 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 20,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Mizushima Gas (EGG-NAVI web meter-reading service, via AQ Life) (1,968 records)</title>
-      <link>https://news.yahoo.co.jp/articles/ce899a5f97e034b144943285a9a065b147a3774e</link>
-      <guid isPermaLink="false">2026-12-16/水島ガス（Web検針票サービス「エッグナビ」／AQライフ経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,968&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nippon RAD (Atabo 5 on Azure cloud tabulation service) (count undisclosed)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261216597855.pdf</link>
-      <guid isPermaLink="false">2026-12-16/日本ラッド（クラウド集計サービス「アタボー5 on Azure」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Ransomware</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
-    </item>
-    <item>
-      <title>Sawai Group Holdings (SAPPHIRE payment processing service used by 3 subsidiaries) (count undisclosed)</title>
-      <link>https://www.sawaigroup.holdings/release/detail/pr_151120</link>
-      <guid isPermaLink="false">2026-12-16/サワイグループホールディングス（沢井製薬など3社の支払処理サービス「SAPPHIRE」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Edenred Japan (client portal, Ticket Restaurant users) (count undisclosed)</title>
-      <link>https://edenred.jp/notice/20261216</link>
-      <guid isPermaLink="false">2026-12-16/エデンレッドジャパン（クライアントポータル／チケットレストラン利用者）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Studio Trigger (TRIGGER Online Shop) (8,746 records)</title>
-      <link>https://www.st-trigger.co.jp/news/261216/</link>
-      <guid isPermaLink="false">2026-12-16/トリガー（TRIGGERオンラインショップ）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 8,746&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>CTC (StageCrew cloud service) (count undisclosed)</title>
-      <link>https://www.ctc-g.co.jp/news/release/20261216-02206.html</link>
-      <guid isPermaLink="false">2026-12-16/伊藤忠テクノソリューションズ（クラウドサービス「StageCrew」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

@@ -24,6 +24,14 @@
       <description>民間委託の放課後児童クラブが使うICTシステムのログインID「Gakken ID」を管理するサービスが不正アクセスを受け、現在と過去の利用児童の保護者の個人情報が漏えいした可能性&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
     </item>
     <item>
+      <title>岐阜県（ぎふの消防団ポータルサイト）（480件（メールアドレス））</title>
+      <link>https://www.pref.gifu.lg.jp/site/pressrelease/532986.html</link>
+      <guid isPermaLink="false">2026-12-19/岐阜県（ぎふの消防団ポータルサイト）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>保守運用業者アローズネクストから12/18に不正アクセスの報告を受けてサイトを停止。サイト内で管理する「ありがとね！消防団・水防団応援事業所」の登録事業者が県との連絡に使うメールアドレスが漏えいした可能性&lt;br&gt;&lt;br&gt;件数：480件（メールアドレス）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>介護労働安定センター（各種セミナー等の申込システム／リザエン経由）（最大21,943件（実人数は調査中））</title>
       <link>https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf</link>
       <guid isPermaLink="false">2026-12-18/介護労働安定センター（各種セミナー等の申込システム／リザエン経由）</guid>
@@ -400,6 +408,46 @@
       <description>NTT西日本の証明書発行サービスへの不正アクセスで、同サービスで発行した証明書のPDFの一部が漏えいしたと判明。対象者と情報の詳細は調査中。ログイン情報・決済情報・学籍や成績データへの不正アクセスは確認されていない&lt;br&gt;&lt;br&gt;件数：調査中（漏えいを確認）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
     </item>
     <item>
+      <title>インプレスホールディングス（CLUB Impress・CLUB YAMAKEI・リットーミュージック会員）（調査中）</title>
+      <link>https://www.impressholdings.com/pdf.php?neid=950</link>
+      <guid isPermaLink="false">2026-12-18/インプレスホールディングス（CLUB Impress・CLUB YAMAKEI・リットーミュージック会員）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>会員管理サーバー2台への不正アクセスを12/16に確認し、インプレス・山と溪谷社・リットーミュージックの会員サイトを停止。会員ID・ハッシュ化されたパスワード・氏名・メールアドレス・住所・購入履歴などが漏えいした可能性。カード情報は含まず&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>藤沢市（大型ごみ予約システムのチャットボット／チャットプラス経由）（集計中）</title>
+      <link>https://www.city.fujisawa.kanagawa.jp/kankyo-j/press/fuseiaccess.html</link>
+      <guid isPermaLink="false">2026-12-18/藤沢市（大型ごみ予約システムのチャットボット／チャットプラス経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>委託先の藤沢市興業公社が使う大型ごみ予約システム（UCDコンサルティング提供）のチャットボット基盤「ChatPlus」への不正アクセスで、チャット利用者の氏名・住所・電話番号・メールアドレス・ログインパスワードが第三者に閲覧・取得された可能性。インターネット受付・電話受付は対象外&lt;br&gt;&lt;br&gt;件数：集計中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：チャットプラス</description>
+    </item>
+    <item>
+      <title>鎌倉市（放課後かまくらっ子5施設の入退室管理「hugmo」／Gakken ID経由）（非公表（対象5施設の登録者は計1,339人））</title>
+      <link>https://shonanjin.com/news/kamakura-gakken-id-data-leak/</link>
+      <guid isPermaLink="false">2026-12-18/鎌倉市（放課後かまくらっ子5施設の入退室管理「hugmo」／Gakken ID経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>指定管理者シダックス大新東ヒューマンサービスが使う保育ICTサービス「hugmo」のログインに使う「Gakken ID」への不正アクセスで、Gakken IDで登録した人の氏名・生年月日・性別・住所・電話番号・メールアドレス・ニックネームなどが漏えい。児童の情報・連絡帳・出欠・口座情報の漏えいは未確認&lt;br&gt;&lt;br&gt;件数：非公表（対象5施設の登録者は計1,339人）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
+    </item>
+    <item>
+      <title>コロナワールド（キャッスルイン小牧・豊川・仙台／Wincal経由）（調査中）</title>
+      <link>https://www.korona.co.jp/hotel/important/detail/136</link>
+      <guid isPermaLink="false">2026-12-18/コロナワールド（キャッスルイン小牧・豊川・仙台／Wincal経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>3ホテルで使うUSEN-ALMEXの宿泊予約管理システム「Wincal」が不正アクセスを受けた。宿泊者の氏名・住所・電話番号・メールアドレス・予約内容が対象となるおそれがあるが、流出の有無は調査中。カード情報は保持せず&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：USEN-ALMEX（ホテル予約管理システム「Wincal」）</description>
+    </item>
+    <item>
+      <title>いわき市（市内公立学校の成績連絡票の紛失）（1人）</title>
+      <link>https://www.minpo.jp/articles/-/303153</link>
+      <guid isPermaLink="false">2026-12-18/いわき市（市内公立学校の成績連絡票の紛失）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>紛失・盗難</category>
+      <description>市内の公立学校で、子ども1人の個人情報が記載された「成績連絡票」を紛失。二次被害は確認されていない&lt;br&gt;&lt;br&gt;件数：1人&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
       <title>愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）（非公表（調査中））</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -758,54 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>11/24に大学のシステムが異常を検知。不正アクセスにより受験生の住所・氏名、在学生の出身校や持病に関する情報などを含む約2万件が漏えいした恐れ。銀行口座・カード情報は含まず（報道）。12/17の大学発表で、学務情報システムへの不正アクセスで保護者ポータルのパスワードが平文で保存されていたと公表&lt;br&gt;&lt;br&gt;件数：約2万件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>水島ガス（Web検針票サービス「エッグナビ」／AQライフ経由）（1,968件）</title>
-      <link>https://news.yahoo.co.jp/articles/ce899a5f97e034b144943285a9a065b147a3774e</link>
-      <guid isPermaLink="false">2026-12-16/水島ガス（Web検針票サービス「エッグナビ」／AQライフ経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>プロパンガス向けWeb検針票サービスを提供するAQライフが不正アクセスを受け、12/15夜に水島ガス顧客の氏名・住所・電話番号・メールアドレス・ログインID・パスワードの流出が判明。口座情報・ガス料金は含まず。サービスは12/10から停止（報道）&lt;br&gt;&lt;br&gt;件数：1,968件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：AQライフ（Web請求サービス「EGG-NAVI」）</description>
-    </item>
-    <item>
-      <title>日本ラッド（クラウド集計サービス「アタボー5 on Azure」）（調査中）</title>
-      <link>https://www.release.tdnet.info/inbs/140120261216597855.pdf</link>
-      <guid isPermaLink="false">2026-12-16/日本ラッド（クラウド集計サービス「アタボー5 on Azure」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>ランサムウェア</category>
-      <description>IIS/ASP.NETの脆弱性（CVE-2026-142748・CVE-2026-105519）を突かれ、12/11 21時頃に利用企業2社の稼働環境でランサムウェアに感染しサービス上の全データが利用不能に。12/14にサーバー停止を把握しサービスを停止。情報漏えいの有無は第三者機関がフォレンジック調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：ランサムウェア</description>
-    </item>
-    <item>
-      <title>サワイグループホールディングス（沢井製薬など3社の支払処理サービス「SAPPHIRE」）（調査中）</title>
-      <link>https://www.sawaigroup.holdings/release/detail/pr_151120</link>
-      <guid isPermaLink="false">2026-12-16/サワイグループホールディングス（沢井製薬など3社の支払処理サービス「SAPPHIRE」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>沢井製薬・メディサ新薬・化研生薬が取引先への支払処理に使うMiletos社の「SAPPHIRE」が12/13に不正アクセスを受け、3社の登録情報の一部が第三者に取得されたことを確認。取引先名称・担当者連絡先・請求支払情報・振込先口座情報が対象の可能性。患者情報は含まず&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>エデンレッドジャパン（クライアントポータル／チケットレストラン利用者）（調査中）</title>
-      <link>https://edenred.jp/notice/20261216</link>
-      <guid isPermaLink="false">2026-12-16/エデンレッドジャパン（クライアントポータル／チケットレストラン利用者）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/13にクライアントポータルへの不正アクセスを検知。チケットレストラン利用者の一部個人情報への不正アクセスを確認し、一部の導入企業に影響。カードの不正利用や決済中断は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>トリガー（TRIGGERオンラインショップ）（8,746名）</title>
-      <link>https://www.st-trigger.co.jp/news/261216/</link>
-      <guid isPermaLink="false">2026-12-16/トリガー（TRIGGERオンラインショップ）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>ショップで使うシステムの開発・保守元システムフレンドから、10/10にシステムへの不正アクセスが判明したと12/7に連絡。システム開発時のセキュリティ設定不備が原因で、顧客の氏名・生年月日・性別・住所・電話番号・メールアドレスが漏えい。カード情報・パスワードの流出は未確認。ショップは12/7から閉鎖&lt;br&gt;&lt;br&gt;件数：8,746名&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>伊藤忠テクノソリューションズ（クラウドサービス「StageCrew」）（調査中（認証情報の漏えいを確認））</title>
-      <link>https://www.ctc-g.co.jp/news/release/20261216-02206.html</link>
-      <guid isPermaLink="false">2026-12-16/伊藤忠テクノソリューションズ（クラウドサービス「StageCrew」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/12 4時頃に不審なIPアドレスから不正アクセスを受け、同IPから契約顧客の別システムへの不正アクセスも発生。12/15にサービスが保持していた一部の認証情報の漏えいを確認し、契約中・過去の利用・試用顧客の情報も漏えいした可能性。サービスを停止し調査中&lt;br&gt;&lt;br&gt;件数：調査中（認証情報の漏えいを確認）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
