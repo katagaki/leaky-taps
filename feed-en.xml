@@ -6,7 +6,23 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Joetsu City Board of Education (after-school club app hugnote, via Gakken ID) (4,842 records)</title>
+      <link>https://www.joetsutj.com/2026/12/19/120249</link>
+      <guid isPermaLink="false">2026-12-19/上越市教育委員会（放課後児童クラブ連絡用アプリ「ハグノート」／Gakken ID経由）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 4,842&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Gifu City (outsourced after-school clubs&apos; ICT system, via Gakken ID) (count undisclosed)</title>
+      <link>https://www.city.gifu.lg.jp/kosodate/gakkou/1003895/1012500/1003612/1042966.html</link>
+      <guid isPermaLink="false">2026-12-19/岐阜市（民間委託の放課後児童クラブのICTシステム／Gakken ID経由）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
     <item>
       <title>Care Work Foundation (seminar application system, via Resaien) (21,943 records)</title>
       <link>https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf</link>
@@ -96,12 +112,12 @@
       <description>Records affected: 114&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
-      <title>JR East (eki-net / JRE ID) (13,336 records)</title>
+      <title>JR East (eki-net / JRE ID) (15,030 records)</title>
       <link>https://internet.watch.impress.co.jp/docs/news/2166125.html</link>
       <guid isPermaLink="false">2026-12-18/JR東日本（えきねっと／JRE ID）</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
-      <description>Records affected: 13,336&lt;br&gt;Cause: Unauthorized access</description>
+      <description>Records affected: 15,030&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Mercari (service usage status management system) (7,216 records)</title>
@@ -326,6 +342,62 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 261&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Nojima (internal data analytics system) (18,480,000 records)</title>
+      <link>https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf</link>
+      <guid isPermaLink="false">2026-12-18/ノジマ（社内データ分析用システム）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 18,480,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Pan Pacific International Holdings (majica e-money) (748,515 records)</title>
+      <link>https://ppih.co.jp/pdf/20261218_release.pdf</link>
+      <guid isPermaLink="false">2026-12-18/パン・パシフィック・インターナショナルホールディングス（電子マネー「majica」）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 748,515&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Tsu Airport Line (web booking service, via Meitetsucom) (317,512 records)</title>
+      <link>https://tsu-airportline.co.jp/15737/</link>
+      <guid isPermaLink="false">2026-12-18/津エアポートライン（WEB予約サービス／メイテツコム経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 317,512&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>TASAKI (official site and online store) (16,903 records)</title>
+      <link>https://www.tasaki.co.jp/security-incident-202612</link>
+      <guid isPermaLink="false">2026-12-18/TASAKI（公式サイト・オンラインストア）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 16,903&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Daisen City (after-school club attendance app hugnote, via Gakken ID) (count undisclosed)</title>
+      <link>https://www.city.daisen.lg.jp/archive/p20261217140715</link>
+      <guid isPermaLink="false">2026-12-18/大仙市（放課後児童クラブの出欠管理アプリ「hugnote」／Gakken ID経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Akita Prefecture (road management portal) (count undisclosed)</title>
+      <link>https://www.47news.jp/15403016.html</link>
+      <guid isPermaLink="false">2026-12-18/秋田県（道路管理ポータル）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Rikkyo University (certificate issuance, via NTT West) (count undisclosed)</title>
+      <link>https://www.rikkyo.ac.jp/news/2026/12/egso9600000017i6.html</link>
+      <guid isPermaLink="false">2026-12-18/立教大学（証明書発行サービス／NTT西日本経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>Ehime Bank (Himegin app, via SBI Neo Banking System) (count undisclosed)</title>
@@ -616,6 +688,14 @@
       <description>Records affected: 1&lt;br&gt;Cause: Loss / theft</description>
     </item>
     <item>
+      <title>Aga Town, Niigata (nursery school messaging service hugnote, via Gakken ID) (count undisclosed)</title>
+      <link>https://www.town.aga.niigata.jp/kosodate_kyoiku/hoikuen_hairu/3338.html</link>
+      <guid isPermaLink="false">2026-12-17/阿賀町（保育園の一斉メール配信サービス「hugnote」／Gakken ID経由）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Takenaka Corporation (internal system) (980 records)</title>
       <link>https://www.takenaka.co.jp/newslog/2026/12/03/</link>
       <guid isPermaLink="false">2026-12-16/竹中工務店（社内利用システム）</guid>
@@ -726,86 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>LY Corporation (LINE Sukimani, via PLAID) (64,191 records)</title>
-      <link>https://www.nikkei.com/article/DGXZQOUC166WX0W6A211C2000000/</link>
-      <guid isPermaLink="false">2026-12-16/LINEヤフー（LINEスキマニ／プレイド経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 64,191&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kitakami City (nursery children and parents data) (1,345 records)</title>
-      <link>https://www.iwate-np.co.jp/article/2026/12/16/199442</link>
-      <guid isPermaLink="false">2026-12-16/北上市（市立保育園などの園児・保護者情報）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,345&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Tokushima City Board of Education (student tablet web filtering, via Digital Arts) (17,445 records)</title>
-      <link>https://news.yahoo.co.jp/articles/4aa0ef7cb9a66e180561600588f5c3b6523bf5ea</link>
-      <guid isPermaLink="false">2026-12-16/徳島市教育委員会（小中学生タブレットのフィルタリング／デジタルアーツ経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 17,445&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Niigata Prefectural Board of Education (high school overseas study program, via Meitetsu World Travel) (85 records)</title>
-      <link>https://www.niigata-nippo.co.jp/articles/-/962781</link>
-      <guid isPermaLink="false">2026-12-16/新潟県教育委員会（高校生海外研修／名鉄観光サービス経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 85&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kobe Future City Co. (Kobe West Members app) (10 records)</title>
-      <link>https://www.kobe-np.co.jp/news/society/202612/0021142220.shtml</link>
-      <guid isPermaLink="false">2026-12-16/こうべ未来都市機構（神戸ウェストメンバーズアプリ）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 10&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Live in Comfort (newsletter delivery, via E-Grant / NHN Techorus MMDS) (count undisclosed)</title>
-      <link>https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/</link>
-      <guid isPermaLink="false">2026-12-16/リブインコンフォート（メールマガジン配信／E-Grant・NHNテコラス「MMDS」経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>jinjer (Jinjer Sign e-contract service) (159 records)</title>
-      <link>https://jinjer.co.jp/news/post-14956/</link>
-      <guid isPermaLink="false">2026-12-16/jinjer（電子契約サービス「ジンジャーサイン」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 159&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Thirdwave (Dospara, via review service Yotpo) (907,217 records)</title>
-      <link>https://www.dospara.co.jp/event/info-261216.html</link>
-      <guid isPermaLink="false">2026-12-16/サードウェーブ（ドスパラ／商品レビューサービス「Yotpo」経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 907,217&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Adways (group mail server) (4,871 records)</title>
-      <link>https://adways.net/caution/20261216_mail/</link>
-      <guid isPermaLink="false">2026-12-16/アドウェイズ（グループのメールサーバー）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 4,871&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Utsunomiya City Waterworks Bureau (PAYSLE, via Densan System) (6,400 records)</title>
-      <link>https://www.city.utsunomiya.lg.jp/josuido/user/ryokin/1050472.html</link>
-      <guid isPermaLink="false">2026-12-16/宇都宮市上下水道局（PAYSLE／電算システム経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 6,400&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
