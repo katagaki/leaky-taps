@@ -320,6 +320,14 @@
       <description>介護労働安定センター島根支部に委託した2025年7月〜2026年11月のケアマネ試験対策研修、介護認定調査員研修、介護の入門的研修などの受講者の情報が、申込システム「リザエン」への不正アクセスで漏えいした可能性&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：鈴与シンワート（リザエン）</description>
     </item>
     <item>
+      <title>秋田県（介護人材確保などのセミナー参加登録者）（261件）</title>
+      <link>https://www.sakigake.jp/news/article/20261219AK0012/</link>
+      <guid isPermaLink="false">2026-12-18/秋田県（介護人材確保などのセミナー参加登録者）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>県が開いた介護人材確保などのセミナーの参加登録者の氏名・振り仮名・住所・電話番号・メールアドレス・所属・役職・職種が漏えい&lt;br&gt;&lt;br&gt;件数：261件&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
       <title>愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）（非公表（調査中））</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -798,14 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>料金支払いに使うPAYSLEの決済を担う電算システムの決済ゲートウェイサーバーへの不正アクセスにより、PAYSLE登録者の氏名（漢字）と上下水道料金の請求金額が漏えいしたおそれ&lt;br&gt;&lt;br&gt;件数：最大約6,400人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
-    </item>
-    <item>
-      <title>下関市上下水道局（決済サービス／電算システム経由）（推定27件）</title>
-      <link>https://www.city.shimonoseki.lg.jp/site/kisya/167376.html</link>
-      <guid isPermaLink="false">2026-12-16/下関市上下水道局（決済サービス／電算システム経由）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>12/15に決済サービス事業者の電算システムから決済ゲートウェイサーバーへの不正アクセスの報告を受けた。利用者の氏名・決済金額が漏えいしたおそれ&lt;br&gt;&lt;br&gt;件数：推定27件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
     </item>
   </channel>
 </rss>
