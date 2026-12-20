@@ -32,6 +32,14 @@
       <description>Records affected: 480&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Nihon Jyoho Create (Kurasapo Connect property management service) (count undisclosed)</title>
+      <link>https://support.n-create.co.jp/information/info_20261219.php</link>
+      <guid isPermaLink="false">2026-12-19/日本情報クリエイト（不動産管理サービス「くらさぽコネクト」）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Care Work Foundation (seminar application system, via Resaien) (21,943 records)</title>
       <link>https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf</link>
       <guid isPermaLink="false">2026-12-18/介護労働安定センター（各種セミナー等の申込システム／リザエン経由）</guid>
@@ -760,6 +768,30 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>SD Entertainment (instructor payment system) (count undisclosed)</title>
+      <link>https://sdentertainment.jp/wp/wp-content/uploads/2026/12/個人情報漏えいのおそれに関するお知らせ.pdf</link>
+      <guid isPermaLink="false">2026-12-17/SDエンターテイメント（インストラクター報酬管理システム）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Ransomware</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
+    </item>
+    <item>
+      <title>Apple World (Travelist booking site and Chiketoku ticket site) (5,650 records)</title>
+      <link>https://appleworld.co.jp/news/vv1jbayx4f</link>
+      <guid isPermaLink="false">2026-12-17/アップルワールド（旅行予約サイト「トラベリスト」・チケット販売サイト「チケッ得」）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 5,650&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hokkaido Information University (Mugendai Campus correspondence course site) (count undisclosed)</title>
+      <link>https://portal2.mugendai.do-johodai.ac.jp/2026/12/17/35195/</link>
+      <guid isPermaLink="false">2026-12-17/北海道情報大学（通信教育部の学習サイト「無限大キャンパス」）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Takenaka Corporation (internal system) (980 records)</title>
       <link>https://www.takenaka.co.jp/newslog/2026/12/03/</link>
       <guid isPermaLink="false">2026-12-16/竹中工務店（社内利用システム）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 395&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Nihon Ki-in (Yugen no Ma online Go service) (284 records)</title>
-      <link>https://www.nihonkiin.or.jp/news/etc/post_1040.html</link>
-      <guid isPermaLink="false">2026-12-16/日本棋院（ネット対局「幽玄の間」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 284&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>AEON Retail (MySCUE care information site) (203 records)</title>
-      <link>https://mall.myscue.com/client_info/MYSCUE0907/infoimage/20261216R_myscue.pdf</link>
-      <guid isPermaLink="false">2026-12-16/イオンリテール（介護情報サイト「MySCUE情報サイト」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 203&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>MK Group (MK Taxi airport flat-rate and charter booking system) (count undisclosed)</title>
-      <link>https://www.mk-group.co.jp/about/news/261216system-outage</link>
-      <guid isPermaLink="false">2026-12-16/エムケイ（MKタクシー 空港定額・貸切の受注システム）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Nagoya Railroad (Meitetsu Muse Point service) (600,000 records)</title>
-      <link>https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/12/16/26-12-16pointservice_3.pdf</link>
-      <guid isPermaLink="false">2026-12-16/名古屋鉄道（名鉄ミューズポイントサービス）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 600,000&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

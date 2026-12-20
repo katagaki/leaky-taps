@@ -32,6 +32,14 @@
       <description>保守運用業者アローズネクストから12/18に不正アクセスの報告を受けてサイトを停止。サイト内で管理する「ありがとね！消防団・水防団応援事業所」の登録事業者が県との連絡に使うメールアドレスが漏えいした可能性&lt;br&gt;&lt;br&gt;件数：480件（メールアドレス）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>日本情報クリエイト（不動産管理サービス「くらさぽコネクト」）（調査中）</title>
+      <link>https://support.n-create.co.jp/information/info_20261219.php</link>
+      <guid isPermaLink="false">2026-12-19/日本情報クリエイト（不動産管理サービス「くらさぽコネクト」）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/19に外部からのサイバー攻撃による不正アクセスを確認し、同日19時頃から入居者・オーナー向けアプリや管理ページなどを停止。個人情報の漏えいの有無と範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>介護労働安定センター（各種セミナー等の申込システム／リザエン経由）（最大21,943件（実人数は調査中））</title>
       <link>https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf</link>
       <guid isPermaLink="false">2026-12-18/介護労働安定センター（各種セミナー等の申込システム／リザエン経由）</guid>
@@ -760,6 +768,30 @@
       <description>町内の保育園で使う「hugnote」の提供元Gakken SEEDから、「Gakken ID」への不正アクセスで個人情報の一部が漏えいしたと報告を受けた&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
     </item>
     <item>
+      <title>SDエンターテイメント（インストラクター報酬管理システム）（非公表）</title>
+      <link>https://sdentertainment.jp/wp/wp-content/uploads/2026/12/個人情報漏えいのおそれに関するお知らせ.pdf</link>
+      <guid isPermaLink="false">2026-12-17/SDエンターテイメント（インストラクター報酬管理システム）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>ランサムウェア</category>
+      <description>12/12頃にシステムの脆弱性を突かれて侵入され、サーバー内のデータが暗号化された。2014年7月以降に登録したインストラクターの氏名・住所・銀行口座情報が漏えいしたおそれ。外部への持ち出しは未確認だが否定できない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：ランサムウェア</description>
+    </item>
+    <item>
+      <title>アップルワールド（旅行予約サイト「トラベリスト」・チケット販売サイト「チケッ得」）（約5,650名（トラベリスト約1,250名・チケッ得約4,400名））</title>
+      <link>https://appleworld.co.jp/news/vv1jbayx4f</link>
+      <guid isPermaLink="false">2026-12-17/アップルワールド（旅行予約サイト「トラベリスト」・チケット販売サイト「チケッ得」）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/11夜〜12/14未明の不正アクセスで、利用者の氏名（カナ）・メールアドレス・電話番号・生年月日・予約情報・送信メールの本文・予約確認用パスワードなどが漏えいしたおそれ。カード情報は含まない&lt;br&gt;&lt;br&gt;件数：約5,650名（トラベリスト約1,250名・チケッ得約4,400名）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>北海道情報大学（通信教育部の学習サイト「無限大キャンパス」）（登録者全員（人数は非公表））</title>
+      <link>https://portal2.mugendai.do-johodai.ac.jp/2026/12/17/35195/</link>
+      <guid isPermaLink="false">2026-12-17/北海道情報大学（通信教育部の学習サイト「無限大キャンパス」）</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/12に学習サイトへの第三者の不正アクセスを確認。登録されている全員の氏名・かな・メールアドレス・生年月日が漏えいした可能性。サイトを停止して調査中&lt;br&gt;&lt;br&gt;件数：登録者全員（人数は非公表）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>竹中工務店（社内利用システム）（約980名（顧客・設計事務所約160名、協力会社約530名、従業員等約290名））</title>
       <link>https://www.takenaka.co.jp/newslog/2026/12/03/</link>
       <guid isPermaLink="false">2026-12-16/竹中工務店（社内利用システム）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>発電所員向けタスク管理アプリへの不正アクセスにより、取引先関係者と社員の氏名・メールアドレスが流出したことを12/7に確認。発電所の運転や電力供給への影響はない。11/29公表の社内システムへの不正アクセスとは別のシステム&lt;br&gt;&lt;br&gt;件数：395件（取引先関係者14件・社員381件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>日本棋院（ネット対局「幽玄の間」）（メールアドレス284件以上（全会員の会員ID・パスワード等も漏えいのおそれ））</title>
-      <link>https://www.nihonkiin.or.jp/news/etc/post_1040.html</link>
-      <guid isPermaLink="false">2026-12-16/日本棋院（ネット対局「幽玄の間」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/7夜〜8日朝、Webサイトの一部に存在した脆弱性を突かれサーバーの管理者権限を不正に取得された。12/10に会員のメールアドレス284件以上の流出を確認。全登録会員のメールアドレス・会員ID・パスワード・ハンドルネーム・対局成績が漏えいした可能性。氏名・住所・カード情報は保持していない&lt;br&gt;&lt;br&gt;件数：メールアドレス284件以上（全会員の会員ID・パスワード等も漏えいのおそれ）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>イオンリテール（介護情報サイト「MySCUE情報サイト」）（203名）</title>
-      <link>https://mall.myscue.com/client_info/MYSCUE0907/infoimage/20261216R_myscue.pdf</link>
-      <guid isPermaLink="false">2026-12-16/イオンリテール（介護情報サイト「MySCUE情報サイト」）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>11/26にMySCUE情報サイトのシステム異常を検知し外部アクセスを遮断。調査で退会者のiAEON ID・会員ID、法人アカウントの担当者名・メールアドレス・暗号化済みパスワード、サイト管理者の氏名・メールアドレス・パスワード再設定用の値などの漏えいを確認&lt;br&gt;&lt;br&gt;件数：203名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>エムケイ（MKタクシー 空港定額・貸切の受注システム）（調査中）</title>
-      <link>https://www.mk-group.co.jp/about/news/261216system-outage</link>
-      <guid isPermaLink="false">2026-12-16/エムケイ（MKタクシー 空港定額・貸切の受注システム）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>空港定額・貸切の受注システムのサーバーが外部から不正アクセスを受けシステムを停止。顧客の個人情報が閲覧・取得された可能性があり範囲を調査中。Web・アプリでの予約・キャンセルを停止&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>名古屋鉄道（名鉄ミューズポイントサービス）（最大約60万件）</title>
-      <link>https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/12/16/26-12-16pointservice_3.pdf</link>
-      <guid isPermaLink="false">2026-12-16/名古屋鉄道（名鉄ミューズポイントサービス）</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/15にシステム内で不審なアクセスの痕跡を確認しシステム停止・ネットワーク遮断。システム管理会社から登録個人情報が外部に漏えいした可能性があると報告。氏名・生年月日・性別・住所・職業・電話番号・メールアドレス・ポイント利用履歴・会員ID・会員パスワード等（氏名・住所・電話・メール・パスワードは暗号化）。カード番号・口座情報は含まず。マイページ・アプリ「名鉄ミューズ Touch」・券売機でのポイントチャージ等を停止&lt;br&gt;&lt;br&gt;件数：最大約60万件&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
