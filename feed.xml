@@ -48,6 +48,14 @@
       <description>利用する外部チャットシステムへの不正アクセスで、チャットでの問い合わせ時に入力された氏名・メールアドレス・予約番号が流出。日本語窓口は2022/7/17〜2026/11/14、韓国語・タイ語・中国語窓口は2024/6/3〜2026/11/14の一部利用者が対象。パスポート情報・カード番号・パスワードの漏えいは確認されていない。5言語のチャット窓口を停止&lt;br&gt;&lt;br&gt;件数：約9万7,000件&lt;br&gt;原因：委託先・サプライチェーン</description>
     </item>
     <item>
+      <title>hus（公式サイト・husマガジン）（17,179件（メールアドレス、漏えいのおそれ））</title>
+      <link>https://shop.hus-official.co.jp/blog/2026/12/19/084500</link>
+      <guid isPermaLink="false">2026-12-19/hus（公式サイト・husマガジン）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/10に公式サイトへの不正プログラムの設置と改ざんが判明し、不正な操作は11/29頃から行われていた。登録フォームで入力されたメールアドレスを第三者が閲覧・取得できる状態だった。本人確認を装った偽画面が表示された可能性もある。氏名・住所・カード情報は取得しておらず対象外&lt;br&gt;&lt;br&gt;件数：17,179件（メールアドレス、漏えいのおそれ）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>介護労働安定センター（各種セミナー等の申込システム／リザエン経由）（最大21,943件（実人数は調査中））</title>
       <link>https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf</link>
       <guid isPermaLink="false">2026-12-18/介護労働安定センター（各種セミナー等の申込システム／リザエン経由）</guid>
@@ -576,6 +584,38 @@
       <description>12/16に監視システムで異常を検知し、サービスを使う一部サイトへの不正アクセスが判明、関連する全システムを緊急停止。12/19の第2報で、関連データベースへのアクセスの痕跡を確認し、漏洩の可能性を否定できないと公表&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>アプラス（カード会員向けサービス「My APLUS」）（約8千名（漏えいのおそれ））</title>
+      <link>https://news.aplus.co.jp/notice/detail.html?id=10010916</link>
+      <guid isPermaLink="false">2026-12-18/アプラス（カード会員向けサービス「My APLUS」）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/17 17:32頃〜19:34頃に不正アクセスを受け、氏名などが閲覧され漏えいしたおそれ。カード番号・引き落とし口座・本人確認書類・ID・パスワードの漏えいは確認されていない。同日20:30からサービスを停止し調査中&lt;br&gt;&lt;br&gt;件数：約8千名（漏えいのおそれ）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>東京カレンダー（マッチングアプリ「東カレデート」）（23,093名（うちビデオ通話の記録157名は別集計））</title>
+      <link>https://corp.tokyo-calendar.jp/news/2026-12-tcd</link>
+      <guid isPermaLink="false">2026-12-18/東京カレンダー（マッチングアプリ「東カレデート」）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>10/27〜11/9に不正アクセスを受け、会員に公開しているプロフィール情報・生年月日・内部管理用の会員IDが閲覧・収集されたおそれ。ほかに157名のビデオ通話の利用記録（相手の会員ID・日時）と一時的な認証情報も対象。氏名・連絡先・メッセージ・通話の映像や音声・本人確認書類・決済情報は含まず&lt;br&gt;&lt;br&gt;件数：23,093名（うちビデオ通話の記録157名は別集計）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>EXIDEA（カシモWiMAXのギフト券キャンペーン申請）（25,343件）</title>
+      <link>https://exidea.co.jp/news/20261218/</link>
+      <guid isPermaLink="false">2026-12-18/EXIDEA（カシモWiMAXのギフト券キャンペーン申請）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>「WiMAX比較.com」限定キャンペーンの申請を管理するシステムで、第三者に管理画面のアカウントを不正に作成され、12/16 3:09〜8:16に氏名・メールアドレス・契約ID・キャンペーン名などを閲覧された。電話番号は151件、ギフトコードの一部（16桁中8桁または4桁）は計18,299件。提供元MEモバイルのシステムは対象外&lt;br&gt;&lt;br&gt;件数：25,343件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>大五通商（大五うなぎ工房のメールマガジン配信／E-Grant・NHNテコラス「MMDS」経由）（調査中）</title>
+      <link>https://www.unagi-koubou.jp/contents/news/9896.html</link>
+      <guid isPermaLink="false">2026-12-18/大五通商（大五うなぎ工房のメールマガジン配信／E-Grant・NHNテコラス「MMDS」経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>メールマガジン配信に使うE-Grant「うちでのこづち」の送信委託先NHNテコラスの「MMDS」が12/6〜7に不正アクセスを受け、メールアドレスや送信したメールの内容・送信記録が漏えいした可能性。対象者・件数は未確定。住所・電話番号・注文内容・カード番号は含まない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
+    </item>
+    <item>
       <title>愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）（非公表（調査中））</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -766,46 +806,6 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/2、認定マスター資格制度の情報管理システムのクラウド上のファイル保存領域が不正アクセスを受けたことが判明。資格更新対象者一覧の氏名・認定番号約4,800名分、2015年度受講者レポート約600名分、申請書・証明書等の氏名・生年月日・勤務先・連絡先等約10名分の漏えいを確認&lt;br&gt;&lt;br&gt;件数：約5,410名（資格更新対象者約4,800名・受講者レポート約600名・申請書等約10名）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ウィルゲート（コンテンツ制作プラットフォーム「エディトル」）（最大2,300件）</title>
-      <link>https://www.willgate.co.jp/10541/</link>
-      <guid isPermaLink="false">2026-12-17/ウィルゲート（コンテンツ制作プラットフォーム「エディトル」）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/6、新規登録アカウントから管理者専用の機能が不正に呼び出され、登録ユーザー（発注企業担当者・クリエイター）のユーザーID・ユーザー名（氏名・会社名を含む場合あり）・プロフィール画像URL・アカウント種別が取得された可能性。管理者向け機能の利用者制限の設定漏れが原因。メールアドレス・パスワード・決済情報は含まない&lt;br&gt;&lt;br&gt;件数：最大2,300件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ビデオリサーチ（データ提供システム「VR-CIP」）（調査中）</title>
-      <link>https://www.videor.co.jp/press/2026/261217.html</link>
-      <guid isPermaLink="false">2026-12-17/ビデオリサーチ（データ提供システム「VR-CIP」）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>契約社向けの視聴率などのデータ提供システム「VR-CIP」の基盤が不正アクセスを受けたことを確認し、12/17 13:30から同基盤を使う全サービスを停止。情報漏えいの有無を調査中。調査協力者の個人情報の漏えいは確認されていない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>フリュー（FURYU HOBBY MALL）（約12万9,000名）</title>
-      <link>https://www.furyu.jp/news/2026/12/information/</link>
-      <guid isPermaLink="false">2026-12-17/フリュー（FURYU HOBBY MALL）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>利用している外部のレビュー・ポイントサービスへの不正アクセスで、2023/3/9〜2026/11/21に注文した顧客の氏名・メールアドレス・電話番号・注文情報が漏えい。外部サービス名は非公表&lt;br&gt;&lt;br&gt;件数：約12万9,000名&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>アットホーム（加盟店向け「メンバーズポイント」／クレアンスメアード経由）（93,093件（メールアドレス））</title>
-      <link>https://www.athome.co.jp/corporate/news/topics/oshirase2-202612/</link>
-      <guid isPermaLink="false">2026-12-17/アットホーム（加盟店向け「メンバーズポイント」／クレアンスメアード経由）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>加盟店向けポイントサービスの委託先クレアンスメアードへの不正アクセスで、登録メールアドレスが漏えい。11/30に発生し12/1に判明&lt;br&gt;&lt;br&gt;件数：93,093件（メールアドレス）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：クレアンスメアード</description>
-    </item>
-    <item>
-      <title>エスエスボディーガード（防犯グッズの販売店ボディーガード）（634名）</title>
-      <link>https://www.body-guard.jp/blog/page-27269.html</link>
-      <guid isPermaLink="false">2026-12-17/エスエスボディーガード（防犯グッズの販売店ボディーガード）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>ECサイトへの不正アクセスで、2026/6/12〜8/7に購入した顧客のカード番号・名義・有効期限・セキュリティコードが漏えいした可能性&lt;br&gt;&lt;br&gt;件数：634名&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
