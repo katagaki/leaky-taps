@@ -6,14 +6,78 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:00:00 GMT</lastBuildDate>
     <item>
-      <title>セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）（調査中（漏えいは未確認））</title>
+      <title>八十二長野銀行（諸届Web受付システム）（約4万5,000件（手続き件数））</title>
+      <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
+      <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>口座開設・住所変更・カード再発行などを受け付ける業務委託先のシステムへの不正アクセスを12/6に検知し停止。12/17に、2024/5/21〜2026/12/6に受け付けた手続き（口座開設は2025/7/14以降）の氏名・住所・電話番号・生年月日・申込情報が閲覧された可能性が判明。うち44先は本人確認書類等も対象。勘定系やインターネットバンキングへの侵入は未確認&lt;br&gt;&lt;br&gt;件数：約4万5,000件（手続き件数）&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>和歌山県立医科大学（経費精算システム／Miletos「SAPPHIRE」経由）（1万2,194件（教職員・学生9,308件、取引先2,886件。重複あり））</title>
+      <link>https://www.wakayama-med.ac.jp/info/osirase.html</link>
+      <guid isPermaLink="false">2026-12-21/和歌山県立医科大学（経費精算システム／Miletos「SAPPHIRE」経由）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>経費精算システムを管理するMiletosが12/11〜13に不正アクセスを受け、退職者を含む教職員・学生の氏名・住所・メールアドレス・所属・職員番号と、取引のある法人・個人の名称・住所・メールアドレス・担当者・電話番号が漏えいした可能性&lt;br&gt;&lt;br&gt;件数：1万2,194件（教職員・学生9,308件、取引先2,886件。重複あり）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Miletos（経費精算・支払処理サービス「SAPPHIRE」「STREAM」）</description>
+    </item>
+    <item>
+      <title>大和証券（ダイワファンドラップオンライン）（243口座）</title>
+      <link>https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf</link>
+      <guid isPermaLink="false">2026-12-21/大和証券（ダイワファンドラップオンライン）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/18に投資一任サービスのシステムで通常の認証を経ない不審なアクセスを確認し、14:41に停止、12/21に再開。本店の顧客の氏名・支店コード・口座番号・担当者名・契約履歴（一部は申込金額・運用開始日）が漏えい。パスワード・暗証番号・住所・電話番号は含まない。調査継続中で件数は変わる可能性&lt;br&gt;&lt;br&gt;件数：243口座&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>AOKIホールディングス（AOKI・ORIHICAの店舗用アカウント・管理画面）（非公表）</title>
+      <link>https://www.release.tdnet.info/inbs/140120261217598739.pdf</link>
+      <guid isPermaLink="false">2026-12-21/AOKIホールディングス（AOKI・ORIHICAの店舗用アカウント・管理画面）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/2公表のアクル経由の件とは別の2件。12/5〜7に公式オンラインショップのシステムの店舗用アカウントに不正ログインされ、店頭で配送サービスを使った注文者・配送先の氏名・住所・電話番号・メールアドレス・注文内容が漏えい。12/6〜7には管理画面のアカウント情報から社員と一部取引先社員の氏名・メールアドレス等も漏えい。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ベーシック（ferret One・2026年12月の不正アクセス）（精査中（顧客106サイトの連携用認証情報が流出））</title>
+      <link>https://www.release.tdnet.info/inbs/140120261221500200.pdf</link>
+      <guid isPermaLink="false">2026-12-21/ベーシック（ferret One・2026年12月の不正アクセス）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>11/27〜12/17にferret Oneの不備を突かれ、外部サービスとの連携用の認証情報が106サイト分取得された。12/17にこれを使って一部顧客の外部サービスと同社のSalesforceに不正アクセスがあり、顧客・見込み客・従業員の個人情報を含むメールや問い合わせ履歴などが読み出された。10月公表の件とは別&lt;br&gt;&lt;br&gt;件数：精査中（顧客106サイトの連携用認証情報が流出）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>アクロスソリューションズ（受発注システム「MOS」）（調査中（漏えいの有無は未公表））</title>
+      <link>https://www.mosjapan.jp/news/2026/12/21/post-news6910/</link>
+      <guid isPermaLink="false">2026-12-21/アクロスソリューションズ（受発注システム「MOS」）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/21に受発注システム「MOS」の一部サーバーへの不正アクセスを確認。該当サーバーを切り離し、9:00から終了時刻未定の緊急メンテナンスを実施。経路と影響範囲は調査中で、影響を受けた顧客には個別に連絡している&lt;br&gt;&lt;br&gt;件数：調査中（漏えいの有無は未公表）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>堺市シルバー人材センター（顧客情報の書類紛失）（非公表）</title>
+      <link>https://www.sakai-sjc.or.jp/2026/12/21/%E3%80%90%E5%A0%B1%E9%81%93%E6%8F%90%E4%BE%9B%E3%80%91%E5%85%AC%E7%9B%8A%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E5%A0%BA%E5%B8%82%E3%82%B7%E3%83%AB%E3%83%90%E3%83%BC%E4%BA%BA%E6%9D%90%E3%82%BB%E3%83%B3/</link>
+      <guid isPermaLink="false">2026-12-21/堺市シルバー人材センター（顧客情報の書類紛失）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>紛失・盗難</category>
+      <description>業務を発注した顧客の個人情報が記された書類を12/16に紛失&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
+      <title>セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）（253名）</title>
       <link>https://2nd-rtl.com/news/82654/</link>
       <guid isPermaLink="false">2026-12-20/セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）</guid>
       <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
-      <description>12/19にセカンドストリート公式サイトへの第三者の不正アクセスを確認し、同日9:39からセカンドストリートのアプリ・WEBサービスを停止。共通会員ID「GEO ID」に関連するゲオ・ゲオモバイルなどのサービスも20:55から順次停止。影響範囲と対象となる情報は調査中で、判明した場合は該当者に個別連絡するとしている。店舗は通常営業&lt;br&gt;&lt;br&gt;件数：調査中（漏えいは未確認）&lt;br&gt;原因：不正アクセス</description>
+      <description>12/18 19:55からセカンドストリート公式サイトに不正アクセスがあり、プログラムが改ざんされてログイン時の情報が外部に送信される状態になっていた。12/19 9:39までにログインした一部の253名のID・パスワードとマイページ登録情報（氏名・住所・電話番号等）が漏えい。カード情報の流出は未確認。12/19からGEO ID関連のアプリ・WEBサービスを停止し12/20 23時頃から順次再開したが、12/21に再び不正アクセスを確認し緊急メンテナンスに入った&lt;br&gt;&lt;br&gt;件数：253名&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>フリーゲーム夢現（フリーゲーム紹介サイト）（調査中）</title>
+      <link>https://freegame-mugen.jp/info/20261220.html</link>
+      <guid isPermaLink="false">2026-12-20/フリーゲーム夢現（フリーゲーム紹介サイト）</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/20午前にサーバーへの不正アクセスを確認し、ログイン・会員登録・ゲーム投稿・コメント・検索を停止。会員情報への影響を調査中で、同じパスワードを他サービスで使っている場合の変更を呼びかけている&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>上越市教育委員会（放課後児童クラブ連絡用アプリ「ハグノート」／Gakken ID経由）（4,842人）</title>
@@ -62,6 +126,14 @@
       <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/10に公式サイトへの不正プログラムの設置と改ざんが判明し、不正な操作は11/29頃から行われていた。登録フォームで入力されたメールアドレスを第三者が閲覧・取得できる状態だった。本人確認を装った偽画面が表示された可能性もある。氏名・住所・カード情報は取得しておらず対象外&lt;br&gt;&lt;br&gt;件数：17,179件（メールアドレス、漏えいのおそれ）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>昭島ガス（決済サービス利用者／電算システム経由）（非公表（自社分の影響は不明。委託先全体で最大9,435件））</title>
+      <link>https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf</link>
+      <guid isPermaLink="false">2026-12-19/昭島ガス（決済サービス利用者／電算システム経由）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>委託先の電算システムの決済用サーバーへの12/10〜11の不正アクセスで、決済サービス利用者の氏名・決済金額が漏えいしたおそれ。同社の顧客への影響の有無と件数は委託先が明らかにしていない。カード・口座情報は含まない&lt;br&gt;&lt;br&gt;件数：非公表（自社分の影響は不明。委託先全体で最大9,435件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
     </item>
     <item>
       <title>介護労働安定センター（各種セミナー等の申込システム／リザエン経由）（最大21,943件（実人数は調査中））</title>
@@ -445,7 +517,7 @@
       <guid isPermaLink="false">2026-12-18/インプレスホールディングス（CLUB Impress・CLUB YAMAKEI・リットーミュージック会員）</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
-      <description>会員管理サーバー2台への不正アクセスを12/16に確認し、インプレス・山と溪谷社・リットーミュージックの会員サイトを停止。会員ID・ハッシュ化されたパスワード・氏名・メールアドレス・住所・購入履歴などが漏えいした可能性。カード情報は含まず&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+      <description>会員管理サーバー2台への不正アクセスを12/16に確認し、インプレス・山と溪谷社・リットーミュージックの会員サイトを停止。会員ID・ハッシュ化されたパスワード・氏名・メールアドレス・住所・購入履歴などが漏えいした可能性。カード情報は含まず。12/21、写真SNS「GANREF」の会員情報も対象で、電話番号・生年月も含まれると公表&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>藤沢市（大型ごみ予約システムのチャットボット／チャットプラス経由）（集計中）</title>
@@ -656,6 +728,30 @@
       <description>宿泊手配に使うアップルワールドの予約システムが11/5〜9に不正アクセスを受け、同社が扱った宿泊手配の出張者の氏名（ローマ字）・宿泊期間・宿泊施設名が流出したおそれ。持ち出しの有無と範囲は調査中。メールアドレス・電話番号・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アップルワールド（旅行会社向け予約システム「Rikisha Easy REZ!」）</description>
     </item>
     <item>
+      <title>順天堂大学（医学研究科・医学部の履修管理・ポートフォリオ・電子シラバス）（延べ1万622名（重複あり））</title>
+      <link>https://www.juntendo.ac.jp/news/29537.html</link>
+      <guid isPermaLink="false">2026-12-18/順天堂大学（医学研究科・医学部の履修管理・ポートフォリオ・電子シラバス）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/15に海外からの不正アクセスが発覚し停止。博士課程3,147名・修士課程843名・基礎研究医ポートフォリオ利用学生212名（いずれも修了・卒業生等を含む）と教職員6,420名の氏名・住所・電話番号・メールアドレス・学籍情報・暗号化されたパスワードなどが持ち出された可能性。一部は成績・研究計画も含む。公開シラバスのリンク先も不正なファイルに差し替えられていた&lt;br&gt;&lt;br&gt;件数：延べ1万622名（重複あり）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>新エネルギー・産業技術総合開発機構（NEDO）（1,819名）</title>
+      <link>https://www.nedo.go.jp/news/other/ZZAN_100078.html</link>
+      <guid isPermaLink="false">2026-12-18/新エネルギー・産業技術総合開発機構（NEDO）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>10/29〜30に運用する情報システムへの不正アクセスがあり、10/30に確認して停止。その後の調査で、役職員32名を含む氏名・所属・役職・電話番号・メールアドレスの全部または一部の漏えいが判明&lt;br&gt;&lt;br&gt;件数：1,819名&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>太陽鉱油（トラックポイントラリーアプリ）（調査中）</title>
+      <link>https://www.taiyo-koyu.co.jp/info/1884</link>
+      <guid isPermaLink="false">2026-12-18/太陽鉱油（トラックポイントラリーアプリ）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/15朝にアプリへの不正アクセスと不正なプレゼント交換を確認し停止。ID（メールアドレス）・電話番号・保有ポイント数・利用する直営SSが読み取られた可能性。氏名・住所・生年月日は保有せず、パスワードも対象外&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）（非公表（調査中））</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -710,102 +806,6 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/8に1つのサイトの管理画面へ不正ログインされ不正プログラムを設置、同じサーバーの他サイトにも及んだ。問い合わせ者・応募者・登録者の氏名・生年月日・住所・電話番号・メールアドレス・職歴等と、スタッフ・従業員の社員番号・ポータルのログイン名・ハッシュ化パスワード等が漏えいした可能性。持ち出しの記録は未確認&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>富山県済生会富山病院（職員情報／委託先イノシア経由）（966名（職員・過去の非常勤医師））</title>
-      <link>https://www.saiseikai-toyama.jp/important/2026-1217-1137-1.html</link>
-      <guid isPermaLink="false">2026-12-17/富山県済生会富山病院（職員情報／委託先イノシア経由）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>業務委託先イノシアのシステムが12/13に不正アクセスを受け、職員の氏名・カナ・在籍情報・勤務形態・夜勤の有無・入退職日・休職期間・資格情報が流出した可能性。患者情報の流出は未確認&lt;br&gt;&lt;br&gt;件数：966名（職員・過去の非常勤医師）&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>エン（開発環境に残存した過去の個人情報）（22万2,409件（ほか企業1,722社））</title>
-      <link>https://corp.en-japan.com/newsrelease/2026/46720.html</link>
-      <guid isPermaLink="false">2026-12-17/エン（開発環境に残存した過去の個人情報）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/7に開発環境への外部からの不正アクセスを確認。検証用に残っていた【en】チャレンジ！はたらく（2011〜12年）のユーザー23,371件・企業1,722社、エン派遣・エンバイトのユーザー71件、配信エラーのメールアドレス198,967件（2019年時点）が流出した可能性&lt;br&gt;&lt;br&gt;件数：22万2,409件（ほか企業1,722社）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ビザスク（グループサービス）（約6,900名（うち流出確認262名））</title>
-      <link>https://www.release.tdnet.info/inbs/140120261217598083.pdf</link>
-      <guid isPermaLink="false">2026-12-17/ビザスク（グループサービス）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/16にグループのサービスへの第三者の不正アクセスを確認し外部アクセスを停止。管理する情報の一部が外部に流出したことを確認し、範囲を調査中。クレジットカード情報は保有していない。12/17の第二報で、12/16に認証機能の不備を悪用され業務用アカウント1件に不正ログインされたと判明。262名の流出を確認し、国内外約6,900名（エキスパート・顧客企業担当者）の氏名・所在国・経歴・勤務先・役職・メールアドレス・電話番号が流出した可能性が高い&lt;br&gt;&lt;br&gt;件数：約6,900名（うち流出確認262名）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>幼児活動研究会（公式サイトの改ざん）（非公表（問い合わせフォームのメールアドレス））</title>
-      <link>https://www.release.tdnet.info/inbs/140120261217598578.pdf</link>
-      <guid isPermaLink="false">2026-12-17/幼児活動研究会（公式サイトの改ざん）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/14に公式サイトの一部が改ざんされていることを確認。お知らせ管理画面の認証不備を突かれ不正プログラムを設置された。問い合わせフォームのエラーログに含まれるメールアドレスが閲覧・持ち出された可能性を否定できない。10月の社内ネットワークへの不正アクセスとは別事案&lt;br&gt;&lt;br&gt;件数：非公表（問い合わせフォームのメールアドレス）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ジェイ・アール北海道バス（桑園自動車学校の教習予約システム）（調査中）</title>
-      <link>https://www.hokkaido-np.co.jp/article/1428760/</link>
-      <guid isPermaLink="false">2026-12-17/ジェイ・アール北海道バス（桑園自動車学校の教習予約システム）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>運営する桑園自動車学校（札幌市中央区）の教習予約システムが第三者の不正アクセスを受け、個人情報が閲覧された可能性。システムを停止して原因を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>さぬき市（安全安心コミュニティシステム）（調査中）</title>
-      <link>https://news.yahoo.co.jp/articles/cfe7bf7edb70d627fe480ec50e48bddfdd265170</link>
-      <guid isPermaLink="false">2026-12-17/さぬき市（安全安心コミュニティシステム）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>ランサムウェア</category>
-      <description>12/15夜、保守事業者が安全安心コミュニティシステムのウェブサーバーでファイル名が変更されていることに気付いた。ランサムウェア感染の疑いがあり、防災情報システムなどを停止して漏えいの有無を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：ランサムウェア</description>
-    </item>
-    <item>
-      <title>三条市（興野第1雨水調整池整備工事の資料誤送付）（16人）</title>
-      <link>https://www.kenoh.com/news/139537/</link>
-      <guid isPermaLink="false">2026-12-17/三条市（興野第1雨水調整池整備工事の資料誤送付）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>設定不備・人為的ミス</category>
-      <description>公害等調整委員会と調査の申立人に送った資料「家屋調査所有者一覧表」に、非公開とすべき16人の氏名・住所・電話番号・建物の構造・調査面積等が含まれていた。11/25に指摘を受けて判明&lt;br&gt;&lt;br&gt;件数：16人&lt;br&gt;原因：設定不備・人為的ミス</description>
-    </item>
-    <item>
-      <title>Hamee（iFace日本公式サイト／Yotpo経由）（26万7,982件（メールアドレス単位））</title>
-      <link>https://jp.iface.com/blogs/news/info-10021</link>
-      <guid isPermaLink="false">2026-12-17/Hamee（iFace日本公式サイト／Yotpo経由）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>レビュー等で利用する海外サービスYotpoから12/13に不正アクセスの連絡を受け、12/16に照合。購入者の氏名・メールアドレス・電話番号・注文番号・注文日時・購入商品名が漏えい。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：26万7,982件（メールアドレス単位）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Yotpo</description>
-    </item>
-    <item>
-      <title>富士急トラベル（旅行予約システム）（調査中）</title>
-      <link>https://www.fujikyu-travel.co.jp/news/20261217.html</link>
-      <guid isPermaLink="false">2026-12-17/富士急トラベル（旅行予約システム）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/9 21時〜12/10 9時半、サーバーソフトウェアの脆弱性を突いた不正アクセスを受け、予約データ（旅行商品名・期間・申込者名・電話番号・代金）が持ち出されたおそれ&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>彦根市（二十歳のつどいの事前申込／LivePocket・NHNテコラス経由）（調査中）</title>
-      <link>https://www.city.hikone.lg.jp/shisei/koho/press_release/8/12/31414.html</link>
-      <guid isPermaLink="false">2026-12-17/彦根市（二十歳のつどいの事前申込／LivePocket・NHNテコラス経由）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>事前申込に使うLivePocketのメール配信委託先NHNテコラスのサーバーへの不正アクセスで、申込者のメール送信記録（宛先アドレス）と12/6 20時半〜12/7 22時に送信したメールの件名・本文が漏えいしたおそれ。申込受付を中止&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
-    </item>
-    <item>
-      <title>海老名市（介護認定調査票の紛失／委託事業者）（3人）</title>
-      <link>https://www.city.ebina.kanagawa.jp/koho/1007115/press/1018489/1019458/1019536.html</link>
-      <guid isPermaLink="false">2026-12-17/海老名市（介護認定調査票の紛失／委託事業者）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>介護認定調査の委託先調査員が12/16、調査後に立ち寄ったスーパーで氏名・生年月日・施設名が記載された調査票を含むカバンを紛失。対象は市の申請者1人と他市の対象者2人&lt;br&gt;&lt;br&gt;件数：3人&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>安曇野市（職員による個人情報の私的閲覧・利用）（非公表）</title>
-      <link>https://www.shinmai.co.jp/news/article/gf01dchrkio6gaeo67bqlc2g</link>
-      <guid isPermaLink="false">2026-12-17/安曇野市（職員による個人情報の私的閲覧・利用）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>内部不正</category>
-      <description>職員が業務で扱う個人情報を私的な目的で閲覧・利用していたとして、市長らが減給&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：内部不正</description>
     </item>
   </channel>
 </rss>
