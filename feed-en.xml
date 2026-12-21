@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>2nd Retailing (2nd STREET and GEO apps and web services) (count undisclosed)</title>
+      <link>https://2nd-rtl.com/news/82654/</link>
+      <guid isPermaLink="false">2026-12-20/セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>Joetsu City Board of Education (after-school club app hugnote, via Gakken ID) (4,842 records)</title>
       <link>https://www.joetsutj.com/2026/12/19/120249</link>
@@ -616,6 +624,38 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Shaddy (Shaddy Gift Mall online gift store) (count undisclosed)</title>
+      <link>https://www.laox.co.jp/news/release_20261218/</link>
+      <guid isPermaLink="false">2026-12-18/シャディ（ギフト通販サイト「シャディギフトモール」）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Kobe City College of Nursing (academic affairs system) (count undisclosed)</title>
+      <link>https://www.kobe-ccn.ac.jp/30590/</link>
+      <guid isPermaLink="false">2026-12-18/神戸市看護大学（学務システム）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>BuySell Technologies (resale and purchase deliveries, via Sagawa Express) (45,511 records)</title>
+      <link>https://buysell-technologies.com/announcement/202612185593/</link>
+      <guid isPermaLink="false">2026-12-18/BuySell Technologies（買取・EC販売の配送／佐川急便経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 45,511&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Hankyu Hanshin Business Travel (hotel bookings, via Apple World Rikisha Easy REZ!) (count undisclosed)</title>
+      <link>https://www.hhbt.co.jp/from-hbt/81202/</link>
+      <guid isPermaLink="false">2026-12-18/阪急阪神ビジネストラベル（宿泊手配／アップルワールド「Rikisha Easy REZ!」経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Ehime Bank (Himegin app, via SBI Neo Banking System) (count undisclosed)</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -766,46 +806,6 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>Insider misconduct</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Insider misconduct</description>
-    </item>
-    <item>
-      <title>Hiroo Town, Hokkaido (nursery teacher leaked a family&apos;s information) (count undisclosed)</title>
-      <link>https://www.hokkaido-np.co.jp/article/1428817/</link>
-      <guid isPermaLink="false">2026-12-17/広尾町（保育士による家庭の情報漏えい）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Insider misconduct</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Insider misconduct</description>
-    </item>
-    <item>
-      <title>Konami Digital Entertainment (Konami Style) (2,240,000 records)</title>
-      <link>https://www.konami.com/games/corporate/ja/news/notice/20261217/</link>
-      <guid isPermaLink="false">2026-12-17/コナミデジタルエンタテインメント（コナミスタイル）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,240,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Konami Sports (former online shop, via Konami Digital Entertainment) (390,000 records)</title>
-      <link>https://www.konami.com/sportsclub/corporate/notice/2026/12/17/</link>
-      <guid isPermaLink="false">2026-12-17/コナミスポーツ（旧オンラインショップ／コナミデジタルエンタテインメント経由）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 390,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>BANDAI SPIRITS (Premium Bandai event venue pickup, vendor&apos;s event management service) (41,807 records)</title>
-      <link>https://bandai-a.akamaihd.net/corp/press/100001508625908.pdf</link>
-      <guid isPermaLink="false">2026-12-17/BANDAI SPIRITS（プレミアムバンダイのイベント会場受取機能／委託先のイベント管理サービス）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 41,807&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Association for Real Estate Securitization (ARES Certified Master program system) (5,410 records)</title>
-      <link>https://www.ares.or.jp/news/uploads/20261217_kojinjoho.pdf</link>
-      <guid isPermaLink="false">2026-12-17/不動産証券化協会（認定マスター資格制度の情報管理システム）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 5,410&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

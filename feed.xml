@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）（調査中（漏えいは未確認））</title>
+      <link>https://2nd-rtl.com/news/82654/</link>
+      <guid isPermaLink="false">2026-12-20/セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/19にセカンドストリート公式サイトへの第三者の不正アクセスを確認し、同日9:39からセカンドストリートのアプリ・WEBサービスを停止。共通会員ID「GEO ID」に関連するゲオ・ゲオモバイルなどのサービスも20:55から順次停止。影響範囲と対象となる情報は調査中で、判明した場合は該当者に個別連絡するとしている。店舗は通常営業&lt;br&gt;&lt;br&gt;件数：調査中（漏えいは未確認）&lt;br&gt;原因：不正アクセス</description>
+    </item>
     <item>
       <title>上越市教育委員会（放課後児童クラブ連絡用アプリ「ハグノート」／Gakken ID経由）（4,842人）</title>
       <link>https://www.joetsutj.com/2026/12/19/120249</link>
@@ -616,6 +624,38 @@
       <description>メールマガジン配信に使うE-Grant「うちでのこづち」の送信委託先NHNテコラスの「MMDS」が12/6〜7に不正アクセスを受け、メールアドレスや送信したメールの内容・送信記録が漏えいした可能性。対象者・件数は未確定。住所・電話番号・注文内容・カード番号は含まない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
     </item>
     <item>
+      <title>シャディ（ギフト通販サイト「シャディギフトモール」）（調査中）</title>
+      <link>https://www.laox.co.jp/news/release_20261218/</link>
+      <guid isPermaLink="false">2026-12-18/シャディ（ギフト通販サイト「シャディギフトモール」）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/16にサーバーへの第三者の不正アクセスを確認し、同日からサイトを停止。サーバー内に個人情報を含むファイルがあり、利用客の個人情報が漏えいした可能性。漏えいの有無・範囲・件数・情報項目は調査中。親会社ラオックスホールディングスが公表&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>神戸市看護大学（学務システム）（調査中（1996年の開学以来の在籍学生））</title>
+      <link>https://www.kobe-ccn.ac.jp/30590/</link>
+      <guid isPermaLink="false">2026-12-18/神戸市看護大学（学務システム）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>学務システムに12/9・10の不審なアクセスの痕跡が見つかり、12/17に保守委託先からサーバー内の全データが外部に流出した可能性があると報告を受けた。学生・卒業生の氏名・住所・生年月日・顔写真・連絡先・学籍・成績、家族の氏名・住所、保証人の連絡先、受験者情報などが対象。システムは停止中&lt;br&gt;&lt;br&gt;件数：調査中（1996年の開学以来の在籍学生）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>BuySell Technologies（買取・EC販売の配送／佐川急便経由）（最大4万5,511件（対象期間の利用件数））</title>
+      <link>https://buysell-technologies.com/announcement/202612185593/</link>
+      <guid isPermaLink="false">2026-12-18/BuySell Technologies（買取・EC販売の配送／佐川急便経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>佐川急便「お荷物問い合わせサービス」への不正アクセスで、2026/6/21〜9/30に荷物の配送・集荷があった利用客の氏名・住所・電話番号が漏えいした可能性。EC販売サービス最大3万8,922件、買取サービス（バイセル・福ちゃん・日晃堂）最大6,589件で、漏えいの確認件数ではない。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：最大4万5,511件（対象期間の利用件数）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>阪急阪神ビジネストラベル（宿泊手配／アップルワールド「Rikisha Easy REZ!」経由）（非公表）</title>
+      <link>https://www.hhbt.co.jp/from-hbt/81202/</link>
+      <guid isPermaLink="false">2026-12-18/阪急阪神ビジネストラベル（宿泊手配／アップルワールド「Rikisha Easy REZ!」経由）</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>宿泊手配に使うアップルワールドの予約システムが11/5〜9に不正アクセスを受け、同社が扱った宿泊手配の出張者の氏名（ローマ字）・宿泊期間・宿泊施設名が流出したおそれ。持ち出しの有無と範囲は調査中。メールアドレス・電話番号・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アップルワールド（旅行会社向け予約システム「Rikisha Easy REZ!」）</description>
+    </item>
+    <item>
       <title>愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）（非公表（調査中））</title>
       <link>https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf</link>
       <guid isPermaLink="false">2026-12-17/愛媛銀行（ひめぎんアプリ／SBIネオバンキングシステム経由）</guid>
@@ -766,46 +806,6 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
       <category>内部不正</category>
       <description>職員が業務で扱う個人情報を私的な目的で閲覧・利用していたとして、市長らが減給&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：内部不正</description>
-    </item>
-    <item>
-      <title>広尾町（保育士による家庭の情報漏えい）（非公表（1家族））</title>
-      <link>https://www.hokkaido-np.co.jp/article/1428817/</link>
-      <guid isPermaLink="false">2026-12-17/広尾町（保育士による家庭の情報漏えい）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>内部不正</category>
-      <description>会計年度任用職員の保育士が園児の家庭の情報を外部に漏らしたとして減給処分&lt;br&gt;&lt;br&gt;件数：非公表（1家族）&lt;br&gt;原因：内部不正</description>
-    </item>
-    <item>
-      <title>コナミデジタルエンタテインメント（コナミスタイル）（最大約224万件（ほか配送情報延べ最大約600万件））</title>
-      <link>https://www.konami.com/games/corporate/ja/news/notice/20261217/</link>
-      <guid isPermaLink="false">2026-12-17/コナミデジタルエンタテインメント（コナミスタイル）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/16にオンラインショッピングサービス「コナミスタイル」へ不正アクセス。2003/7/24〜2026/12/16の顧客登録情報（氏名・生年月日・電話番号・住所・メールアドレス・購入履歴・ログインID）最大約224万件と配送情報（氏名・電話番号・住所）延べ最大約600万件が流出した可能性。販売済みを含むゲームのデジタルコードの一部も対象。パスワード・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：最大約224万件（ほか配送情報延べ最大約600万件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>コナミスポーツ（旧オンラインショップ／コナミデジタルエンタテインメント経由）（約39万件（ほか期限切れカード情報約2,800件））</title>
-      <link>https://www.konami.com/sportsclub/corporate/notice/2026/12/17/</link>
-      <guid isPermaLink="false">2026-12-17/コナミスポーツ（旧オンラインショップ／コナミデジタルエンタテインメント経由）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>2023年まで運営し、運営をグループ会社コナミデジタルエンタテインメントに委託していた旧オンラインショップの顧客情報が、同社への12/16の不正アクセスで流出。2018/4/15までの登録者の氏名・生年月日・電話番号・住所・メールアドレス・購入履歴・性別約39万件と、有効期限切れのカード番号・有効期限・セキュリティコード約2,800件。スポーツクラブ会員システムへの影響はなし&lt;br&gt;&lt;br&gt;件数：約39万件（ほか期限切れカード情報約2,800件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：コナミデジタルエンタテインメント（コナミスタイル）</description>
-    </item>
-    <item>
-      <title>BANDAI SPIRITS（プレミアムバンダイのイベント会場受取機能／委託先のイベント管理サービス）（最大41,807人）</title>
-      <link>https://bandai-a.akamaihd.net/corp/press/100001508625908.pdf</link>
-      <guid isPermaLink="false">2026-12-17/BANDAI SPIRITS（プレミアムバンダイのイベント会場受取機能／委託先のイベント管理サービス）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>イベント会場受取機能で使う委託先のイベント管理サービスで、11/28〜11/30に第三者が会員情報を取得。2017年11月以降に会場受取を利用した客のプレミアムバンダイ会員ID・生年月日・性別・CLUB TAMASHII MEMBERS会員番号が漏えい。氏名・住所・電話番号・メールアドレス・パスワード・カード番号は含まない&lt;br&gt;&lt;br&gt;件数：最大41,807人&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>不動産証券化協会（認定マスター資格制度の情報管理システム）（約5,410名（資格更新対象者約4,800名・受講者レポート約600名・申請書等約10名））</title>
-      <link>https://www.ares.or.jp/news/uploads/20261217_kojinjoho.pdf</link>
-      <guid isPermaLink="false">2026-12-17/不動産証券化協会（認定マスター資格制度の情報管理システム）</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/2、認定マスター資格制度の情報管理システムのクラウド上のファイル保存領域が不正アクセスを受けたことが判明。資格更新対象者一覧の氏名・認定番号約4,800名分、2015年度受講者レポート約600名分、申請書・証明書等の氏名・生年月日・勤務先・連絡先等約10名分の漏えいを確認&lt;br&gt;&lt;br&gt;件数：約5,410名（資格更新対象者約4,800名・受講者レポート約600名・申請書等約10名）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
