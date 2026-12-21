@@ -184,6 +184,14 @@
       <description>Records affected: 80&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>academist (academic crowdfunding platform) (110 records)</title>
+      <link>https://www.corp.academist-cf.com/post/news261221</link>
+      <guid isPermaLink="false">2026-12-21/アカデミスト（クラウドファンディングサイト「academist」）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 110&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>2nd Retailing (2nd STREET and GEO apps and web services) (253 records)</title>
       <link>https://2nd-rtl.com/news/82654/</link>
       <guid isPermaLink="false">2026-12-20/セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）</guid>
@@ -270,6 +278,14 @@
       <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Co-op Energy (EGG-NAVI web billing service, via AQ Life) (3,895 records)</title>
+      <link>https://tochigi.coopnet.or.jp/info/2026/12/085020.html</link>
+      <guid isPermaLink="false">2026-12-19/コープエナジー（Web請求サービス「EGG-NAVI」／AQライフ経由）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 3,895&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>Care Work Foundation (seminar application system, via Resaien) (21,943 records)</title>
@@ -790,22 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 607&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>TOPPAN Holdings (TOPICA / TMCX Basic hosting service) (count undisclosed)</title>
-      <link>https://www.holdings.toppan.com/ja/info/toppan_info20261218.pdf</link>
-      <guid isPermaLink="false">2026-12-18/TOPPANホールディングス（ホスティングサービス「TOPICA（TMCX Basic）」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Aplus (My APLUS cardholder service) (8,000 records)</title>
-      <link>https://news.aplus.co.jp/notice/detail.html?id=10010916</link>
-      <guid isPermaLink="false">2026-12-18/アプラス（カード会員向けサービス「My APLUS」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 8,000&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
