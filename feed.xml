@@ -264,6 +264,14 @@
       <description>委託先の電算システムの決済用サーバーへの12/10〜11の不正アクセスで、決済サービス利用者の氏名・決済金額が漏えいしたおそれ。同社の顧客への影響の有無と件数は委託先が明らかにしていない。カード・口座情報は含まない&lt;br&gt;&lt;br&gt;件数：非公表（自社分の影響は不明。委託先全体で最大9,435件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
     </item>
     <item>
+      <title>結びの宿 愛隣館（送迎バス・アレルギー確認等のフォーム／アクティバリューズ「talkappi」経由）（件数記載なし）</title>
+      <link>https://www.airinkan.com/blog/?p=19717</link>
+      <guid isPermaLink="false">2026-12-19/結びの宿 愛隣館（送迎バス・アレルギー確認等のフォーム／アクティバリューズ「talkappi」経由）</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>受付フォームに使う「talkappi INQUIRY/ORDER」への不正アクセスで、6/19〜12/5に送迎バス予約・食物アレルギー確認・問い合わせのフォームを使った人の氏名・電話番号・メールアドレス・住所・利用日・入力内容が漏えいしたおそれ。閲覧・取得の有無は調査中&lt;br&gt;&lt;br&gt;件数：件数記載なし&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクティバリューズ（talkappi）</description>
+    </item>
+    <item>
       <title>介護労働安定センター（各種セミナー等の申込システム／リザエン経由）（最大21,943件（実人数は調査中））</title>
       <link>https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf</link>
       <guid isPermaLink="false">2026-12-18/介護労働安定センター（各種セミナー等の申込システム／リザエン経由）</guid>
@@ -798,14 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/17 17:32頃〜19:34頃に不正アクセスを受け、氏名などが閲覧され漏えいしたおそれ。カード番号・引き落とし口座・本人確認書類・ID・パスワードの漏えいは確認されていない。同日20:30からサービスを停止し調査中&lt;br&gt;&lt;br&gt;件数：約8千名（漏えいのおそれ）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>東京カレンダー（マッチングアプリ「東カレデート」）（23,093名（うちビデオ通話の記録157名は別集計））</title>
-      <link>https://corp.tokyo-calendar.jp/news/2026-12-tcd</link>
-      <guid isPermaLink="false">2026-12-18/東京カレンダー（マッチングアプリ「東カレデート」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>10/27〜11/9に不正アクセスを受け、会員に公開しているプロフィール情報・生年月日・内部管理用の会員IDが閲覧・収集されたおそれ。ほかに157名のビデオ通話の利用記録（相手の会員ID・日時）と一時的な認証情報も対象。氏名・連絡先・メッセージ・通話の映像や音声・本人確認書類・決済情報は含まず&lt;br&gt;&lt;br&gt;件数：23,093名（うちビデオ通話の記録157名は別集計）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
