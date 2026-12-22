@@ -96,6 +96,46 @@
       <description>Records affected: 519&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>NHK (NHK ONE streaming service) (1,871 records)</title>
+      <link>https://www.sankei.com/article/20261222-IS3WFJMCV5NDFKY3GFURBNSO6A/</link>
+      <guid isPermaLink="false">2026-12-22/日本放送協会（NHK ONE）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,871&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Japan Trading Card Center (online trading card gacha service) (1,638 records)</title>
+      <link>https://japan-toreca.com/news/406</link>
+      <guid isPermaLink="false">2026-12-22/日本トレカセンター（ネットオリパ「日本トレカセンター」）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,638&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Japanese Medical Specialty Board (physician database, via contractor) (count undisclosed)</title>
+      <link>https://jmsb.or.jp/kiko_news/%E3%80%88new%E3%80%89%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3/</link>
+      <guid isPermaLink="false">2026-12-22/日本専門医機構（医師個人情報管理システム／委託先経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kochi Prefecture (Japanese language e-learning Japany, via Meiko Career Partners) (234 records)</title>
+      <link>https://www.pref.kochi.lg.jp/press1/2026122200072/</link>
+      <guid isPermaLink="false">2026-12-22/高知県（日本語学習支援事業「Japany」／明光キャリアパートナーズ経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 234&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kagoshima Prefecture (Kagoshima Oshi no Tabi campaign, via subcontractor) (23 records)</title>
+      <link>https://news.livedoor.com/article/detail/33127202/</link>
+      <guid isPermaLink="false">2026-12-22/鹿児島県（「かごしま推しの旅」キャンペーン／委託先の外注先経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 23&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Hachijuni Nagano Bank (web application system for account procedures) (45,000 records)</title>
       <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
       <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
@@ -766,46 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 261&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nojima (internal data analytics system) (18,480,000 records)</title>
-      <link>https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf</link>
-      <guid isPermaLink="false">2026-12-18/ノジマ（社内データ分析用システム）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 18,480,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Pan Pacific International Holdings (majica e-money) (748,515 records)</title>
-      <link>https://ppih.co.jp/pdf/20261218_release.pdf</link>
-      <guid isPermaLink="false">2026-12-18/パン・パシフィック・インターナショナルホールディングス（電子マネー「majica」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 748,515&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Tsu Airport Line (web booking service, via Meitetsucom) (317,512 records)</title>
-      <link>https://tsu-airportline.co.jp/15737/</link>
-      <guid isPermaLink="false">2026-12-18/津エアポートライン（WEB予約サービス／メイテツコム経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 317,512&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>TASAKI (official site and online store) (16,903 records)</title>
-      <link>https://www.tasaki.co.jp/security-incident-202612</link>
-      <guid isPermaLink="false">2026-12-18/TASAKI（公式サイト・オンラインストア）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 16,903&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Daisen City (after-school club attendance app hugnote, via Gakken ID) (count undisclosed)</title>
-      <link>https://www.city.daisen.lg.jp/archive/p20261217140715</link>
-      <guid isPermaLink="false">2026-12-18/大仙市（放課後児童クラブの出欠管理アプリ「hugnote」／Gakken ID経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>

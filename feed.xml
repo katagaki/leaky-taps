@@ -96,6 +96,46 @@
       <description>水道料金の電子バーコード決済サービスを委託する電算システムのサーバーが不正アクセスを受け、10/26および12/8〜11の請求情報（氏名カナ・請求額・支払期限）が不正に取得された。住所・電話番号・メールアドレス・口座情報は提供しておらず対象外&lt;br&gt;&lt;br&gt;件数：519件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
     </item>
     <item>
+      <title>日本放送協会（NHK ONE）（1,871件（パスワード不正再設定1,937件））</title>
+      <link>https://www.sankei.com/article/20261222-IS3WFJMCV5NDFKY3GFURBNSO6A/</link>
+      <guid isPermaLink="false">2026-12-22/日本放送協会（NHK ONE）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/21午後11時過ぎから海外からとみられる複数IPアドレスからのアクセスが急増し、ネット配信サービス「NHK ONE」のアカウント管理システムへの不正アクセスが発生。1,937件のアカウントでパスワードが不正に再設定され、うち1,871件でメールアドレス・電話番号などの個人情報漏えいを確認。氏名・住所を管理する受信料アカウントへの影響は未確認。不正に再設定されたアカウントはNHK側で削除し、再作成を案内&lt;br&gt;&lt;br&gt;件数：1,871件（パスワード不正再設定1,937件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>日本トレカセンター（ネットオリパ「日本トレカセンター」）（1,638件（閲覧の可能性677件・情報書き換え10件を含む））</title>
+      <link>https://japan-toreca.com/news/406</link>
+      <guid isPermaLink="false">2026-12-22/日本トレカセンター（ネットオリパ「日本トレカセンター」）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/13に会員情報の認証に関わるシステム上の脆弱性を突く不正アクセスを確認。メールアドレス・ニックネーム・コイン残高・外部サービスID・お届け先の氏名・住所・電話番号・本人確認登録情報・発送履歴・課金履歴などが閲覧された可能性が1,638件（うち10件は会員情報の書き換えを確認）。カード情報・パスワード・本人確認書類画像は対象外。原因の設定は修正済みで12/16以降新たな脅威は未確認&lt;br&gt;&lt;br&gt;件数：1,638件（閲覧の可能性677件・情報書き換え10件を含む）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>日本専門医機構（医師個人情報管理システム／委託先経由）（調査中（一部漏えいを確認））</title>
+      <link>https://jmsb.or.jp/kiko_news/%E3%80%88new%E3%80%89%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3/</link>
+      <guid isPermaLink="false">2026-12-22/日本専門医機構（医師個人情報管理システム／委託先経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>システム委託先がサイバー攻撃を受け、同機構が保有する医師の個人情報の一部が外部に漏えいしたことが判明。漏えいした可能性があるのは氏名・生年月日・性別・住所・電話番号・メールアドレス・医籍登録番号・パスワード等。当該システムの稼働を一時停止し、対象者・影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中（一部漏えいを確認）&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>高知県（日本語学習支援事業「Japany」／明光キャリアパートナーズ経由）（234人）</title>
+      <link>https://www.pref.kochi.lg.jp/press1/2026122200072/</link>
+      <guid isPermaLink="false">2026-12-22/高知県（日本語学習支援事業「Japany」／明光キャリアパートナーズ経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>県内在住外国人向け日本語学習支援事業を委託する明光キャリアパートナーズのeラーニング「Japany」のWebサーバーが12/9〜10頃に不正アクセスを受け、受講者234人の氏名・メールアドレス・学習計画や履歴・所属情報・ログインID・ハッシュ化パスワードが漏えいした可能性。外部送信の痕跡は現時点で未確認&lt;br&gt;&lt;br&gt;件数：234人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：明光ネットワークジャパン（明光キャリアパートナーズ「Japany」）</description>
+    </item>
+    <item>
+      <title>鹿児島県（「かごしま推しの旅」キャンペーン／委託先の外注先経由）（23人分）</title>
+      <link>https://news.livedoor.com/article/detail/33127202/</link>
+      <guid isPermaLink="false">2026-12-22/鹿児島県（「かごしま推しの旅」キャンペーン／委託先の外注先経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>2025年に実施したキャンペーン「かごしま推しの旅」で、県が委託した事業者の外注先が12/13に第三者による不正アクセスを受け、当選者23人分の氏名・住所・電話番号などが漏えいしたおそれ。現時点で二次被害の報告は未確認&lt;br&gt;&lt;br&gt;件数：23人分&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
       <title>八十二長野銀行（諸届Web受付システム）（約4万5,000件（手続き件数））</title>
       <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
       <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
@@ -766,46 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>県が開いた介護人材確保などのセミナーの参加登録者の氏名・振り仮名・住所・電話番号・メールアドレス・所属・役職・職種が漏えい&lt;br&gt;&lt;br&gt;件数：261件&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>ノジマ（社内データ分析用システム）（最大約1,848万件（ほか従業員398名分））</title>
-      <link>https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf</link>
-      <guid isPermaLink="false">2026-12-18/ノジマ（社内データ分析用システム）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>社内のデータ分析用システムが12/16に不正アクセスを受け、12/17に漏えいを確認。ノジマモバイル会員のメールアドレス・生年月日・性別・郵便番号と町域までの住所・ポイントカード番号と、従業員の氏名・社内メールアドレス・暗号化されたパスワード等が対象。会員の氏名・電話番号・カード情報・ログインパスワードは含まない&lt;br&gt;&lt;br&gt;件数：最大約1,848万件（ほか従業員398名分）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>パン・パシフィック・インターナショナルホールディングス（電子マネー「majica」）（74万8,515件）</title>
-      <link>https://ppih.co.jp/pdf/20261218_release.pdf</link>
-      <guid isPermaLink="false">2026-12-18/パン・パシフィック・インターナショナルホールディングス（電子マネー「majica」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/16に検知した脆弱性を突く不正アクセスで、問い合わせ記録などの顧客情報が漏えい。電話番号56万6,967件・氏名26万1,457件・majica番号25万6,815件・メールアドレス12万4,181件・住所2万6,654件・生年月日2万4,894件・カード番号547件（有効期限・セキュリティコードは含まず）・口座番号582件・パスポート番号169件など。取引先645社の担当者情報も対象&lt;br&gt;&lt;br&gt;件数：74万8,515件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>津エアポートライン（WEB予約サービス／メイテツコム経由）（31万7,512件（対象となる可能性のあるデータ））</title>
-      <link>https://tsu-airportline.co.jp/15737/</link>
-      <guid isPermaLink="false">2026-12-18/津エアポートライン（WEB予約サービス／メイテツコム経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>WEB予約サービスを置くメイテツコムのサーバーで不正アクセスが発生した可能性が高いと判明。予約した客の氏名・生年月日・電話番号・メールアドレスが漏えいしたおそれ。漏えいは未確認&lt;br&gt;&lt;br&gt;件数：31万7,512件（対象となる可能性のあるデータ）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：メイテツコム</description>
-    </item>
-    <item>
-      <title>TASAKI（公式サイト・オンラインストア）（会員1万6,903件（ほか注文者3,438件・届け先225件・問い合わせ画像411件））</title>
-      <link>https://www.tasaki.co.jp/security-incident-202612</link>
-      <guid isPermaLink="false">2026-12-18/TASAKI（公式サイト・オンラインストア）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>公式サイトの脆弱性を突く不正アクセスが11/19〜26にあり、オンラインストア会員の氏名・メールアドレス・電話番号・生年月日・性別、注文者と届け先の住所・注文内容、問い合わせに添付した画像が漏えい、またはそのおそれ。会員2名はパスワードを第三者に知られた。カード情報は含まない&lt;br&gt;&lt;br&gt;件数：会員1万6,903件（ほか注文者3,438件・届け先225件・問い合わせ画像411件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>大仙市（放課後児童クラブの出欠管理アプリ「hugnote」／Gakken ID経由）（確認中）</title>
-      <link>https://www.city.daisen.lg.jp/archive/p20261217140715</link>
-      <guid isPermaLink="false">2026-12-18/大仙市（放課後児童クラブの出欠管理アプリ「hugnote」／Gakken ID経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>放課後児童クラブの運営を受託するシダックス大新東ヒューマンサービスが使うアプリのログインに使う「Gakken ID」への不正アクセスで、保護者の氏名・生年月日・性別・住所・電話番号・メールアドレスなどが漏えいした可能性。パスワードは含まない&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
     </item>
   </channel>
 </rss>
