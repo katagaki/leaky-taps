@@ -136,6 +136,38 @@
       <description>Records affected: 23&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Oenon Group (Fukutokucho Shurui campaign, via Alpha) (count undisclosed)</title>
+      <link>https://www.oenon.jp/news/2026/1222-1.html</link>
+      <guid isPermaLink="false">2026-12-22/オエノングループ（福徳長酒類「博多の華 1億本突破キャンペーン」／アルファ経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Saitama University (iThenticate plagiarism checker, via Turnitin) (278 records)</title>
+      <link>https://www.saitama-u.ac.jp/news_archives/202612221400.html</link>
+      <guid isPermaLink="false">2026-12-22/埼玉大学（剽窃チェックツール「iThenticate」／Turnitin経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 278&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Nagasaki Prefecture (river and sediment disaster information system) (177 records)</title>
+      <link>https://www.ktn.co.jp/news/detail.php?id=20261222011</link>
+      <guid isPermaLink="false">2026-12-22/長崎県（長崎県河川砂防情報システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 177&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Canet (Hokkaido, via contractor system) (count undisclosed)</title>
+      <link>https://canet-f.com/news/?p=1797901190p7cWT</link>
+      <guid isPermaLink="false">2026-12-22/キャネット（北海道・外部委託先システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Hachijuni Nagano Bank (web application system for account procedures) (45,000 records)</title>
       <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
       <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
@@ -387,6 +419,22 @@
       <title>TalentX (MyTalent CRM recruiting platform) (count undisclosed)</title>
       <link>https://talentx.co.jp/news/info/n261221</link>
       <guid isPermaLink="false">2026-12-21/TalentX（採用CRM「MyTalent CRM」）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Canet (Kyoto, via contractor system) (count undisclosed)</title>
+      <link>https://www.canet.co.jp/information/post_5218/</link>
+      <guid isPermaLink="false">2026-12-21/キャネット（京都・外部委託先システム）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Tokushinkai Medical Group (IT operator General and dental EHR servers) (count undisclosed)</title>
+      <link>https://www.tokushinkai.or.jp/group_information/43051-2/</link>
+      <guid isPermaLink="false">2026-12-21/医療法人徳真会グループ（システム運用会社ゼネラル・電子カルテ等）</guid>
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
@@ -758,54 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 11&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Correc Holdings (group web services including Sanjunanado) (count undisclosed)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261218599673.pdf</link>
-      <guid isPermaLink="false">2026-12-18/コレックホールディングス（サンジュウナナドなどのWebサービス）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Kabaya Foods (count undisclosed)</title>
-      <link>https://www.kabaya.co.jp/news/sgrampttng.html</link>
-      <guid isPermaLink="false">2026-12-18/カバヤ食品</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Kansai University (certificate issuance, via NTT West) (count undisclosed)</title>
-      <link>https://www.kansai-u.ac.jp/ja/about/pr/news/2026/12/post_95451.html</link>
-      <guid isPermaLink="false">2026-12-18/関西大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Shimane Prefecture (care training and seminars, via Care Work Foundation / Resaien) (count undisclosed)</title>
-      <link>https://www.pref.shimane.lg.jp/press_release/2026/emul8jcbkgfw.html</link>
-      <guid isPermaLink="false">2026-12-18/島根県（介護関係の研修・セミナー／介護労働安定センター・リザエン経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Izumo City (care training, via Care Work Foundation / Resaien) (count undisclosed)</title>
-      <link>https://www.city.izumo.shimane.jp/www/contents/1797582830624/index.html</link>
-      <guid isPermaLink="false">2026-12-18/出雲市（介護関係研修／介護労働安定センター・リザエン経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Akita Prefecture (care workforce seminar registrants) (261 records)</title>
-      <link>https://www.sakigake.jp/news/article/20261219AK0012/</link>
-      <guid isPermaLink="false">2026-12-18/秋田県（介護人材確保などのセミナー参加登録者）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 261&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>

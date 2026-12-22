@@ -136,6 +136,38 @@
       <description>2025年に実施したキャンペーン「かごしま推しの旅」で、県が委託した事業者の外注先が12/13に第三者による不正アクセスを受け、当選者23人分の氏名・住所・電話番号などが漏えいしたおそれ。現時点で二次被害の報告は未確認&lt;br&gt;&lt;br&gt;件数：23人分&lt;br&gt;原因：委託先・サプライチェーン</description>
     </item>
     <item>
+      <title>オエノングループ（福徳長酒類「博多の華 1億本突破キャンペーン」／アルファ経由）（調査中）</title>
+      <link>https://www.oenon.jp/news/2026/1222-1.html</link>
+      <guid isPermaLink="false">2026-12-22/オエノングループ（福徳長酒類「博多の華 1億本突破キャンペーン」／アルファ経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>福徳長酒類が2024年8〜10月に実施した「博多の華 1億本突破キャンペーン」の運用委託先アルファのキャンペーンシステム用サーバーが不正アクセスを受け、「QUOカードPay」当選者未使用分バリューコードの流出と一部不正使用を確認。LINE連携用の認証情報やLINE ID等の個人情報も外部流出の懸念があり調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
+    </item>
+    <item>
+      <title>埼玉大学（剽窃チェックツール「iThenticate」／Turnitin経由）（278件（教職員・学生、退職者・卒業生含む））</title>
+      <link>https://www.saitama-u.ac.jp/news_archives/202612221400.html</link>
+      <guid isPermaLink="false">2026-12-22/埼玉大学（剽窃チェックツール「iThenticate」／Turnitin経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>剽窃チェックツール「iThenticate」を提供する米Turnitin社のシステムへの不正アクセスで、教職員（退職者含む）および学生（卒業・修了者含む）のメールアドレス・氏名278件が持ち出された（12/11に調査会社Krollを通じて連絡）。パスワードや提出ファイル・論文へのアクセス痕跡は現時点で未確認&lt;br&gt;&lt;br&gt;件数：278件（教職員・学生、退職者・卒業生含む）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Turnitin</description>
+    </item>
+    <item>
+      <title>長崎県（長崎県河川砂防情報システム）（最大177人分）</title>
+      <link>https://www.ktn.co.jp/news/detail.php?id=20261222011</link>
+      <guid isPermaLink="false">2026-12-22/長崎県（長崎県河川砂防情報システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>雨量や河川の水位を知らせる「長崎県河川砂防情報システム」のメール通知システムで利用していたMicrosoft「.NET Framework」の脆弱性を突く攻撃を受け、12/11にサーバーを停止したものの12/13に流出の可能性が判明。県や市町の防災関係職員・自治会関係者など最大177人分の氏名・メールアドレスが流出した可能性。サービスを停止中&lt;br&gt;&lt;br&gt;件数：最大177人分&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>キャネット（北海道・外部委託先システム）（調査中）</title>
+      <link>https://canet-f.com/news/?p=1797901190p7cWT</link>
+      <guid isPermaLink="false">2026-12-22/キャネット（北海道・外部委託先システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>外部委託先が管理するシステムで第三者による不正アクセスの疑いを確認し、対象システムを遮断して新規申込受付・貸付審査・融資実行・会員ページ等のサービスと営業を一時停止。現時点で個人情報流出の事実は未確認だが外部専門機関と連携し調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
       <title>八十二長野銀行（諸届Web受付システム）（約4万5,000件（手続き件数））</title>
       <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
       <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
@@ -390,6 +422,22 @@
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/20に採用CRM「MyTalent CRM」への第三者による不正アクセスを確認し、同日12:00から「MyTalent Platform」全サービスを停止。侵入経路の特定と対策を経て12/21 13:27に全サービスを再開し、影響範囲を継続調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>キャネット（京都・外部委託先システム）（調査中）</title>
+      <link>https://www.canet.co.jp/information/post_5218/</link>
+      <guid isPermaLink="false">2026-12-21/キャネット（京都・外部委託先システム）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>外部委託先が管理するシステムで第三者による不正アクセスの疑いを確認し、対象システムを遮断して新規申込受付・貸付審査・融資実行・会員ページ等のサービスと営業を一時停止。現時点で個人情報流出の事実は未確認だが外部専門機関と連携し調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>医療法人徳真会グループ（システム運用会社ゼネラル・電子カルテ等）（調査中（役職員アカウント情報の漏えいを確認））</title>
+      <link>https://www.tokushinkai.or.jp/group_information/43051-2/</link>
+      <guid isPermaLink="false">2026-12-21/医療法人徳真会グループ（システム運用会社ゼネラル・電子カルテ等）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>11/28から、グループの情報システムを運用する株式会社ゼネラルの外部公開サーバーの脆弱性を突く不正アクセスがあり、同社サーバー・端末と一部歯科医院の電子カルテサーバーへ侵入。役職員のPCログイン用アカウント情報（ログインID・氏名・ハッシュ化パスワード）の漏えいを確認。ほかグループ12法人の患者（氏名・連絡先・通院履歴・診療内容・会計情報等、青山クオーツデンタルクリニックと松村歯科新潟診療所は電子カルテ情報も）、園児、取引先担当者、役職員の人事情報が漏えいしたおそれ。カード情報・患者マイナンバーは保持しておらず対象外&lt;br&gt;&lt;br&gt;件数：調査中（役職員アカウント情報の漏えいを確認）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）（253名）</title>
@@ -758,54 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>委託先の住友三井オートサービスが再委託したプレステージ・コアソリューションへの不正アクセスで、顧客の氏名・住所・電話番号・車両情報・事故や故障の受付情報などが持ち出された。口座・カード情報は含まず&lt;br&gt;&lt;br&gt;件数：11先（車両情報等14件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：プレステージ・インターナショナル（ロードサービス利用者）</description>
-    </item>
-    <item>
-      <title>コレックホールディングス（サンジュウナナドなどのWebサービス）（調査中）</title>
-      <link>https://www.release.tdnet.info/inbs/140120261218599673.pdf</link>
-      <guid isPermaLink="false">2026-12-18/コレックホールディングス（サンジュウナナドなどのWebサービス）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>コレックホールディングスと子会社サンジュウナナドが運営するWebサービスのサーバーへの不正アクセスを12/14に確認。会員情報などの個人情報を保存するサーバーにも形跡があり、影響範囲を調査中。カード情報は保有していない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>カバヤ食品（調査中）</title>
-      <link>https://www.kabaya.co.jp/news/sgrampttng.html</link>
-      <guid isPermaLink="false">2026-12-18/カバヤ食品</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/17 8時頃、運用するサーバーへの不正アクセスを確認し、基幹システムと関連ネットワークを遮断。オンライン受注・出荷・原材料の発注・請求書発行に影響。個人情報や機密情報の流出の有無を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>関西大学（証明書発行サービス／NTT西日本経由）（調査中（漏えいを確認））</title>
-      <link>https://www.kansai-u.ac.jp/ja/about/pr/news/2026/12/post_95451.html</link>
-      <guid isPermaLink="false">2026-12-18/関西大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>NTT西日本の証明書発行サービスへの不正アクセスで、在学生・卒業生等の証明書のPDFデータが漏えいしたとの連絡を受けた。2025年3月以降に同サービスで発行した人が対象となる可能性。対象者と件数は調査中&lt;br&gt;&lt;br&gt;件数：調査中（漏えいを確認）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
-    </item>
-    <item>
-      <title>島根県（介護関係の研修・セミナー／介護労働安定センター・リザエン経由）（調査中）</title>
-      <link>https://www.pref.shimane.lg.jp/press_release/2026/emul8jcbkgfw.html</link>
-      <guid isPermaLink="false">2026-12-18/島根県（介護関係の研修・セミナー／介護労働安定センター・リザエン経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>介護労働安定センター島根支部に委託した令和6〜8年度の介護助手導入・活用セミナー、生活援助従事者研修、生産性向上研修会などの受講者の情報が、申込システム「リザエン」への不正アクセスで漏えいした可能性&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：鈴与シンワート（リザエン）</description>
-    </item>
-    <item>
-      <title>出雲市（介護関係研修／介護労働安定センター・リザエン経由）（調査中）</title>
-      <link>https://www.city.izumo.shimane.jp/www/contents/1797582830624/index.html</link>
-      <guid isPermaLink="false">2026-12-18/出雲市（介護関係研修／介護労働安定センター・リザエン経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>介護労働安定センター島根支部に委託した2025年7月〜2026年11月のケアマネ試験対策研修、介護認定調査員研修、介護の入門的研修などの受講者の情報が、申込システム「リザエン」への不正アクセスで漏えいした可能性&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：鈴与シンワート（リザエン）</description>
-    </item>
-    <item>
-      <title>秋田県（介護人材確保などのセミナー参加登録者）（261件）</title>
-      <link>https://www.sakigake.jp/news/article/20261219AK0012/</link>
-      <guid isPermaLink="false">2026-12-18/秋田県（介護人材確保などのセミナー参加登録者）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>県が開いた介護人材確保などのセミナーの参加登録者の氏名・振り仮名・住所・電話番号・メールアドレス・所属・役職・職種が漏えい&lt;br&gt;&lt;br&gt;件数：261件&lt;br&gt;原因：委託先・サプライチェーン</description>
     </item>
   </channel>
 </rss>
