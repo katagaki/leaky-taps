@@ -6,7 +6,95 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>デジタル庁（マイナポータル関連システム）（調査中）</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html</link>
+      <guid isPermaLink="false">2026-12-22/デジタル庁（マイナポータル関連システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>マイナポータルから自治体へ連携する電子申請システムおよび「法人設立ワンストップサービス」への不正アクセスを12/19に検知し、同日中に両システムを停止して外部との通信を遮断。12/22の閣議後会見で公表。引っ越し・パスポート・児童手当などのオンライン手続きが停止中で、個人情報の流出有無・原因・影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>REALITY（アバターライブ配信アプリ「REALITY」）（最大700万788件（ユーザーID、重複除く））</title>
+      <link>https://reality.inc/news/000596/</link>
+      <guid isPermaLink="false">2026-12-22/REALITY（アバターライブ配信アプリ「REALITY」）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/21 14〜19時頃と23:30〜翌0:30頃の2度にわたりサーバー・インフラへの不正アクセスを受け、ユーザーID最大700万788件、端末識別情報最大13万6,517件、購入コイン数最大4万4,818件、アプリ内ユーザー名最大1万1,155件が閲覧・流出。氏名・住所・電話番号・口座・カード情報の閲覧は未確認。安全確認のため2〜3日程度の緊急メンテナンスでサービスを停止&lt;br&gt;&lt;br&gt;件数：最大700万788件（ユーザーID、重複除く）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>カシオ計算機（オンライン販売サービス／Yotpo経由）（135万867件（日本・米国・英国の合計））</title>
+      <link>https://www.casio.co.jp/release/2026/1222-yotpo/</link>
+      <guid isPermaLink="false">2026-12-22/カシオ計算機（オンライン販売サービス／Yotpo経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>日本・米国・英国のオンライン販売サービスでレビュー投稿やマーケティング情報収集に使う米Yotpo社のサーバーが不正アクセスを受け（12/14把握）、顧客のメールアドレス・氏名・電話番号が漏えいした可能性。カード情報は保有しておらず対象外。自社システムへの侵入は未確認&lt;br&gt;&lt;br&gt;件数：135万867件（日本・米国・英国の合計）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Yotpo</description>
+    </item>
+    <item>
+      <title>ココスジャパン（ココスのテイクアウト）（114万9,405件（ハッシュ化情報86万4,127件、氏名・電話番号28万5,278件））</title>
+      <link>https://www.cocos-jpn.co.jp/news/2026/notice/1222-126271.html</link>
+      <guid isPermaLink="false">2026-12-22/ココスジャパン（ココスのテイクアウト）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/17 10:51にWebサイト「ココスのテイクアウト」の他システム連携用の一時保管ファイルへの不正アクセスを検知し11:30に遮断。ハッシュ化されたメールアドレス・電話番号86万4,127件と、氏名（カナ）・電話番号28万5,278件（うち6万5,869件はメールアドレスとカード番号の上6桁・下2桁を含む）が閲覧された可能性が高い。カード有効期限・名義・セキュリティコードは含まず&lt;br&gt;&lt;br&gt;件数：114万9,405件（ハッシュ化情報86万4,127件、氏名・電話番号28万5,278件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>スターバックス コーヒー ジャパン（Discover Your Favorite）（延べ約93万件）</title>
+      <link>https://www.starbucks.co.jp/notice/20270101/</link>
+      <guid isPermaLink="false">2026-12-22/スターバックス コーヒー ジャパン（Discover Your Favorite）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>10月末から脆弱性対応で停止中だった会員向けWebサービス「Discover Your Favorite」で12/14に不審なアクセスを検知し、翌15日に第三者が正規の管理用アカウントの認証情報を使ってログインしていたことが判明。攻撃時間帯に延べ約93万件のデータ読み取りがあり、お客様識別コード、コメント投稿者のニックネーム（未変更の場合はMy Starbucksのユーザー名で本名の可能性）・コメント内容が閲覧・取得された可能性。パスワード・メールアドレス・住所・電話番号・決済情報は含まず&lt;br&gt;&lt;br&gt;件数：延べ約93万件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ペットメディカルサポート（ペット保険「PS保険」Web申込システム／委託先サーバー）（最大19万5,086件（重複あり））</title>
+      <link>https://pshoken.co.jp/imp/261222.html</link>
+      <guid isPermaLink="false">2026-12-22/ペットメディカルサポート（ペット保険「PS保険」Web申込システム／委託先サーバー）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>業務委託先が管理するWeb申込関連サーバーで、マイクロソフトが12/9に公表したソフトウェアの脆弱性を突く不正アクセスが修正適用前の12/10に発生。2016/12/28〜2026/12/10のWeb申込時の氏名（漢字・カナ）・郵便番号・住所・性別・メールアドレス・電話番号・生年月日が漏えいした可能性。証券番号・カード情報・口座情報・本人確認書類は含まず。11月公表の資料請求者分の件とは別&lt;br&gt;&lt;br&gt;件数：最大19万5,086件（重複あり）&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>九州旅客鉄道（JRキューポアプリ加盟店向け精算システム）（約1万1,000件）</title>
+      <link>https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/22/20261222_jr_kyupo.pdf</link>
+      <guid isPermaLink="false">2026-12-22/九州旅客鉄道（JRキューポアプリ加盟店向け精算システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>JRキューポアプリ加盟店との請求・精算業務に使う精算システムへの外部からの不正アクセスで、精算明細データ（取引日時・店舗名・支払金額・決済手段・システム自動採番の内部ID）が漏えい。氏名・住所・電話番号・メールアドレス・カード番号やログイン用のJR九州Web会員IDは含まず、JRキューポアプリ本体への影響はない&lt;br&gt;&lt;br&gt;件数：約1万1,000件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>小樽市（ふるさと納税業務／サイバーレコード経由）（1,580人分）</title>
+      <link>https://news.livedoor.com/article/detail/33124518/</link>
+      <guid isPermaLink="false">2026-12-22/小樽市（ふるさと納税業務／サイバーレコード経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>ふるさと納税業務の委託先サイバーレコードが使うビジネスチャット「Chatwork」で、従業員1名のアカウントがフィッシングによる不正アクセスを受け、11/17夕方〜18日昼すぎにかけてチャット内容と添付ファイルが第三者に閲覧可能な状態だった。寄附者の氏名1,580人分、住所1,073件、電話番号1,082件、メールアドレス1,005件、郵便番号1,046件、寄附番号1,040件、生年月日2件が閲覧されたおそれ。マイナンバー・カード情報は含まず&lt;br&gt;&lt;br&gt;件数：1,580人分&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：サイバーレコード</description>
+    </item>
+    <item>
+      <title>佐渡市（放課後児童クラブ連絡アプリ「ハグノート」／Gakken ID経由）（1,215人分）</title>
+      <link>https://www.niikei.jp/2088058/</link>
+      <guid isPermaLink="false">2026-12-22/佐渡市（放課後児童クラブ連絡アプリ「ハグノート」／Gakken ID経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>放課後児童クラブの運営委託先が使う連絡アプリ「ハグノート」の登録に必要な「Gakken ID」への不正アクセスで、過去の利用者を含む登録者の氏名・生年月日・住所・電話番号・メールアドレスなどが漏えいしたおそれ。児童の情報やパスワード・カード情報は含まず&lt;br&gt;&lt;br&gt;件数：1,215人分&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
+    </item>
+    <item>
+      <title>糸魚川市（放課後児童クラブ連絡アプリ「ハグノート」／Gakken ID経由）（647人分）</title>
+      <link>https://www.niikei.jp/2088058/</link>
+      <guid isPermaLink="false">2026-12-22/糸魚川市（放課後児童クラブ連絡アプリ「ハグノート」／Gakken ID経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>市内9か所の放課後児童クラブの運営委託先が使う連絡アプリ「ハグノート」の登録に必要な「Gakken ID」への不正アクセスで、登録者の氏名・生年月日・住所・電話番号・メールアドレスなどが漏えい。児童の情報やパスワード・カード情報は含まず&lt;br&gt;&lt;br&gt;件数：647人分&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
+    </item>
+    <item>
+      <title>千葉県営水道（電子バーコード決済サービス／電算システム経由）（519件）</title>
+      <link>https://www.pref.chiba.lg.jp/suidou/gyoumu/press/2026/rouei1222.html</link>
+      <guid isPermaLink="false">2026-12-22/千葉県営水道（電子バーコード決済サービス／電算システム経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>水道料金の電子バーコード決済サービスを委託する電算システムのサーバーが不正アクセスを受け、10/26および12/8〜11の請求情報（氏名カナ・請求額・支払期限）が不正に取得された。住所・電話番号・メールアドレス・口座情報は提供しておらず対象外&lt;br&gt;&lt;br&gt;件数：519件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
+    </item>
     <item>
       <title>八十二長野銀行（諸届Web受付システム）（約4万5,000件（手続き件数））</title>
       <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
@@ -230,6 +318,38 @@
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>「ひやしぼりを飲んでQUOカードPayを当てよう!!キャンペーン」を委託するアルファのキャンペーンシステムが不正アクセスを受け応募受付を停止。個人情報・応募データ等の流出の有無と影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
+    </item>
+    <item>
+      <title>トランジットホールディングス（採用応募者情報／ApplyNow「Interview Cloud」経由）（10,078名（グループ3社合計））</title>
+      <link>https://www.transit-web.com/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E6%8E%A1%E7%94%A8%E5%BF%9C%E5%8B%9F%E8%80%85%E3%81%AE%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A/</link>
+      <guid isPermaLink="false">2026-12-21/トランジットホールディングス（採用応募者情報／ApplyNow「Interview Cloud」経由）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>採用面接システム「Interview Cloud」（ApplyNow提供）が8/16〜9/7にデータ分析ツールの脆弱性を突く不正アクセスを受け、グループ3社（トランジットテーマカフェオペレーション8,643名・トランジットホスピタリティマネジメント1,407名・トランジットジェネラルオフィス28名）の応募者の氏名・メールアドレス・電話番号・生年月日・性別が漏えい。面接動画・画像・PDFは対象外&lt;br&gt;&lt;br&gt;件数：10,078名（グループ3社合計）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ApplyNow</description>
+    </item>
+    <item>
+      <title>りらく（りらくるの予約リマインドメール配信／NHNテコラス「MMDS」経由）（調査中）</title>
+      <link>https://relxle.com/usr/news/detail/8248</link>
+      <guid isPermaLink="false">2026-12-21/りらく（りらくるの予約リマインドメール配信／NHNテコラス「MMDS」経由）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>予約リマインドメール・次回予約案内メールの配信を委託するNHNテコラスの「MMDS（MMDS Forwardy）」への不正アクセス（12/7報告）で、顧客のメールアドレス・メール送信日時と、不正アクセス期間中に配信待ちだったメールの件名・本文・添付ファイル（予約日時・予約番号を含む場合あり）が漏えいした可能性。氏名・会員番号・ID・パスワード・カード情報は含まず&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
+    </item>
+    <item>
+      <title>金融財政事情研究会（FP技能士センター会員専用サイト）（調査中）</title>
+      <link>https://www.kinzai.or.jp/information-2026-12-21/</link>
+      <guid isPermaLink="false">2026-12-21/金融財政事情研究会（FP技能士センター会員専用サイト）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/15夜間にFP技能士センター会員専用サイトへの外部からの不正アクセスを確認。同サイトのサービスを停止し、原因と影響範囲を調査中。同会の他のサービスへの影響はないとしている&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>TalentX（採用CRM「MyTalent CRM」）（調査中）</title>
+      <link>https://talentx.co.jp/news/info/n261221</link>
+      <guid isPermaLink="false">2026-12-21/TalentX（採用CRM「MyTalent CRM」）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/20に採用CRM「MyTalent CRM」への第三者による不正アクセスを確認し、同日12:00から「MyTalent Platform」全サービスを停止。侵入経路の特定と対策を経て12/21 13:27に全サービスを再開し、影響範囲を継続調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）（253名）</title>
@@ -686,126 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>放課後児童クラブの運営を受託するシダックス大新東ヒューマンサービスが使うアプリのログインに使う「Gakken ID」への不正アクセスで、保護者の氏名・生年月日・性別・住所・電話番号・メールアドレスなどが漏えいした可能性。パスワードは含まない&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
-    </item>
-    <item>
-      <title>秋田県（道路管理ポータル）（非公表）</title>
-      <link>https://www.47news.jp/15403016.html</link>
-      <guid isPermaLink="false">2026-12-18/秋田県（道路管理ポータル）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>県職員が道路の維持管理業務に使う「道路管理ポータル」が不正アクセスを受け、個人情報が漏えいしたおそれ（報道）&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>立教大学（証明書発行サービス／NTT西日本経由）（調査中（漏えいを確認））</title>
-      <link>https://www.rikkyo.ac.jp/news/2026/12/egso9600000017i6.html</link>
-      <guid isPermaLink="false">2026-12-18/立教大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>NTT西日本の証明書発行サービスへの不正アクセスで、同サービスで発行した証明書のPDFの一部が漏えいしたと判明。対象者と情報の詳細は調査中。ログイン情報・決済情報・学籍や成績データへの不正アクセスは確認されていない&lt;br&gt;&lt;br&gt;件数：調査中（漏えいを確認）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
-    </item>
-    <item>
-      <title>インプレスホールディングス（CLUB Impress・CLUB YAMAKEI・リットーミュージック会員）（調査中）</title>
-      <link>https://www.impressholdings.com/pdf.php?neid=950</link>
-      <guid isPermaLink="false">2026-12-18/インプレスホールディングス（CLUB Impress・CLUB YAMAKEI・リットーミュージック会員）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>会員管理サーバー2台への不正アクセスを12/16に確認し、インプレス・山と溪谷社・リットーミュージックの会員サイトを停止。会員ID・ハッシュ化されたパスワード・氏名・メールアドレス・住所・購入履歴などが漏えいした可能性。カード情報は含まず。12/21、写真SNS「GANREF」の会員情報も対象で、電話番号・生年月も含まれると公表&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>藤沢市（大型ごみ予約システムのチャットボット／チャットプラス経由）（集計中）</title>
-      <link>https://www.city.fujisawa.kanagawa.jp/kankyo-j/press/fuseiaccess.html</link>
-      <guid isPermaLink="false">2026-12-18/藤沢市（大型ごみ予約システムのチャットボット／チャットプラス経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>委託先の藤沢市興業公社が使う大型ごみ予約システム（UCDコンサルティング提供）のチャットボット基盤「ChatPlus」への不正アクセスで、チャット利用者の氏名・住所・電話番号・メールアドレス・ログインパスワードが第三者に閲覧・取得された可能性。インターネット受付・電話受付は対象外&lt;br&gt;&lt;br&gt;件数：集計中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：チャットプラス</description>
-    </item>
-    <item>
-      <title>鎌倉市（放課後かまくらっ子5施設の入退室管理「hugmo」／Gakken ID経由）（非公表（対象5施設の登録者は計1,339人））</title>
-      <link>https://shonanjin.com/news/kamakura-gakken-id-data-leak/</link>
-      <guid isPermaLink="false">2026-12-18/鎌倉市（放課後かまくらっ子5施設の入退室管理「hugmo」／Gakken ID経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>指定管理者シダックス大新東ヒューマンサービスが使う保育ICTサービス「hugmo」のログインに使う「Gakken ID」への不正アクセスで、Gakken IDで登録した人の氏名・生年月日・性別・住所・電話番号・メールアドレス・ニックネームなどが漏えい。児童の情報・連絡帳・出欠・口座情報の漏えいは未確認&lt;br&gt;&lt;br&gt;件数：非公表（対象5施設の登録者は計1,339人）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
-    </item>
-    <item>
-      <title>コロナワールド（キャッスルイン小牧・豊川・仙台／Wincal経由）（調査中）</title>
-      <link>https://www.korona.co.jp/hotel/important/detail/136</link>
-      <guid isPermaLink="false">2026-12-18/コロナワールド（キャッスルイン小牧・豊川・仙台／Wincal経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>3ホテルで使うUSEN-ALMEXの宿泊予約管理システム「Wincal」が不正アクセスを受けた。宿泊者の氏名・住所・電話番号・メールアドレス・予約内容が対象となるおそれがあるが、流出の有無は調査中。カード情報は保持せず&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：USEN-ALMEX（ホテル予約管理システム「Wincal」）</description>
-    </item>
-    <item>
-      <title>いわき市（市内公立学校の成績連絡票の紛失）（1人）</title>
-      <link>https://www.minpo.jp/articles/-/303153</link>
-      <guid isPermaLink="false">2026-12-18/いわき市（市内公立学校の成績連絡票の紛失）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>市内の公立学校で、子ども1人の個人情報が記載された「成績連絡票」を紛失。二次被害は確認されていない&lt;br&gt;&lt;br&gt;件数：1人&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>東京大学（証明書発行サービス／NTT西日本経由）（調査中（漏えいを確認））</title>
-      <link>https://www.u-tokyo.ac.jp/focus/ja/articles/z1304_00215.html</link>
-      <guid isPermaLink="false">2026-12-18/東京大学（証明書発行サービス／NTT西日本経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>利用するNTT西日本の証明書発行サービスへの不正アクセスで、同大学に関する情報の一部が漏えいしたとNTT西日本から報告。対象人数・証明書の種類・範囲は調査中&lt;br&gt;&lt;br&gt;件数：調査中（漏えいを確認）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NTT西日本（大学向け証明書発行サービス）</description>
-    </item>
-    <item>
-      <title>静岡刑務所（看守による受刑者情報の漏えい）（非公表）</title>
-      <link>https://www.at-s.com/snews/article/ats/2123372.html</link>
-      <guid isPermaLink="false">2026-12-18/静岡刑務所（看守による受刑者情報の漏えい）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>内部不正</category>
-      <description>20代の看守が2024年12月頃〜2025年7月、浜松拘置支所の収容者の親族が営む飲食店で、本の差し入れや面会を希望していることなど収容者の情報を親族に伝えていた。私用スマートフォンを収容区域に持ち込んだことも判明し、減給3か月の懲戒処分&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：内部不正</description>
-    </item>
-    <item>
-      <title>ボーダレス・ジャパン（クラウドファンディング「For Good」）（約6万名（ほか不正ログイン46名））</title>
-      <link>https://www.borderless-japan.com/press_release/95950/</link>
-      <guid isPermaLink="false">2026-12-18/ボーダレス・ジャパン（クラウドファンディング「For Good」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>システムの脆弱性を悪用され、336件のプロジェクトの支援者の氏名・メールアドレス（うち2万8,598名は電話番号・住所も）が漏えいした可能性が高い。46名のアカウントで不正ログインを確認し、うちプロジェクト実行者2名は本人情報と振込先口座を閲覧された。12/17 10:13から停止し、12/18に再開&lt;br&gt;&lt;br&gt;件数：約6万名（ほか不正ログイン46名）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>Aoba-BBT Global（子供向けオンライン英会話「ハッチリンクジュニア」）（非公表（流出を確認））</title>
-      <link>https://aoba-bbt.com/news/topics/6384/</link>
-      <guid isPermaLink="false">2026-12-18/Aoba-BBT Global（子供向けオンライン英会話「ハッチリンクジュニア」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>予約・レッスン用システムが12/8 18時頃〜12/10早朝に不正アクセスを受け、登録されていた顧客の個人情報が外部に流出したことを確認&lt;br&gt;&lt;br&gt;件数：非公表（流出を確認）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>練馬区（ひとり親家庭ホームヘルプ・育児支援ヘルパー事業／Care-wing経由）（7名）</title>
-      <link>https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261218.files/20261218.pdf</link>
-      <guid isPermaLink="false">2026-12-18/練馬区（ひとり親家庭ホームヘルプ・育児支援ヘルパー事業／Care-wing経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>受託する2事業者が使うロジックの「Care-wing」への不正アクセスで、事業利用者の氏名・住所・電話番号・生年月日・性別が流出&lt;br&gt;&lt;br&gt;件数：7名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ロジック（介護記録ソフト「Care-wing 介護の翼」）</description>
-    </item>
-    <item>
-      <title>杉並区（移動支援・訪問介護・産前産後支援など8事業／Care-wing経由）（251名）</title>
-      <link>https://www.city.suginami.tokyo.jp/news/30871.html</link>
-      <guid isPermaLink="false">2026-12-18/杉並区（移動支援・訪問介護・産前産後支援など8事業／Care-wing経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>委託先のNPO法人たすけあいワーカーズさざんかが使うロジックの「Care-wing」への不正アクセスで、8事業の利用者の氏名・性別・生年月日・電話番号・住所などが漏えい&lt;br&gt;&lt;br&gt;件数：251名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ロジック（介護記録ソフト「Care-wing 介護の翼」）</description>
-    </item>
-    <item>
-      <title>クロコス（オンラインショップ「HAN.d」）（調査中）</title>
-      <link>https://hand-webshop.com/shop/information/20261218</link>
-      <guid isPermaLink="false">2026-12-18/クロコス（オンラインショップ「HAN.d」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>カートシステムの管理画面に第三者が不正ログインし、公式サイトに不正コードを埋め込まれた。12/9に判明し同日削除。注文手続きで入力された情報が漏えいした可能性&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>パスコ（PADMS Gate）（調査中）</title>
-      <link>https://www.pasco.co.jp/press/2026/download/PPR20261218.pdf</link>
-      <guid isPermaLink="false">2026-12-18/パスコ（PADMS Gate）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>.NET Frameworkの脆弱性（CVE-2026-142748）に起因する不正アクセスの痕跡を確認し、サービスを停止。自治体・法人向けPADMS製品の利用認証時に入力されたメールアドレス・組織名・役職名・氏名・住所・電話番号などが漏えいしたおそれ。「PasCAL Voice」も停止したが漏えいのおそれはないと判断&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
