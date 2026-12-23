@@ -168,6 +168,38 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>SK Holdings (SK Taxi app) (6,715 records)</title>
+      <link>https://www.sk-taxi.or.jp/news/news-2720/</link>
+      <guid isPermaLink="false">2026-12-22/SKホールディングス（SKタクシーアプリ）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 6,715&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hiroshima Prefectural Board of Education (Hiroshima Jr. &amp; Sr. High School dormitory meal system) (500 records)</title>
+      <link>https://www.pref.hiroshima.lg.jp/soshiki/118/kyuusyoku-chukou.html</link>
+      <guid isPermaLink="false">2026-12-22/広島県教育委員会（県立広島中学校・広島高等学校 寄宿舎給食管理システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 500&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Yamagata Prefecture (misdirected trade skill test certificate) (1 records)</title>
+      <link>https://www.pref.yamagata.jp/110009/press/r8ginokentei.html</link>
+      <guid isPermaLink="false">2026-12-22/山形県（技能検定合格証書の誤送付）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 1&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>Rokinren Bank (Rokin loan application system) (count undisclosed)</title>
+      <link>https://www.rokinren.com/upload/20261222_emergency.pdf</link>
+      <guid isPermaLink="false">2026-12-22/労働金庫連合会（ろうきんローン受付システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Hachijuni Nagano Bank (web application system for account procedures) (45,000 records)</title>
       <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
       <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
@@ -248,12 +280,12 @@
       <description>Records affected: 150,268&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
-      <title>OLTA (cloud factoring service) (count undisclosed)</title>
+      <title>OLTA (cloud factoring service) (4,713 records)</title>
       <link>https://corp.olta.co.jp/information/2026-1221</link>
       <guid isPermaLink="false">2026-12-21/OLTA（OLTAクラウドファクタリング）</guid>
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+      <description>Records affected: 4,713&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Milbon (Education iD and internal workflow, via contractors) (47,245 records)</title>
@@ -438,6 +470,38 @@
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Meitetsucom (outsourced server systems: taxi dispatch / TiP@s) (count undisclosed)</title>
+      <link>https://www.meitetsucom.co.jp/?p=2617</link>
+      <guid isPermaLink="false">2026-12-21/メイテツコム</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Traders Securities (Minna no FX / LIGHT FX websites) (count undisclosed)</title>
+      <link>https://www.tradershd.com/press/3053/</link>
+      <guid isPermaLink="false">2026-12-21/トレイダーズ証券（「みんなのFX」「LIGHT FX」ホームページ）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Yamada Denki (household budget consultation service, contractor server misconfiguration) (985 records)</title>
+      <link>https://www.yamada-denki.jp/information/pdf/261221_1.pdf</link>
+      <guid isPermaLink="false">2026-12-21/ヤマダデンキ（家計相談サービス／委託先サーバー設定不備）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 985&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Hermans (Internet Akibaoo online shop) (494 records)</title>
+      <link>https://www.akibaoo.co.jp/static/n/20261221/</link>
+      <guid isPermaLink="false">2026-12-21/ハーマンズ（インターネットあきばお～）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 494&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>2nd Retailing (2nd STREET and GEO apps and web services) (253 records)</title>
@@ -742,70 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 12,887&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Jmty (identity verification and saved search features) (9,351 records)</title>
-      <link>https://jmty.co.jp/archives/27260/news_release/</link>
-      <guid isPermaLink="false">2026-12-18/ジモティー（本人確認機能・検索条件の保存機能）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 9,351&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Kushiro City, Hokkaido (furusato nozei contractor Cyber Record) (5,730 records)</title>
-      <link>https://www.city.kushiro.lg.jp/machi/furusatok/1020091.html</link>
-      <guid isPermaLink="false">2026-12-18/釧路市（ふるさと納税受託業者サイバーレコード）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 5,730&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Benefit One (Benefit Station management system) (2,161 records)</title>
-      <link>https://corp.benefit-one.co.jp/files/pdf/news/2026/20261218.pdf</link>
-      <guid isPermaLink="false">2026-12-18/ベネフィット・ワン（ベネフィット・ステーションの管理システム）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,161&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Seibu Prince Hotels Worldwide (outsourced reservation system) (1,800 records)</title>
-      <link>https://d18slle4wlf9ku.cloudfront.net/seibuprince.com-1509694152/cms/pressroom/20261218_ja.pdf</link>
-      <guid isPermaLink="false">2026-12-18/西武・プリンスホテルズワールドワイド（委託先の宿泊予約システム）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,800&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>JPX Market Innovation &amp; Research (J-Quants DataCube payments) (200 records)</title>
-      <link>https://www.jpx.co.jp/corporate/news/news-releases/0060/20261218-01.html</link>
-      <guid isPermaLink="false">2026-12-18/JPX総研（J-Quants DataCubeの決済サービス）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 200&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Nanto Bank (banking app, via SBI Neo Banking System) (19 records)</title>
-      <link>https://www.nantobank.co.jp/news/oshirase/20261218.html</link>
-      <guid isPermaLink="false">2026-12-18/南都銀行（南都銀行アプリ／SBIネオバンキングシステム経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 19&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Osaka Prefecture (advance care planning event survey respondents) (15 records)</title>
-      <link>https://www.asahi.com/articles/ASVDL30WKVDLOXIE036M.html</link>
-      <guid isPermaLink="false">2026-12-18/大阪府（「人生会議」普及啓発イベントのアンケート回答者）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 15&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Yamanashi Chugin Lease (car maintenance leases, via Prestige Core Solution) (11 records)</title>
-      <link>https://www.yamanashibank.co.jp/assets/files/k20261218_1.pdf</link>
-      <guid isPermaLink="false">2026-12-18/山梨中銀リース（自動車メンテナンスリース／住友三井オートサービス・プレステージ・コアソリューション経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 11&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>

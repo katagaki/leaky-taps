@@ -168,6 +168,38 @@
       <description>外部委託先が管理するシステムで第三者による不正アクセスの疑いを確認し、対象システムを遮断して新規申込受付・貸付審査・融資実行・会員ページ等のサービスと営業を一時停止。現時点で個人情報流出の事実は未確認だが外部専門機関と連携し調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン</description>
     </item>
     <item>
+      <title>SKホールディングス（SKタクシーアプリ）（6,715件）</title>
+      <link>https://www.sk-taxi.or.jp/news/news-2720/</link>
+      <guid isPermaLink="false">2026-12-22/SKホールディングス（SKタクシーアプリ）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/16に配車アプリ「SKタクシーアプリ」のシステム内で不審なアクセスの痕跡を確認しシステム停止・ネットワーク遮断。システム管理会社から個人情報が外部に漏えいした可能性があると報告。対象は氏名・電話番号の6,715件。12/21に個人情報保護委員会へ報告し、外部専門機関と調査・復旧対応中&lt;br&gt;&lt;br&gt;件数：6,715件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>広島県教育委員会（県立広島中学校・広島高等学校 寄宿舎給食管理システム）（約500人（卒業生含む））</title>
+      <link>https://www.pref.hiroshima.lg.jp/soshiki/118/kyuusyoku-chukou.html</link>
+      <guid isPermaLink="false">2026-12-22/広島県教育委員会（県立広島中学校・広島高等学校 寄宿舎給食管理システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/14頃から寄宿舎給食管理システムが起動不能となり、事業者（NTT西日本中国支店）の現地調査でファイル書き換えや不正プログラム感染などのサイバー攻撃が判明。12/17から同中高のネットワークを停止。サーバーのソフトウェア脆弱性が疑われ、寄宿舎を利用する生徒・職員（卒業生含む）約500人の氏名・システム内IDとパスワード・入寮期間・欠食の有無が漏えいしたおそれ&lt;br&gt;&lt;br&gt;件数：約500人（卒業生含む）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>山形県（技能検定合格証書の誤送付）（1名分）</title>
+      <link>https://www.pref.yamagata.jp/110009/press/r8ginokentei.html</link>
+      <guid isPermaLink="false">2026-12-22/山形県（技能検定合格証書の誤送付）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>設定不備・人為的ミス</category>
+      <description>9/25に産業労働部雇用・産業人材育成課が技能実習生の技能検定合格証書を別の監理団体へ誤郵送し、12/3に誤送付先からの連絡で発覚。合格者1名分の氏名・生年月日・技能士番号・証書番号・等級・職種・試験科目・技能士の名称が漏えい。12/4に回収済み&lt;br&gt;&lt;br&gt;件数：1名分&lt;br&gt;原因：設定不備・人為的ミス</description>
+    </item>
+    <item>
+      <title>労働金庫連合会（ろうきんローン受付システム）（調査中）</title>
+      <link>https://www.rokinren.com/upload/20261222_emergency.pdf</link>
+      <guid isPermaLink="false">2026-12-22/労働金庫連合会（ろうきんローン受付システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/15 13:53から緊急システムメンテナンスで停止していた「ろうきんローン受付システム」について、12/22に外部からの不正アクセスの痕跡を確認したと公表。現時点で個人情報・取引情報の外部持ち出しや漏えい、不正利用は未確認だが、外部専門機関と連携し侵入経路や影響範囲を調査中で、安全確認までサービス停止を継続&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>八十二長野銀行（諸届Web受付システム）（約4万5,000件（手続き件数））</title>
       <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
       <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
@@ -213,7 +245,7 @@
       <guid isPermaLink="false">2026-12-21/アクロスソリューションズ（受発注システム「MOS」）</guid>
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
-      <description>12/21に受発注システム「MOS」の一部サーバーへの不正アクセスを確認。該当サーバーを切り離し、9:00から終了時刻未定の緊急メンテナンスを実施。経路と影響範囲は調査中で、影響を受けた顧客には個別に連絡している&lt;br&gt;&lt;br&gt;件数：調査中（漏えいの有無は未公表）&lt;br&gt;原因：不正アクセス</description>
+      <description>12/21に受発注システム「MOS」の一部サーバーへの不正アクセスを確認し、9:00から終了時刻未定の緊急メンテナンスを実施。12/22に同社サービスを装い金銭を要求する不審メールを確認し警察へ相談。12/23 9時更新で原因の特定とデータ状態の把握が完了し、今後の対応を個別連絡開始と公表&lt;br&gt;&lt;br&gt;件数：調査中（漏えいの有無は未公表）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>堺市シルバー人材センター（顧客情報の書類紛失）（非公表）</title>
@@ -248,12 +280,12 @@
       <description>通販サイト「JRE MALL」への不正アクセスが12/18に判明。ログインID・メールアドレス・氏名・住所・電話番号、配送先の氏名・住所、購入商品・購入日時などが漏えい。JRE MALLのサーバー経由でJRE IDのサーバーにも及び、JRE ID 423件も漏えい。カード情報・パスワードの漏えいは未確認。件数は対象となる範囲の集計値&lt;br&gt;&lt;br&gt;件数：会員最大15万268人・注文最大23万4,035件（精査中）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
-      <title>OLTA（OLTAクラウドファクタリング）（調査中（書類の流出を確認））</title>
+      <title>OLTA（OLTAクラウドファクタリング）（4,713名（社）（重複あり・調査継続中））</title>
       <link>https://corp.olta.co.jp/information/2026-1221</link>
       <guid isPermaLink="false">2026-12-21/OLTA（OLTAクラウドファクタリング）</guid>
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
-      <description>クラウド上に保管するファイルに第三者が不正アクセスし、12/19〜20に顧客が提出した書類の一部が取得されたことを12/21に確認。影響を受けた顧客と情報の範囲は調査中&lt;br&gt;&lt;br&gt;件数：調査中（書類の流出を確認）&lt;br&gt;原因：不正アクセス</description>
+      <description>12/19〜20にファイル保管先の一時アクセス権限の設定不備を突く不正アクセスを受け、12/21に経路を遮断。12/22の第二報で「OLTAクラウドファクタリング」「INVOY」の顧客計4,713名（社）の情報流出を確認と公表。内訳は運転免許証画像等7、確定申告書記載のマイナンバー6、入出金明細・決算書・請求書等376、企業・顧客情報（会社名・代表者名・住所・電話・口座番号・取引先等）4,324。権限発行の仕組みを改修済みで二次被害は未確認&lt;br&gt;&lt;br&gt;件数：4,713名（社）（重複あり・調査継続中）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>ミルボン（エデュケーションiD・社内ワークフロー／委託先経由）（47,245件（エデュケーションiD。社内ワークフロー分は調査中））</title>
@@ -438,6 +470,38 @@
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>11/28から、グループの情報システムを運用する株式会社ゼネラルの外部公開サーバーの脆弱性を突く不正アクセスがあり、同社サーバー・端末と一部歯科医院の電子カルテサーバーへ侵入。役職員のPCログイン用アカウント情報（ログインID・氏名・ハッシュ化パスワード）の漏えいを確認。ほかグループ12法人の患者（氏名・連絡先・通院履歴・診療内容・会計情報等、青山クオーツデンタルクリニックと松村歯科新潟診療所は電子カルテ情報も）、園児、取引先担当者、役職員の人事情報が漏えいしたおそれ。カード情報・患者マイナンバーは保持しておらず対象外&lt;br&gt;&lt;br&gt;件数：調査中（役職員アカウント情報の漏えいを確認）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>メイテツコム（調査中）</title>
+      <link>https://www.meitetsucom.co.jp/?p=2617</link>
+      <guid isPermaLink="false">2026-12-21/メイテツコム</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>受託業務でサービスを提供する一部サーバーシステムで外部からの不正アクセスが行われた可能性が高いと12/16に確認し、該当サーバーを遮断してサービスを停止。タクシー配車システム（氏名・電話番号・性別）および「TiP@s」（氏名・電話番号・メールアドレス・生年月日）で取引先から預かる個人情報の一部が外部へ漏えいしたおそれ。外部専門機関と連携し詳細を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>トレイダーズ証券（「みんなのFX」「LIGHT FX」ホームページ）（調査中）</title>
+      <link>https://www.tradershd.com/press/3053/</link>
+      <guid isPermaLink="false">2026-12-21/トレイダーズ証券（「みんなのFX」「LIGHT FX」ホームページ）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/19に公表した「みんなのFX」「LIGHT FX」ホームページへの不正アクセスについて、12/21にホームページ関連サーバー内の一部ファイルが第三者に取得された可能性を公表。過去のキャンペーン・セミナー申込者の情報が含まれていた可能性があり詳細を調査中。取引システムは別環境で侵害・不正ログインは未確認。HPは別環境で再構築し再開したが一部フォーム等は停止中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ヤマダデンキ（家計相談サービス／委託先サーバー設定不備）（最大985件）</title>
+      <link>https://www.yamada-denki.jp/information/pdf/261221_1.pdf</link>
+      <guid isPermaLink="false">2026-12-21/ヤマダデンキ（家計相談サービス／委託先サーバー設定不備）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>「家計相談サービス」の業務委託先が管理するサーバーでアクセス権限の設定不備があり、一部情報が閲覧可能な状態だったことが12/8に判明。過去に同サービスを利用した顧客最大985件の氏名・住所・電話番号と利用に関する一部情報が漏えいしたおそれ。機微情報・マイナンバー・カード情報は含まない。設定修正済みで二次被害は未確認&lt;br&gt;&lt;br&gt;件数：最大985件&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>ハーマンズ（インターネットあきばお～）（494名（領収書データ510件））</title>
+      <link>https://www.akibaoo.co.jp/static/n/20261221/</link>
+      <guid isPermaLink="false">2026-12-21/ハーマンズ（インターネットあきばお～）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/8に通販サイト「インターネットあきばお～」の領収書機能の脆弱性を突く不正アクセスが発生し、領収書データ510件（顧客494名）の氏名・お届け先住所・購入商品が閲覧・取得された。メールアドレス・カード情報・パスワードは含まない。同日中に機能停止・修正済みで対象者全員へ連絡完了&lt;br&gt;&lt;br&gt;件数：494名（領収書データ510件）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）（253名）</title>
@@ -742,70 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>10/27〜28に開いた企業向けイベントの参加者情報を管理するbravesoftの「eventos」が12/8〜9に不正アクセスを受け、企業名・氏名・電話番号・メールアドレスなどが漏えい。パスワードは含まず&lt;br&gt;&lt;br&gt;件数：最大1万2,887件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ブレイブソフト（イベント管理プラットフォーム「eventos」）</description>
-    </item>
-    <item>
-      <title>ジモティー（本人確認機能・検索条件の保存機能）（9,351名（ほか検索条件約2,000件））</title>
-      <link>https://jmty.co.jp/archives/27260/news_release/</link>
-      <guid isPermaLink="false">2026-12-18/ジモティー（本人確認機能・検索条件の保存機能）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>氏名と生年月日を入力すると本人確認済み会員かどうかとニックネームが表示される機能が悪用され、9,351名分が漏えい（11/24に検知）。12/8には他の会員が保存した検索条件約2,000件も読み出され、キーワード欄の氏名・メールアドレス・電話番号など約400件を含む（精査中）&lt;br&gt;&lt;br&gt;件数：9,351名（ほか検索条件約2,000件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>釧路市（ふるさと納税受託業者サイバーレコード）（5,730人）</title>
-      <link>https://www.city.kushiro.lg.jp/machi/furusatok/1020091.html</link>
-      <guid isPermaLink="false">2026-12-18/釧路市（ふるさと納税受託業者サイバーレコード）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>受託業者サイバーレコードの従業員のChatworkアカウントがフィッシングで不正利用され、11/17 17:19頃〜11/18 12:36にチャット内容と添付ファイルが閲覧可能な状態だった。氏名5,715人、寄付番号997件、電話番号382件、住所367件、生年月日123件、メールアドレス54件など&lt;br&gt;&lt;br&gt;件数：5,730人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：サイバーレコード</description>
-    </item>
-    <item>
-      <title>ベネフィット・ワン（ベネフィット・ステーションの管理システム）（2,161人）</title>
-      <link>https://corp.benefit-one.co.jp/files/pdf/news/2026/20261218.pdf</link>
-      <guid isPermaLink="false">2026-12-18/ベネフィット・ワン（ベネフィット・ステーションの管理システム）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>福利厚生サービスの管理システムが12/11〜12に脆弱性を突いた不正アクセスを受け、お客様番号と購入済みの金券コードが漏えい。一部の金券コードが不正に使われたとみられる。対象は増える可能性がある&lt;br&gt;&lt;br&gt;件数：2,161人&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>西武・プリンスホテルズワールドワイド（委託先の宿泊予約システム）（約1,800件（予約））</title>
-      <link>https://d18slle4wlf9ku.cloudfront.net/seibuprince.com-1509694152/cms/pressroom/20261218_ja.pdf</link>
-      <guid isPermaLink="false">2026-12-18/西武・プリンスホテルズワールドワイド（委託先の宿泊予約システム）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>委託先の宿泊予約システムで、予約情報を照会する機能が12/5〜11（米国時間）に不正アクセスを受けた。氏名・電話番号・メールアドレス・住所・予約情報・パスポート等の番号・カードの名義と有効期限などが漏えいした可能性。カード番号の全桁は含まず&lt;br&gt;&lt;br&gt;件数：約1,800件（予約）&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>JPX総研（J-Quants DataCubeの決済サービス）（最大延べ200件）</title>
-      <link>https://www.jpx.co.jp/corporate/news/news-releases/0060/20261218-01.html</link>
-      <guid isPermaLink="false">2026-12-18/JPX総研（J-Quants DataCubeの決済サービス）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>データ販売サービスの決済用APIキーが不正に利用され、決済代行事業者のシステムで支払い情報が2回照会されたことを12/17に確認。氏名・住所・メールアドレス・法人名・カードのブランドと下4桁・有効期限が取得された可能性。カード番号の全桁とセキュリティコードは含まず&lt;br&gt;&lt;br&gt;件数：最大延べ200件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>南都銀行（南都銀行アプリ／SBIネオバンキングシステム経由）（19名（22口座））</title>
-      <link>https://www.nantobank.co.jp/news/oshirase/20261218.html</link>
-      <guid isPermaLink="false">2026-12-18/南都銀行（南都銀行アプリ／SBIネオバンキングシステム経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>アプリの提携先SBIネオバンキングシステムへの不正アクセスで、顧客の口座番号が持ち出された。氏名・住所は含まず。アプリのサービスを一時停止&lt;br&gt;&lt;br&gt;件数：19名（22口座）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：SBIネオバンキングシステム（金融機関向けバンキングアプリ）</description>
-    </item>
-    <item>
-      <title>大阪府（「人生会議」普及啓発イベントのアンケート回答者）（15人）</title>
-      <link>https://www.asahi.com/articles/ASVDL30WKVDLOXIE036M.html</link>
-      <guid isPermaLink="false">2026-12-18/大阪府（「人生会議」普及啓発イベントのアンケート回答者）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>朝日広告社に委託した11/8のイベントで、業務の再委託先が契約するサーバーが不正アクセスを受け（12/8確認）、アンケート回答者の氏名・住所・メールアドレスが流出したおそれ。流出の有無は確認中&lt;br&gt;&lt;br&gt;件数：15人&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>山梨中銀リース（自動車メンテナンスリース／住友三井オートサービス・プレステージ・コアソリューション経由）（11先（車両情報等14件））</title>
-      <link>https://www.yamanashibank.co.jp/assets/files/k20261218_1.pdf</link>
-      <guid isPermaLink="false">2026-12-18/山梨中銀リース（自動車メンテナンスリース／住友三井オートサービス・プレステージ・コアソリューション経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>委託先の住友三井オートサービスが再委託したプレステージ・コアソリューションへの不正アクセスで、顧客の氏名・住所・電話番号・車両情報・事故や故障の受付情報などが持ち出された。口座・カード情報は含まず&lt;br&gt;&lt;br&gt;件数：11先（車両情報等14件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：プレステージ・インターナショナル（ロードサービス利用者）</description>
     </item>
   </channel>
 </rss>
