@@ -6,7 +6,71 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Nagoya Railroad (Densha Tabi and other travel packages, via Meitetsu World Travel) (30,000 records)</title>
+      <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
+      <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 30,000&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Autobacs Seven (Anshin Pit Camera system) (20,953 records)</title>
+      <link>https://www.autobacs.co.jp/ja/information/info-20261223.html</link>
+      <guid isPermaLink="false">2026-12-23/オートバックスセブン（安心ピットカメラシステム）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 20,953&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Kyoto Shinkin Bank (online consultation and branch reservation, via Spinshell) (15,152 records)</title>
+      <link>https://www.nikkinonline.com/article/450281</link>
+      <guid isPermaLink="false">2026-12-23/京都信用金庫（オンライン相談・来店予約サービス／スピンシェル経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 15,152&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>JR East (eki-net / JRE ID, second attack) (2,022 records)</title>
+      <link>https://www.jreast.co.jp/press/2026/20261223_ho01.pdf</link>
+      <guid isPermaLink="false">2026-12-23/JR東日本（えきねっと／JRE ID・12月21日確認分）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 2,022&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Ministry of Health, Labour and Welfare (Career &amp; Reskilling Promotion Project, via Pasona / Digital Arts) (285 records)</title>
+      <link>https://www.mhlw.go.jp/stf/newpage_78189.html</link>
+      <guid isPermaLink="false">2026-12-23/厚生労働省（キャリア形成・リスキリング推進事業／パソナ・デジタルアーツ経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 285&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Akaiwa City (furusato nozei return-gift deliveries, via Sagawa Express) (73 records)</title>
+      <link>https://news.ksb.co.jp/article/17157331</link>
+      <guid isPermaLink="false">2026-12-23/赤磐市（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 73&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>P&amp;G Japan (Pampers Sukusuku Gift Point Program, via Mixpanel) (15 records)</title>
+      <link>https://rocket-boys.co.jp/security-measures-lab/pg-pampers-mixpanel-data-breach-15-20261223/</link>
+      <guid isPermaLink="false">2026-12-23/P&amp;Gジャパン（パンパース「すくすくギフトポイントプログラム」／Mixpanel経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 15&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>S-Pool (S-Pool Glocal / Kobe City bulky waste online application system) (count undisclosed)</title>
+      <link>https://tdnet-pdf.kabutan.jp/20261223/140120261223501695.pdf</link>
+      <guid isPermaLink="false">2026-12-23/エスプール（エスプールグローカル／神戸市大型ごみインターネット受付システム）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>Digital Agency (Mynaportal electronic application systems) (count undisclosed)</title>
       <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html</link>
@@ -195,6 +259,30 @@
       <title>Rokinren Bank (Rokin loan application system) (count undisclosed)</title>
       <link>https://www.rokinren.com/upload/20261222_emergency.pdf</link>
       <guid isPermaLink="false">2026-12-22/労働金庫連合会（ろうきんローン受付システム）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hakuyosha (Sendai branch, via Tokyo Otas Landpia Cloud) (3,742 records)</title>
+      <link>https://www.hakuyosha.co.jp/dcms_media/other/261222_%E5%A4%96%E9%83%A8%E5%A7%94%E8%A8%97%E5%85%88%E3%81%8C%E5%8F%97%E3%81%91%E3%81%9F%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E4%BB%99%E5%8F%B0%E6%94%AF%E5%BA%97%E3%81%AE%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
+      <guid isPermaLink="false">2026-12-22/白洋舍（仙台支店／東京オータス「ランドピア運用クラウド」経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 3,742&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Tokyo Otas (Landpia Operations Cloud) (count undisclosed)</title>
+      <link>https://otas.co.jp/news/3049/</link>
+      <guid isPermaLink="false">2026-12-22/東京オータス（「ランドピア運用クラウド」）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Mitsubishi Fuso Truck and Bus (Japan website catalog request form) (count undisclosed)</title>
+      <link>https://rocket-boys.co.jp/security-measures-lab/mitsubishi-fuso-catalog-data-breach-sql-injection-20261222/</link>
+      <guid isPermaLink="false">2026-12-22/三菱ふそうトラック・バス（国内向け公式Webサイト・カタログ請求フォーム）</guid>
       <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
@@ -504,6 +592,14 @@
       <description>Records affected: 494&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Kowa Kasei (web service) (count undisclosed)</title>
+      <link>https://www.kowa-kasei.co.jp/archives/7870</link>
+      <guid isPermaLink="false">2026-12-21/興和化成（WEBサービス）</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>2nd Retailing (2nd STREET and GEO apps and web services) (253 records)</title>
       <link>https://2nd-rtl.com/news/82654/</link>
       <guid isPermaLink="false">2026-12-20/セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）</guid>
@@ -710,102 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>FCE (FCE Prompt Gate) (8,202 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261218599517.pdf</link>
-      <guid isPermaLink="false">2026-12-18/FCE（FCEプロンプトゲート）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 8,202&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Sodick (Sodick Supply online ordering system) (count undisclosed)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261218599492.pdf</link>
-      <guid isPermaLink="false">2026-12-18/ソディック（ソディックサプライWeb注文システム）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Meiko Network Japan (Meiko Career Partners&apos; Japany) (30,085 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261218599331.pdf</link>
-      <guid isPermaLink="false">2026-12-18/明光ネットワークジャパン（明光キャリアパートナーズ「Japany」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 30,085&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Flobal (piping parts online store, via Yotpo) (82,653 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261218599246.pdf</link>
-      <guid isPermaLink="false">2026-12-18/フローバル（配管部品EC／Yotpo経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 82,653&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>FamilyMart (Famima Network Print app) (365,303 records)</title>
-      <link>https://www.family.co.jp/info/info_20261218.html</link>
-      <guid isPermaLink="false">2026-12-18/ファミリーマート（ファミマネットワークプリントのアプリ）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 365,303&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Shikoku Gas (Gapota points site and cooking class applicants) (110,000 records)</title>
-      <link>https://www.shikoku-gas.co.jp/company/press/252.pdf</link>
-      <guid isPermaLink="false">2026-12-18/四国ガス（ポイントサービス「ガポタ」会員サイト・料理教室の申込者）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 110,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Chubu Electric Power Grid (smart meter customers, via Osaki Electric) (86,565 records)</title>
-      <link>https://www.nikkei.com/article/DGXZQOFD189TE0Y6A211C2000000/</link>
-      <guid isPermaLink="false">2026-12-18/中部電力パワーグリッド（スマートメーター利用者／中部精機・大崎電気工業経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Ransomware</category>
-      <description>Records affected: 86,565&lt;br&gt;Cause: Ransomware</description>
-    </item>
-    <item>
-      <title>Payments Japan Association (My Number Points program portal) (65,139 records)</title>
-      <link>https://paymentsjapan.or.jp/important-notice/20261218/</link>
-      <guid isPermaLink="false">2026-12-18/キャッシュレス推進協議会（第2弾マイナポイント事業の事業ポータル）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 65,139&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Japan Automobile Manufacturers Association (Japan Mobility Show 2025 app, via eventos) (54,221 records)</title>
-      <link>https://www.japan-mobility-show.com/press_release/2026/1218/</link>
-      <guid isPermaLink="false">2026-12-18/日本自動車工業会（Japan Mobility Show 2025 公式アプリ／eventos経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 54,221&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Asteria (Platio Canvas / Asteria Canvas Click) (36,171 records)</title>
-      <link>https://jp.asteria.com/news/2026121847223/</link>
-      <guid isPermaLink="false">2026-12-18/アステリア（Platio Canvas／アステリアキャンバス「Click」）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 36,171&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>The Asahi Shimbun (Asahi World Forum and ReLife Festival registrants, via eventos) (26,545 records)</title>
-      <link>https://www.asahi.com/corporate/info/17144776</link>
-      <guid isPermaLink="false">2026-12-18/朝日新聞社（朝日地球会議・Reライフフェス2027／eventos経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 26,545&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>KDDI (KDDI SUMMIT 2026 participants, via eventos) (12,887 records)</title>
-      <link>https://www.nikkei.com/article/DGXZQOUC1887C0Y6A211C2000000/</link>
-      <guid isPermaLink="false">2026-12-18/KDDI（KDDI SUMMIT 2026の参加者／eventos経由）</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 12,887&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
