@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
+      <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
+      <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>Nagoya Railroad (Densha Tabi and other travel packages, via Meitetsu World Travel) (30,000 records)</title>
       <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
@@ -179,6 +187,46 @@
       <title>Osaka Prefecture (WHX Leaders Osaka international conference, via eventos) (count undisclosed)</title>
       <link>https://www.pref.osaka.lg.jp/hodo/fumin/o020060/prs_51200.html</link>
       <guid isPermaLink="false">2026-12-23/大阪府（国際会議「WHX Leaders Osaka」／eventos経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Thirdwave (Dospara customer management system) (7,275,328 records)</title>
+      <link>https://www.dospara.co.jp/event/info-261223.html</link>
+      <guid isPermaLink="false">2026-12-23/サードウェーブ（ドスパラ等の顧客管理システム）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 7,275,328&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Bandai Namco Entertainment (THE iDOLM@STER MILLION LIVE! THEATER DAYS dev environment) (500,000 records)</title>
+      <link>https://www.bandainamcoent.co.jp/corporate/press/other/doc/%E3%80%8C%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%96%EF%BC%81%20%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
+      <guid isPermaLink="false">2026-12-23/バンダイナムコエンターテインメント（「アイドルマスター ミリオンライブ！ シアターデイズ」開発環境）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 500,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Nippon Travel Agency Corporate Solutions (overseas business travel system, via USAEL TRIPHOO) (20,000 records)</title>
+      <link>https://www.nta-ncs.com/news/importantnotice1223</link>
+      <guid isPermaLink="false">2026-12-23/日本旅行コーポレートソリューションズ（海外出張手配システム／USAEL「TRIPHOO」経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 20,000&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>JR East (luggage transport reservation service) (513 records)</title>
+      <link>https://www.jreast.co.jp/press/2026/20261223_ho02.pdf</link>
+      <guid isPermaLink="false">2026-12-23/JR東日本（JR東日本荷物輸送総合予約サービス）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 513&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Misumi (Misumi Car Life Support member app, via DataBank) (count undisclosed)</title>
+      <link>https://kk-misumi.jp/archives/16143</link>
+      <guid isPermaLink="false">2026-12-23/Misumi（会員アプリ「Misumi Car Life Support」／データバンク経由）</guid>
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
@@ -446,6 +494,30 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
       <category>Loss / theft</category>
       <description>Records affected: 1&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
+      <title>ARUM (ARUM Factory365) (247 records)</title>
+      <link>https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf</link>
+      <guid isPermaLink="false">2026-12-22/アルム（ARUM Factory365）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 247&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Okinawa Prefecture (care worker seminars and training, via Resaien) (65 records)</title>
+      <link>https://www.pref.okinawa.lg.jp/kyoiku/kaigofukushi/1007256/1033668/1042488.html</link>
+      <guid isPermaLink="false">2026-12-22/沖縄県（介護関係事業のセミナー・研修／リザエン経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 65&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kikuya Bisyodo (LifeKarte, via Milbon) (count undisclosed)</title>
+      <link>https://www.kikuya-bisyodo.co.jp/column/information-1222-01/</link>
+      <guid isPermaLink="false">2026-12-22/きくや美粧堂（LifeKarte／ミルボン経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>Hachijuni Nagano Bank (web application system for account procedures) (45,000 records)</title>
@@ -734,78 +806,6 @@
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Yamada Denki (household budget consultation service, contractor server misconfiguration) (985 records)</title>
-      <link>https://www.yamada-denki.jp/information/pdf/261221_1.pdf</link>
-      <guid isPermaLink="false">2026-12-21/ヤマダデンキ（家計相談サービス／委託先サーバー設定不備）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 985&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Hermans (Internet Akibaoo online shop) (494 records)</title>
-      <link>https://www.akibaoo.co.jp/static/n/20261221/</link>
-      <guid isPermaLink="false">2026-12-21/ハーマンズ（インターネットあきばお～）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 494&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Kowa Kasei (web service) (count undisclosed)</title>
-      <link>https://www.kowa-kasei.co.jp/archives/7870</link>
-      <guid isPermaLink="false">2026-12-21/興和化成（WEBサービス）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Tqoon (ADPRINT, makumaku and 34 other e-commerce sites) (565,000 records)</title>
-      <link>https://www.adprint.jp/CustomerService/noticeView.aspx?intIdx=1662</link>
-      <guid isPermaLink="false">2026-12-21/ティクーン（印刷通販「ADPRINT」「makumaku」等36サイト）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 565,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Cybozu (Official Partner portal, via ChatPlus) (11,518 records)</title>
-      <link>https://topics.cybozu.co.jp/news/2026/12/21-19617.html</link>
-      <guid isPermaLink="false">2026-12-21/サイボウズ（オフィシャルパートナー向けポータル／チャットプラス経由）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 11,518&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>2nd Retailing (2nd STREET and GEO apps and web services) (253 records)</title>
-      <link>https://2nd-rtl.com/news/82654/</link>
-      <guid isPermaLink="false">2026-12-20/セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 253&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Freegame Mugen (free game portal) (count undisclosed)</title>
-      <link>https://freegame-mugen.jp/info/20261220.html</link>
-      <guid isPermaLink="false">2026-12-20/フリーゲーム夢現（フリーゲーム紹介サイト）</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Marui Orimono (UP-T custom goods service) (count undisclosed)</title>
-      <link>https://www.maruig.co.jp/11477</link>
-      <guid isPermaLink="false">2026-12-20/丸井織物（オリジナルグッズ作成サービス「UP-T」）</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Joetsu City Board of Education (after-school club app hugnote, via Gakken ID) (4,842 records)</title>
-      <link>https://www.joetsutj.com/2026/12/19/120249</link>
-      <guid isPermaLink="false">2026-12-19/上越市教育委員会（放課後児童クラブ連絡用アプリ「ハグノート」／Gakken ID経由）</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 4,842&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>

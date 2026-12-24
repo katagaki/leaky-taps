@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
+      <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
+      <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>競輪の基幹システム「車両情報システム（2022VIS）」の一部サーバーへの外部からの不正アクセスが判明し、KEIRIN.JP（競輪公式投票CTC会員）の顧客情報が外部に漏えいした可能性。影響範囲を調査するためKEIRIN.JPのサービスを停止し、12/24に予定していた全国8場の全レース開催を中止・順延&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
     <item>
       <title>名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）（最大約3万件）</title>
       <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
@@ -182,6 +190,46 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>大阪府・大阪市・インフォーママーケッツジャパンによる実行委員会が7/3に開催した国際会議「WHX Leaders Osaka」の参加登録に使ったbravesoftの「eventos」への不正アクセスで、参加登録者の氏名・会社名・部署名が漏えい。不正利用は未確認&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ブレイブソフト（イベント管理プラットフォーム「eventos」）</description>
+    </item>
+    <item>
+      <title>サードウェーブ（ドスパラ等の顧客管理システム）（727万5,328名）</title>
+      <link>https://www.dospara.co.jp/event/info-261223.html</link>
+      <guid isPermaLink="false">2026-12-23/サードウェーブ（ドスパラ等の顧客管理システム）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/18〜19に自社システムへの不正アクセスが発生（12/21〜23に痕跡発見・遮断）。2000/6/16〜2026/12/19のドスパラ会員・セーフティサービス加入者・購入者・中古買取利用者・AIアートグランプリ応募者ら727万5,328名の会員番号・氏名・メールアドレス・電話番号・FAX番号・生年月日・性別・住所・銀行口座情報・見積もり/購入情報等が閲覧され漏えいした可能性。クレジットカード情報・パスワード・本人確認書類は対象外。12/16公表のYotpo経由の件とは別事案&lt;br&gt;&lt;br&gt;件数：727万5,328名&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>バンダイナムコエンターテインメント（「アイドルマスター ミリオンライブ！ シアターデイズ」開発環境）（最大約50万アカウント）</title>
+      <link>https://www.bandainamcoent.co.jp/corporate/press/other/doc/%E3%80%8C%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%96%EF%BC%81%20%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
+      <guid isPermaLink="false">2026-12-23/バンダイナムコエンターテインメント（「アイドルマスター ミリオンライブ！ シアターデイズ」開発環境）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/17にスマートフォン向けゲーム「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境への不正アクセスを確認（12/18に経路遮断）。最大約50万アカウントのバンダイナムコID管理用識別番号・ゲームアカウント管理用識別番号・課金購入履歴・IPアドレス・端末識別情報等の漏えいを確認。氏名・住所・電話番号・メールアドレス・ログインパスワード・クレジットカード番号は含まず、サービスは通常稼働&lt;br&gt;&lt;br&gt;件数：最大約50万アカウント&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>日本旅行コーポレートソリューションズ（海外出張手配システム／USAEL「TRIPHOO」経由）（約2万人）</title>
+      <link>https://www.nta-ncs.com/news/importantnotice1223</link>
+      <guid isPermaLink="false">2026-12-23/日本旅行コーポレートソリューションズ（海外出張手配システム／USAEL「TRIPHOO」経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>海外出張手配業務に利用するUSAELのクラウドサービス「TRIPHOO」のサーバーがプログラムの脆弱性を突く不正アクセスを受け（12/2最早操作、12/6検知）、2023年1月以降に海外出張手配を依頼した約2万人の旅程情報・渡航目的・ローマ字氏名・性別・生年月日・国籍・職業・パスポート情報（番号・発行日・有効期限・発行国）・メール・個人/勤務先住所および電話・マイレージ番号が外部参照された可能性。カード番号とパスポート画像は未保有。12/7以降「出張なび」からの遷移を停止&lt;br&gt;&lt;br&gt;件数：約2万人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：USAEL（TRIPHOO）</description>
+    </item>
+    <item>
+      <title>JR東日本（JR東日本荷物輸送総合予約サービス）（513人）</title>
+      <link>https://www.jreast.co.jp/press/2026/20261223_ho02.pdf</link>
+      <guid isPermaLink="false">2026-12-23/JR東日本（JR東日本荷物輸送総合予約サービス）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>個人向け荷物輸送（「はこビュン Quick」「当日ホテル配送サービス」「手荷物一時預かりサービス」）の事前予約サイト「JR東日本荷物輸送総合予約サービス」で12/18・20に第三者による不正アクセスを確認し、利用者513人の氏名とメールアドレスが漏えい。JRE IDやクレジットカード情報の漏えいは未確認。予約サービスを一時停止（各サービス自体は事前予約なしで利用可能）&lt;br&gt;&lt;br&gt;件数：513人&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>Misumi（会員アプリ「Misumi Car Life Support」／データバンク経由）（調査中）</title>
+      <link>https://kk-misumi.jp/archives/16143</link>
+      <guid isPermaLink="false">2026-12-23/Misumi（会員アプリ「Misumi Car Life Support」／データバンク経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>顧客管理システムを委託するデータバンクのシステムへの不正アクセスに関し12/17に報告を受け公表。4店舗（Dr.Driveセルフ国分店・Dr.Driveセルフ青葉町店・セルフ小林SS・セルフアクアドーム前SS）で利用する会員アプリ「Misumi Car Life Support」で扱う氏名・電話番号・メールアドレス・車両情報等が第三者に取得された可能性があり調査中。取得の事実は現時点で未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：データバンク（顧客情報連携システム）</description>
     </item>
     <item>
       <title>デジタル庁（マイナポータル関連システム）（調査中）</title>
@@ -446,6 +494,30 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
       <category>紛失・盗難</category>
       <description>県立高等学校で職員室内の棚の保管ボックスに保管していた生徒1名分の「個別の教育支援計画」ファイルが紛失し、校内捜索でも未発見。生徒の氏名・生年月日・住所・電話番号・保護者氏名・障害に関する情報・教育的ニーズ・支援内容等を記載。現時点で外部への漏えいは未確認&lt;br&gt;&lt;br&gt;件数：1名分&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
+      <title>アルム（ARUM Factory365）（247件（うちカードブランド・下4桁含む59件））</title>
+      <link>https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf</link>
+      <guid isPermaLink="false">2026-12-22/アルム（ARUM Factory365）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/19に製造業向けサービス「ARUM Factory365」へのサイバー攻撃・不正アクセスを検知。退会済み含む247件の氏名・メールアドレス・住所・電話番号・請求情報（金額・明細・宛先・請求書閲覧URL/PDFリンク）・サブスクリプション情報（うち59件はクレジットカードのブランドと下4桁を含む）が外部へ漏えい。図面・切削条件・工具情報等の解析関連情報や金銭の奪取・不正利用は未確認&lt;br&gt;&lt;br&gt;件数：247件（うちカードブランド・下4桁含む59件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>沖縄県（介護関係事業のセミナー・研修／リザエン経由）（65件（実人員調査中））</title>
+      <link>https://www.pref.okinawa.lg.jp/kyoiku/kaigofukushi/1007256/1033668/1042488.html</link>
+      <guid isPermaLink="false">2026-12-22/沖縄県（介護関係事業のセミナー・研修／リザエン経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>介護労働安定センター沖縄支部へ委託する介護関係5事業のセミナー・研修申込に利用していた外部予約システム「リザエン」が12/13未明〜14日に不正アクセスを受け、法人名・事業所名・住所・メールアドレス・電話番号・申込者名（フリガナ）・役職/職種など65件が漏えいまたは漏えいのおそれ。ログインID・パスワード・入金情報・受講者氏名等は対象外&lt;br&gt;&lt;br&gt;件数：65件（実人員調査中）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：鈴与シンワート（リザエン）</description>
+    </item>
+    <item>
+      <title>きくや美粧堂（LifeKarte／ミルボン経由）（調査中）</title>
+      <link>https://www.kikuya-bisyodo.co.jp/column/information-1222-01/</link>
+      <guid isPermaLink="false">2026-12-22/きくや美粧堂（LifeKarte／ミルボン経由）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>商品出荷業務を委託するミルボンの受発注・出荷データ連携サーバーへの12/10の不正アクセスに関し12/18に報告を受けた。2023/1/6〜2026/12/9に「LifeKarte」でAujua・Global milbon等のプレミアムブランド商品を注文しミルボンから出荷された顧客の氏名・注文商品・出荷日・送り状番号等が漏えいしたおそれ。住所・電話番号・メール・カード番号は含まず、外部送信や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ミルボン（milbon:iDの出荷データ連携サーバー）</description>
     </item>
     <item>
       <title>八十二長野銀行（諸届Web受付システム）（約4万5,000件（手続き件数））</title>
@@ -734,78 +806,6 @@
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/19に公表した「みんなのFX」「LIGHT FX」ホームページへの不正アクセスについて、12/21にホームページ関連サーバー内の一部ファイルが第三者に取得された可能性を公表。過去のキャンペーン・セミナー申込者の情報が含まれていた可能性があり詳細を調査中。取引システムは別環境で侵害・不正ログインは未確認。HPは別環境で再構築し再開したが一部フォーム等は停止中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ヤマダデンキ（家計相談サービス／委託先サーバー設定不備）（最大985件）</title>
-      <link>https://www.yamada-denki.jp/information/pdf/261221_1.pdf</link>
-      <guid isPermaLink="false">2026-12-21/ヤマダデンキ（家計相談サービス／委託先サーバー設定不備）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>「家計相談サービス」の業務委託先が管理するサーバーでアクセス権限の設定不備があり、一部情報が閲覧可能な状態だったことが12/8に判明。過去に同サービスを利用した顧客最大985件の氏名・住所・電話番号と利用に関する一部情報が漏えいしたおそれ。機微情報・マイナンバー・カード情報は含まない。設定修正済みで二次被害は未確認&lt;br&gt;&lt;br&gt;件数：最大985件&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>ハーマンズ（インターネットあきばお～）（494名（領収書データ510件））</title>
-      <link>https://www.akibaoo.co.jp/static/n/20261221/</link>
-      <guid isPermaLink="false">2026-12-21/ハーマンズ（インターネットあきばお～）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/8に通販サイト「インターネットあきばお～」の領収書機能の脆弱性を突く不正アクセスが発生し、領収書データ510件（顧客494名）の氏名・お届け先住所・購入商品が閲覧・取得された。メールアドレス・カード情報・パスワードは含まない。同日中に機能停止・修正済みで対象者全員へ連絡完了&lt;br&gt;&lt;br&gt;件数：494名（領収書データ510件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>興和化成（WEBサービス）（調査中）</title>
-      <link>https://www.kowa-kasei.co.jp/archives/7870</link>
-      <guid isPermaLink="false">2026-12-21/興和化成（WEBサービス）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/11に運営するWEBサービスへの外部からの不正アクセスを検知しサーバーを遮断・停止（第1報は12/18付、公式サイト掲載は12/21）。取引先・製品利用者の社名、2000年以前の口座開設時に登録された担当者名、住所・電話番号・登録メールアドレス、受注・納品書・請求書・単価情報が漏えいした可能性。個人情報保護委員会へ速報提出し外部専門機関と調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ティクーン（印刷通販「ADPRINT」「makumaku」等36サイト）（最大56万5,000人）</title>
-      <link>https://www.adprint.jp/CustomerService/noticeView.aspx?intIdx=1662</link>
-      <guid isPermaLink="false">2026-12-21/ティクーン（印刷通販「ADPRINT」「makumaku」等36サイト）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>管理する印刷通販サイト「ADPRINT」「makumaku」など計36のECサイトへの第三者による不正アクセスで、会員登録・注文した最大56万5,000人の顧客ID・パスワード・氏名・会社名・郵便番号・住所・電話番号・メールアドレス・注文情報（届け先氏名・住所、注文金額、決済方法、振込名義）・クレジットカード情報の一部が漏えい。全会員パスワードを強制再設定し、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：最大56万5,000人&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>サイボウズ（オフィシャルパートナー向けポータル／チャットプラス経由）（1万1,518件）</title>
-      <link>https://topics.cybozu.co.jp/news/2026/12/21-19617.html</link>
-      <guid isPermaLink="false">2026-12-21/サイボウズ（オフィシャルパートナー向けポータル／チャットプラス経由）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>オフィシャルパートナー向けポータルサイトで利用していたチャットプラスの「ChatPlus」への不正アクセスで（12/18報告）、アクセスしたオフィシャルパートナーの氏名・会社名・メールアドレス・電話番号・アクセス情報から推測される都道府県と市区町村1万1,518件が漏えいした可能性。チャット内容・カード情報・パスワードは対象外で、kintone等の通常サービス利用者への影響なし&lt;br&gt;&lt;br&gt;件数：1万1,518件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：チャットプラス</description>
-    </item>
-    <item>
-      <title>セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）（253名）</title>
-      <link>https://2nd-rtl.com/news/82654/</link>
-      <guid isPermaLink="false">2026-12-20/セカンドリテイリング（セカンドストリート・ゲオのアプリとWEBサービス）</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/18 19:55からセカンドストリート公式サイトに不正アクセスがあり、プログラムが改ざんされてログイン時の情報が外部に送信される状態になっていた。12/19 9:39までにログインした一部の253名のID・パスワードとマイページ登録情報（氏名・住所・電話番号等）が漏えい。カード情報の流出は未確認。12/19からGEO ID関連のアプリ・WEBサービスを停止し12/20 23時頃から順次再開したが、12/21に再び不正アクセスを確認し緊急メンテナンスに入った&lt;br&gt;&lt;br&gt;件数：253名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>フリーゲーム夢現（フリーゲーム紹介サイト）（調査中）</title>
-      <link>https://freegame-mugen.jp/info/20261220.html</link>
-      <guid isPermaLink="false">2026-12-20/フリーゲーム夢現（フリーゲーム紹介サイト）</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/20午前にサーバーへの不正アクセスを確認し、ログイン・会員登録・ゲーム投稿・コメント・検索を停止。会員情報への影響を調査中で、同じパスワードを他サービスで使っている場合の変更を呼びかけている&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>丸井織物（オリジナルグッズ作成サービス「UP-T」）（調査中（漏えいを確認））</title>
-      <link>https://www.maruig.co.jp/11477</link>
-      <guid isPermaLink="false">2026-12-20/丸井織物（オリジナルグッズ作成サービス「UP-T」）</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>外部メール配信サービスとの連携に使うAPIが不正アクセスを受け、一部顧客の氏名・住所・メールアドレス・電話番号・一部の購入履歴が漏えい。12/19 14:51に経路を遮断。パスワード・口座・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：調査中（漏えいを確認）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>上越市教育委員会（放課後児童クラブ連絡用アプリ「ハグノート」／Gakken ID経由）（4,842人）</title>
-      <link>https://www.joetsutj.com/2026/12/19/120249</link>
-      <guid isPermaLink="false">2026-12-19/上越市教育委員会（放課後児童クラブ連絡用アプリ「ハグノート」／Gakken ID経由）</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>市内の放課後児童クラブで使う連絡アプリの登録に必要な「Gakken ID」への不正アクセスで、保護者の氏名・生年月日・性別・住所・電話番号・メールアドレス・ニックネーム・Gakken IDなどが漏えい。児童の情報・連絡帳・出欠状況・口座情報の漏えいは未確認&lt;br&gt;&lt;br&gt;件数：4,842人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：学研ホールディングス（共通会員ID「Gakken ID」）</description>
     </item>
   </channel>
 </rss>
