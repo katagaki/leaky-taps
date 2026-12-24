@@ -16,6 +16,78 @@
       <description>競輪の基幹システム「車両情報システム（2022VIS）」の一部サーバーへの外部からの不正アクセスが判明し、KEIRIN.JP（競輪公式投票CTC会員）の顧客情報が外部に漏えいした可能性。影響範囲を調査するためKEIRIN.JPのサービスを停止し、12/24に予定していた全国8場の全レース開催を中止・順延&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>大丸松坂屋百貨店（大丸松坂屋ID・大丸松坂屋アプリ・コネスリーニュ等）（最大57万2,198件（アカウント199件・コネスリーニュ最大57万1,999件））</title>
+      <link>https://www.release.tdnet.info/inbs/140120261224502754.pdf</link>
+      <guid isPermaLink="false">2026-12-24/大丸松坂屋百貨店（大丸松坂屋ID・大丸松坂屋アプリ・コネスリーニュ等）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/16夜〜17日に大丸松坂屋IDおよび同IDを使う大丸・松坂屋アプリ、大丸松坂屋オンラインストア、DEPACO、コネスリーニュへ不正アクセスがあり12/18から緊急停止。不正アクセス対象アカウント199件の氏名・住所・電話番号・注文履歴・配送先・ポイントカード番号・カード番号下4桁等と、コネスリーニュのメールアドレス・お客様IDまたはポイントカード番号最大57万1,999件が第三者に閲覧された可能性。12/23にコネスリーニュ以外のサービスを再開（11/27公表のオンラインストア事案とは別）&lt;br&gt;&lt;br&gt;件数：最大57万2,198件（アカウント199件・コネスリーニュ最大57万1,999件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>あいおいニッセイ同和損害保険（動画配信サービス「らくっとMovie」／livepass経由）（4万9,099件（法人代理店・仲立人4万5,452件、研修生・直販社員3,635件、個人代理店12件））</title>
+      <link>https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026122401542.pdf</link>
+      <guid isPermaLink="false">2026-12-24/あいおいニッセイ同和損害保険（動画配信サービス「らくっとMovie」／livepass経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>満期案内等のパーソナライズド動画配信に使うlivepass社のサーバーが脆弱性を突く不正アクセスを受け（11/16判明）、2020年10月以降に「らくっとMovie」の利用実績がある代理店・扱者（廃止・廃業済み含む）の代理店名・部課コード・代理店コード計4万9,099件が漏えい。顧客の損害保険契約情報や電話番号・メールアドレス・住所等は含まず&lt;br&gt;&lt;br&gt;件数：4万9,099件（法人代理店・仲立人4万5,452件、研修生・直販社員3,635件、個人代理店12件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：livepass（パーソナライズ動画サービス「livepass Catch」）</description>
+    </item>
+    <item>
+      <title>ANA X（ANAトラベラーズ海外ツアー）（約2万4,800名（AMC会員約1万4,800名・非会員約1万名））</title>
+      <link>https://www.ana.co.jp/ja/jp/special-notice/001658.html</link>
+      <guid isPermaLink="false">2026-12-24/ANA X（ANAトラベラーズ海外ツアー）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>「ANAトラベラーズ海外ツアー」の企画・手配等システムへの不正アクセスにより（12/8にサービス停止）、2023/8/24〜2026/12/8の申込者約2万4,800名の氏名・生年月日・性別・住所・電話番号・メールアドレス・パスポート番号・航空券番号・旅程が漏えい。うちANAマイレージクラブ会員約1万4,800名はお客様番号と暗号化AMCパスワード（4桁、リセット済み）も含む。カード情報やWebパスワードは含まず&lt;br&gt;&lt;br&gt;件数：約2万4,800名（AMC会員約1万4,800名・非会員約1万名）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>市立伊勢総合病院（健康診断Web予約フォーム）（1,754件（307事業所））</title>
+      <link>https://hospital.city.ise.mie.jp/2026/12/16551/</link>
+      <guid isPermaLink="false">2026-12-24/市立伊勢総合病院（健康診断Web予約フォーム）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>Webサイトで利用していた外部サーバーへの不正アクセスにより、2023/2/7〜2025/8/25にホームページの協会けんぽ健康診断Web予約フォームから申し込まれた1,754件（307事業所）の事業所情報（事業所名・電話・FAX・メール・担当者名）と受診者情報（氏名・生年月日・性別・電話・住所・患者番号・保険証情報）が外部に漏えいした可能性。健診結果・支払情報・診療情報は含まず、旧Web予約は停止済み&lt;br&gt;&lt;br&gt;件数：1,754件（307事業所）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ジャパン・プロフェッショナル・バスケットボールリーグ（B.LEAGUE 申請関連業務システム）（1,169名（93社・Bクラブおよび取引先））</title>
+      <link>https://www.bleague.jp/news_detail/id=669331</link>
+      <guid isPermaLink="false">2026-12-24/ジャパン・プロフェッショナル・バスケットボールリーグ（B.LEAGUE 申請関連業務システム）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>Bクラブや取引先との申請関連業務に使うシステムが委託先構築プログラムの脆弱性を突く不正アクセスを受け（12/7〜8に外部送信、12/11確認・緊急停止）、93社・1,169名分の利用担当者情報（氏名・メールアドレス・企業名）および申請データ・添付ファイル（企業名・住所・部署名・氏名・メール・電話番号等）が流出。パスワードや一般ファンの個人情報は対象外&lt;br&gt;&lt;br&gt;件数：1,169名（93社・Bクラブおよび取引先）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>エフエム東京（TOKYO FM・リスナープレゼント等発送／佐川急便経由）（125件）</title>
+      <link>https://www.tfm.co.jp/company/about/ir/news/108110</link>
+      <guid isPermaLink="false">2026-12-24/エフエム東京（TOKYO FM・リスナープレゼント等発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>リスナープレゼント等の発送に利用した佐川急便「お荷物問い合わせサービス」への不正アクセスに伴い、2026/6/21〜9/30に発送した荷物の送り状に記載された届け先の氏名・住所・電話番号125件が外部に流出した可能性。カード情報やパスワードは含まない&lt;br&gt;&lt;br&gt;件数：125件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>FIXER（cloud.config運用レポート作成ツール・クラウド版GaiXer）（調査中）</title>
+      <link>https://fixer.co.jp/news/2026/12/2026_1224_001_information/</link>
+      <guid isPermaLink="false">2026-12-24/FIXER（cloud.config運用レポート作成ツール・クラウド版GaiXer）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>cloud.configの運用レポート作成ツールでアクセス制御の不備により12/17〜21に外部からレポート（顧客Azure環境の構成・接続情報や担当者メールアドレス等を含み得る）が取得された形跡と、一部Azure環境への不正ログイン・顧客環境への接続試行を確認。またクラウド版GaiXerの開発環境から従業員メールアドレス等を含むユーザー一覧とテスト用問い合わせデータが外部取得されたことを確認。影響顧客数・個人情報件数は精査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>栄研化学（医療機関向け外部精度管理サービス「EQCS-Net」）（調査中）</title>
+      <link>https://www.release.tdnet.info/inbs/140120261224502681.pdf</link>
+      <guid isPermaLink="false">2026-12-24/栄研化学（医療機関向け外部精度管理サービス「EQCS-Net」）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>医療機関等が外部精度管理サービス（EQCS）の参加・結果確認に利用するWebサイト「EQCS-Net」に第三者からの不正アクセスが発生し、利用顧客に関する情報が外部に漏えいした可能性。サービスを一時停止し、流出有無・項目・件数を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>東洋水産（マルちゃんキャンペーン／アルファ経由）（調査中）</title>
+      <link>https://www.maruchan.co.jp/news_topics/entry/2026/12/post_20211226.html</link>
+      <guid isPermaLink="false">2026-12-24/東洋水産（マルちゃんキャンペーン／アルファ経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>キャンペーン運用を委託するアルファのキャンペーンシステム用サーバーが脆弱性を突く不正アクセスを受け（12/16発生）、「ワンタンを買ってその場で当たる！」キャンペーンの当選者未使用QUOカードPayバリューコードの一部窃取・不正使用と、応募者の個人情報（氏名・ふりがな・電話番号・住所・メールアドレス・LINE ID等）の外部漏えいが判明。カード情報は収集しておらず、対象範囲を確認中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
+    </item>
+    <item>
       <title>名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）（最大約3万件）</title>
       <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
       <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
@@ -230,6 +302,46 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>顧客管理システムを委託するデータバンクのシステムへの不正アクセスに関し12/17に報告を受け公表。4店舗（Dr.Driveセルフ国分店・Dr.Driveセルフ青葉町店・セルフ小林SS・セルフアクアドーム前SS）で利用する会員アプリ「Misumi Car Life Support」で扱う氏名・電話番号・メールアドレス・車両情報等が第三者に取得された可能性があり調査中。取得の事実は現時点で未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：データバンク（顧客情報連携システム）</description>
+    </item>
+    <item>
+      <title>リソルライフサポート（福利厚生会員サイト「メンバーズナビ」）（24万7,662件（メールアドレス。QUOカードPay関連1万1,753件））</title>
+      <link>https://www.resol.jp/news/contents/20261223/pdf/20261223_notification.pdf</link>
+      <guid isPermaLink="false">2026-12-23/リソルライフサポート（福利厚生会員サイト「メンバーズナビ」）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>リソルHD連結子会社が運営する会員サイト「メンバーズナビ」が12/12〜14に不正アクセスを受け12/15から停止。メールアドレス24万7,662件とデジタルギフト（QUOカードPay）関連情報1万1,753件が漏えいした可能性が高く、約400ID・最大500万円程度の不正利用を確認（全額補償予定）。氏名・生年月日・住所・電話番号・ログインID・パスワード等も漏えいの可能性を否定できない状況。カード情報は対象外&lt;br&gt;&lt;br&gt;件数：24万7,662件（メールアドレス。QUOカードPay関連1万1,753件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>東海市教育委員会（市立小中学校の学習用Microsoft 365）（約1,600件）</title>
+      <link>https://www.city.tokai.aichi.jp/_res/projects/default_project/_page_/001/011/122/26122301.pdf</link>
+      <guid isPermaLink="false">2026-12-23/東海市教育委員会（市立小中学校の学習用Microsoft 365）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>市立小中学校の学習用端末で利用するMicrosoft 365アカウントへの不正アクセスがあり（12/21に保守委託業者から連絡）、一部児童生徒の氏名・学校名・学年・学級とMicrosoftアカウントのID・パスワード約1,600件が漏えい。接続を遮断し全児童生徒のパスワードを変更済み&lt;br&gt;&lt;br&gt;件数：約1,600件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>群馬県教育委員会（県立桐生工業高校・県立勢多農林高校の設定誤り）（637名（桐生工業高：生徒145名・保護者等410名、勢多農林高：生徒82名））</title>
+      <link>https://www.pref.gunma.jp/site/houdou/788138.html</link>
+      <guid isPermaLink="false">2026-12-23/群馬県教育委員会（県立桐生工業高校・県立勢多農林高校の設定誤り）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>設定不備・人為的ミス</category>
+      <description>県立桐生工業高校で修学旅行の引率教員用メッセージアプリの公開型グループチャット設定を誤り12/2〜10に外部閲覧可能（外部7名が閲覧形跡）となり2年生145名のクラス・出席番号・氏名、保護者等410名の緊急連絡先、生徒2名の画像が漏えいの可能性。また県立勢多農林高校でクラウドアンケートに誤って2年生全員へ編集権限を付与し11/25〜12/11に生徒82名分の心身の状況等の回答が閲覧可能に&lt;br&gt;&lt;br&gt;件数：637名（桐生工業高：生徒145名・保護者等410名、勢多農林高：生徒82名）&lt;br&gt;原因：設定不備・人為的ミス</description>
+    </item>
+    <item>
+      <title>フューチャーイン（法人向け生成AIサービス「KeepMIRAI」）（401ファイル（ファイル名取得1,000件））</title>
+      <link>https://www.futureinn.co.jp/news/1002014.html</link>
+      <guid isPermaLink="false">2026-12-23/フューチャーイン（法人向け生成AIサービス「KeepMIRAI」）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/17夜間に生成AIサービス「KeepMIRAI」へ第三者による不正アクセスがあり12/18に検知・サービス停止。チャットに添付されたファイルのファイル名1,000件が取得され、うち401ファイルがダウンロードされたことを確認。ログ上のファイル名から個人情報・機密情報を含むと推測されるファイルが数件あり該当顧客を特定中&lt;br&gt;&lt;br&gt;件数：401ファイル（ファイル名取得1,000件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>令和健康科学大学（学務システム「CampusMagic」）（調査中）</title>
+      <link>https://www.rhs-u.ac.jp/news/2026/12/6257/</link>
+      <guid isPermaLink="false">2026-12-23/令和健康科学大学（学務システム「CampusMagic」）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>学務システム「CampusMagic」への第三者による不正アクセスを12/15夜間に確認しサーバーを緊急停止（12/18より学内ネットワーク限定で暫定稼働）。現時点で個人情報の外部流出は未確認だが可能性を否定できず、システム提供会社等と原因・影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>デジタル庁（マイナポータル関連システム）（調査中）</title>
@@ -520,6 +632,14 @@
       <description>商品出荷業務を委託するミルボンの受発注・出荷データ連携サーバーへの12/10の不正アクセスに関し12/18に報告を受けた。2023/1/6〜2026/12/9に「LifeKarte」でAujua・Global milbon等のプレミアムブランド商品を注文しミルボンから出荷された顧客の氏名・注文商品・出荷日・送り状番号等が漏えいしたおそれ。住所・電話番号・メール・カード番号は含まず、外部送信や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ミルボン（milbon:iDの出荷データ連携サーバー）</description>
     </item>
     <item>
+      <title>東北公益文科大学（教員の外部メールアカウントへの不正アクセス）（メール4,178通（学生の個人情報を含む））</title>
+      <link>https://www.koeki-u.ac.jp/site/about-us/20261222-apology-notice.html</link>
+      <guid isPermaLink="false">2026-12-22/東北公益文科大学（教員の外部メールアカウントへの不正アクセス）</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>教員が個人で取得した外部メールアカウントへの不正アクセス（11/5に不審メール5件送信で発覚）により、当該教員が過去に大学アカウントから送受信した学生の個人情報を含むメール4,178通（メールアドレス・本文・添付資料等）が外部に流出した可能性&lt;br&gt;&lt;br&gt;件数：メール4,178通（学生の個人情報を含む）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>八十二長野銀行（諸届Web受付システム）（約4万5,000件（手続き件数））</title>
       <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
       <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
@@ -686,126 +806,6 @@
       <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
       <category>設定不備・人為的ミス</category>
       <description>12/16、県民くらし課がNPO法人の設立申請書類を転送する際に別のNPO法人の担当者へ誤送信。役員・社員就任予定者の氏名・住所（一部は電話番号・メールアドレスも）が漏えい。誤送信先は削除済み&lt;br&gt;&lt;br&gt;件数：11名&lt;br&gt;原因：設定不備・人為的ミス</description>
-    </item>
-    <item>
-      <title>山梨県（重度心身障害者医療費後払いモデル事業／CADA経由）（最大80名）</title>
-      <link>https://www.pref.yamanashi.jp/release/shogai-fks/0812/moderu0812.html</link>
-      <guid isPermaLink="false">2026-12-21/山梨県（重度心身障害者医療費後払いモデル事業／CADA経由）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>モデル事業の参加者73名と代理契約者7名が使うCADAの決済システムへの不正アクセスで、氏名・住所・医療機関への支払日・金額などが漏えいした可能性。県分の漏えいの有無は調査中&lt;br&gt;&lt;br&gt;件数：最大80名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：CADA（医療費決済支援サービス）</description>
-    </item>
-    <item>
-      <title>アカデミスト（クラウドファンディングサイト「academist」）（110名）</title>
-      <link>https://www.corp.academist-cf.com/post/news261221</link>
-      <guid isPermaLink="false">2026-12-21/アカデミスト（クラウドファンディングサイト「academist」）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/21午前3:24〜8:14頃、プロジェクト実施者1名のアカウントに第三者が不正ログインし、1件のプロジェクトの支援者110名のユーザ名・支援総額・支援日時（うち60名はウェブサイト等への掲載用氏名も）が閲覧・出力された。カード情報・メールアドレス・住所・電話番号は含まず&lt;br&gt;&lt;br&gt;件数：110名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>東京商工リサーチ（企業情報検索サービス）（最大約434万社（個人情報に該当するのは代表者氏名のみ））</title>
-      <link>https://www.tsr-net.co.jp/release/detail/1203671_1522.html</link>
-      <guid isPermaLink="false">2026-12-21/東京商工リサーチ（企業情報検索サービス）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/10〜13に企業情報検索サービスの一部機能への不正アクセスで企業情報が検索・閲覧され、外部から取得された可能性。対象は商号・業種・TSRコード・本社所在地（市区郡まで）・代表者氏名（個人情報に該当するのは代表者氏名のみ）。該当アカウントを停止し個人情報保護委員会へ報告&lt;br&gt;&lt;br&gt;件数：最大約434万社（個人情報に該当するのは代表者氏名のみ）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ワークスアプリケーションズ（問い合わせ管理システム・社内情報共有サイト）（延べ1万54件（顧客9,791件・従業員73件・社内共有サイト190件））</title>
-      <link>https://www.worksap.co.jp/about/news/20261221-04/</link>
-      <guid isPermaLink="false">2026-12-21/ワークスアプリケーションズ（問い合わせ管理システム・社内情報共有サイト）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/11に社内システムの一部への不正アクセスを検知し同日中に経路を遮断。SaaS製品（HUEワークフロー・HUEデジタルインボイス・HUEリース会計）の問い合わせ管理システム（顧客の氏名・メールアドレス・法人名・問い合わせ内容など9,791件、従業員73件）と社内情報共有サイト（従業員・協力会社・取引先関係者のメールアドレスなど190件）が外部に漏えいした可能性。カード情報・マイナンバーは含まず、顧客の製品環境への侵入は未確認&lt;br&gt;&lt;br&gt;件数：延べ1万54件（顧客9,791件・従業員73件・社内共有サイト190件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>コーナン商事（取引共用システム／eBASE経由）（メールアドレス1,690件（精査中））</title>
-      <link>https://www.hc-kohnan.com/wp-content/uploads/2026/12/eBASE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%8A%E5%8F%96%E5%BC%95%E5%85%88%E6%A7%98%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf</link>
-      <guid isPermaLink="false">2026-12-21/コーナン商事（取引共用システム／eBASE経由）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>取引先との商品情報の登録・共有に使うeBASEシステムが第三者による不正アクセスを受け、取引先担当者の会社名・氏名・メールアドレス・電話番号・初期パスワードが外部に漏えい。変更後の本番パスワードは別管理のため漏えい未確認。自社管理システムへの侵入は未確認&lt;br&gt;&lt;br&gt;件数：メールアドレス1,690件（精査中）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：eBASE</description>
-    </item>
-    <item>
-      <title>アルファ（キャンペーンシステム）（調査中）</title>
-      <link>https://www.popalpha.co.jp/news/post-5324/</link>
-      <guid isPermaLink="false">2026-12-21/アルファ（キャンペーンシステム）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/16にキャンペーンシステム用サーバーの脆弱性を突いた不正アクセスを受け、バックドアとWebシェルを設置されて同日深夜に完全停止。過去3年間にAPI連携で実施したキャンペーンの当選者未使用分「QUOカードPay」バリューコードが窃取され一部不正使用を確認。LINEチャネルシークレット・アクセストークンや応募者のLINE ID等の個人情報も外部流出の懸念があり調査中。カード情報等は保持していない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>小西酒造（ひやしぼりキャンペーン／アルファ経由）（調査中）</title>
-      <link>https://www.konishi.co.jp/news/2106/</link>
-      <guid isPermaLink="false">2026-12-21/小西酒造（ひやしぼりキャンペーン／アルファ経由）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>「ひやしぼりを飲んでQUOカードPayを当てよう!!キャンペーン」を委託するアルファのキャンペーンシステムが不正アクセスを受け応募受付を停止。個人情報・応募データ等の流出の有無と影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
-    </item>
-    <item>
-      <title>トランジットホールディングス（採用応募者情報／ApplyNow「Interview Cloud」経由）（10,078名（グループ3社合計））</title>
-      <link>https://www.transit-web.com/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E6%8E%A1%E7%94%A8%E5%BF%9C%E5%8B%9F%E8%80%85%E3%81%AE%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A/</link>
-      <guid isPermaLink="false">2026-12-21/トランジットホールディングス（採用応募者情報／ApplyNow「Interview Cloud」経由）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>採用面接システム「Interview Cloud」（ApplyNow提供）が8/16〜9/7にデータ分析ツールの脆弱性を突く不正アクセスを受け、グループ3社（トランジットテーマカフェオペレーション8,643名・トランジットホスピタリティマネジメント1,407名・トランジットジェネラルオフィス28名）の応募者の氏名・メールアドレス・電話番号・生年月日・性別が漏えい。面接動画・画像・PDFは対象外&lt;br&gt;&lt;br&gt;件数：10,078名（グループ3社合計）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ApplyNow</description>
-    </item>
-    <item>
-      <title>りらく（りらくるの予約リマインドメール配信／NHNテコラス「MMDS」経由）（調査中）</title>
-      <link>https://relxle.com/usr/news/detail/8248</link>
-      <guid isPermaLink="false">2026-12-21/りらく（りらくるの予約リマインドメール配信／NHNテコラス「MMDS」経由）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>予約リマインドメール・次回予約案内メールの配信を委託するNHNテコラスの「MMDS（MMDS Forwardy）」への不正アクセス（12/7報告）で、顧客のメールアドレス・メール送信日時と、不正アクセス期間中に配信待ちだったメールの件名・本文・添付ファイル（予約日時・予約番号を含む場合あり）が漏えいした可能性。氏名・会員番号・ID・パスワード・カード情報は含まず&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
-    </item>
-    <item>
-      <title>金融財政事情研究会（FP技能士センター会員専用サイト）（調査中）</title>
-      <link>https://www.kinzai.or.jp/information-2026-12-21/</link>
-      <guid isPermaLink="false">2026-12-21/金融財政事情研究会（FP技能士センター会員専用サイト）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/15夜間にFP技能士センター会員専用サイトへの外部からの不正アクセスを確認。同サイトのサービスを停止し、原因と影響範囲を調査中。同会の他のサービスへの影響はないとしている&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>TalentX（採用CRM「MyTalent CRM」）（調査中）</title>
-      <link>https://talentx.co.jp/news/info/n261221</link>
-      <guid isPermaLink="false">2026-12-21/TalentX（採用CRM「MyTalent CRM」）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/20に採用CRM「MyTalent CRM」への第三者による不正アクセスを確認し、同日12:00から「MyTalent Platform」全サービスを停止。侵入経路の特定と対策を経て12/21 13:27に全サービスを再開し、影響範囲を継続調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>キャネット（京都・外部委託先システム）（調査中）</title>
-      <link>https://www.canet.co.jp/information/post_5218/</link>
-      <guid isPermaLink="false">2026-12-21/キャネット（京都・外部委託先システム）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>外部委託先が管理するシステムで第三者による不正アクセスの疑いを確認し、対象システムを遮断して新規申込受付・貸付審査・融資実行・会員ページ等のサービスと営業を一時停止。現時点で個人情報流出の事実は未確認だが外部専門機関と連携し調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>医療法人徳真会グループ（システム運用会社ゼネラル・電子カルテ等）（調査中（役職員アカウント情報の漏えいを確認））</title>
-      <link>https://www.tokushinkai.or.jp/group_information/43051-2/</link>
-      <guid isPermaLink="false">2026-12-21/医療法人徳真会グループ（システム運用会社ゼネラル・電子カルテ等）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>11/28から、グループの情報システムを運用する株式会社ゼネラルの外部公開サーバーの脆弱性を突く不正アクセスがあり、同社サーバー・端末と一部歯科医院の電子カルテサーバーへ侵入。役職員のPCログイン用アカウント情報（ログインID・氏名・ハッシュ化パスワード）の漏えいを確認。ほかグループ12法人の患者（氏名・連絡先・通院履歴・診療内容・会計情報等、青山クオーツデンタルクリニックと松村歯科新潟診療所は電子カルテ情報も）、園児、取引先担当者、役職員の人事情報が漏えいしたおそれ。カード情報・患者マイナンバーは保持しておらず対象外&lt;br&gt;&lt;br&gt;件数：調査中（役職員アカウント情報の漏えいを確認）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>メイテツコム（調査中）</title>
-      <link>https://www.meitetsucom.co.jp/?p=2617</link>
-      <guid isPermaLink="false">2026-12-21/メイテツコム</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>受託業務でサービスを提供する一部サーバーシステムで外部からの不正アクセスが行われた可能性が高いと12/16に確認し、該当サーバーを遮断してサービスを停止。タクシー配車システム（氏名・電話番号・性別）および「TiP@s」（氏名・電話番号・メールアドレス・生年月日）で取引先から預かる個人情報の一部が外部へ漏えいしたおそれ。外部専門機関と連携し詳細を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>トレイダーズ証券（「みんなのFX」「LIGHT FX」ホームページ）（調査中）</title>
-      <link>https://www.tradershd.com/press/3053/</link>
-      <guid isPermaLink="false">2026-12-21/トレイダーズ証券（「みんなのFX」「LIGHT FX」ホームページ）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/19に公表した「みんなのFX」「LIGHT FX」ホームページへの不正アクセスについて、12/21にホームページ関連サーバー内の一部ファイルが第三者に取得された可能性を公表。過去のキャンペーン・セミナー申込者の情報が含まれていた可能性があり詳細を調査中。取引システムは別環境で侵害・不正ログインは未確認。HPは別環境で再構築し再開したが一部フォーム等は停止中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
