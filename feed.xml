@@ -152,6 +152,78 @@
       <description>12/17に「フジテレビフラワーネット」のシステムへの不正アクセスを検知し、オンラインショップおよび加盟店用受発注システムを停止。顧客の個人情報が漏えいしたおそれがあり影響範囲を調査中。同社を装い定期購入の決済確認やLINE連絡を促す不審メールを確認。カード情報は未保有&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>山口県（高齢者施設等の職員向け研修／介護労働安定センター・リザエン経由）（約600件）</title>
+      <link>https://www.pref.yamaguchi.lg.jp/press/375146.html</link>
+      <guid isPermaLink="false">2026-12-24/山口県（高齢者施設等の職員向け研修／介護労働安定センター・リザエン経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>県の委託する高齢者施設等職員向け4研修事業で、受託元の介護労働安定センターが利用する申込システム「リザエン」（鈴与シンワート開発）への不正アクセス（12/14発生）により、2024〜2026年度の申込情報約600件（法人名・事業所名・住所・メールアドレス・電話番号・申込者名・役職/職種等）が漏えいした可能性。生年月日・カード情報・マイナンバーは含まず&lt;br&gt;&lt;br&gt;件数：約600件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：鈴与シンワート（リザエン）</description>
+    </item>
+    <item>
+      <title>大刀洗町（ふるさと納税返礼品発送／佐川急便経由）（273件）</title>
+      <link>https://www.town.tachiarai.fukuoka.jp/kiji0032555/index.html</link>
+      <guid isPermaLink="false">2026-12-24/大刀洗町（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>ふるさと納税業務の委託事業者から12/22に連絡を受け公表。佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が発送した返礼品の送り状データ273件（依頼主・届け先の氏名・住所・電話番号）が流出した可能性。カード情報・パスワード・銀行口座情報は含まず&lt;br&gt;&lt;br&gt;件数：273件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>備前市（ふるさと納税返礼品発送／佐川急便経由）（145件（重複含む））</title>
+      <link>https://www.city.bizen.okayama.jp/soshiki/109/41429.html</link>
+      <guid isPermaLink="false">2026-12-24/備前市（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>ふるさと納税返礼品配送の委託事業者から12/22に連絡を受け公表。佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が預かった返礼品の送り状データ145件（重複含む、送り主・届け先の氏名・住所・電話番号）に漏えいのおそれ。カード情報・パスワード・銀行口座情報は含まず&lt;br&gt;&lt;br&gt;件数：145件（重複含む）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>加東市民病院（医療費支払支援「CADA払い」／CADA経由）（13件）</title>
+      <link>https://www.city.kato.lg.jp/hospital/news/18344.html</link>
+      <guid isPermaLink="false">2026-12-24/加東市民病院（医療費支払支援「CADA払い」／CADA経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>医療費支払支援サービス「CADA払い」を提供するCADAのシステムへの不正アクセス（12/15判明）により、加東市民病院の患者のうち同社と契約していた13件の氏名・住所・申込医療機関・利用可能額・支払日・支払方法・支払定額・利用金額・契約番号が漏えいした可能性。マイナンバー・カード・口座・診療情報は含まず、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：13件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：CADA（医療費決済支援サービス）</description>
+    </item>
+    <item>
+      <title>三幸製菓（家計の味方 総額350万円分 山分けキャンペーン／アルファ経由）（調査中）</title>
+      <link>https://www.sanko-seika.co.jp/wp-content/uploads/2026/12/eb19658f4119dbeb0cde3e1491636af8.pdf</link>
+      <guid isPermaLink="false">2026-12-24/三幸製菓（家計の味方 総額350万円分 山分けキャンペーン／アルファ経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>キャンペーン運営を委託するアルファのシステムへの不正アクセスに伴い12/17から応募受付を停止していた「家計の味方 総額350万円分 山分けキャンペーン」で、12/23に外部専門機関の調査により応募者の個人情報（氏名・ふりがな・郵便番号・住所・電話番号・メールアドレス）の流出が確認されたと報告を受け公表。件数・対象範囲は調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
+    </item>
+    <item>
+      <title>サンクゼール（オンラインショップ等配送／佐川急便経由）（確認中）</title>
+      <link>https://www.stcousair.co.jp/company/news/37234</link>
+      <guid isPermaLink="false">2026-12-24/サンクゼール（オンラインショップ等配送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>物流委託先を通じて12/23に連絡を受け公表。佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30にオンラインショップ等で注文され佐川急便が預かった荷物の送り状に記載された依頼主・届け先の氏名・住所・電話番号が漏えいした可能性。カード・口座・パスワードは含まず、件数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>じほう（書籍・出版物等配送／佐川急便経由）（非公表）</title>
+      <link>https://www.jiho.co.jp/blogs/information/20261224</link>
+      <guid isPermaLink="false">2026-12-24/じほう（書籍・出版物等配送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>配送業務を委託する佐川急便から12/21に報告を受け公表。「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が預かった荷物の送り状データ（届け先氏名・住所・電話番号）が漏えいした可能性。メールアドレス・カード情報・パスワード・購入商品名は含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>玉野市（ふるさと納税返礼品発送／佐川急便経由）（調査中）</title>
+      <link>https://www.city.tamano.lg.jp/site/furusatotax/60612.html</link>
+      <guid isPermaLink="false">2026-12-24/玉野市（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>佐川急便から通知を受け公表。「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便で配送したふるさと納税返礼品の送り状データ（依頼主・届け先の氏名・住所・電話番号）が漏えいしたおそれ。漏えいの範囲等は調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>山ノ内町（ふるさと納税返礼品発送／佐川急便経由）（非公表）</title>
+      <link>https://www.town.yamanouchi.nagano.jp/chogai/4775.html</link>
+      <guid isPermaLink="false">2026-12-24/山ノ内町（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>12/22に連絡を受け公表。佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便に依頼したふるさと納税返礼品の送り状データ（依頼主・届け先の氏名・住所・電話番号）が流出した可能性。手書き送り状・カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
       <title>名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）（最大約3万件）</title>
       <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
       <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
@@ -456,6 +528,38 @@
       <description>ベーシックの「ferret One」への不正アクセスに起因し、自社が利用する営業支援システムに影響が発生。「Cloud Service Concierge」のサービスサイトを一時停止し、当該システムに保存された個人情報の漏えい有無と影響範囲を調査中。ferret One内の保存情報に漏えいの可能性はなし&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ベーシック（ferret One・2026年12月の不正アクセス）</description>
     </item>
     <item>
+      <title>白鶴酒造（まるっと戻ってくるキャンペーン2026／アルファ経由）（1万件）</title>
+      <link>https://www.hakutsuru.co.jp/corporate/news/detail/20261224120555.html</link>
+      <guid isPermaLink="false">2026-12-23/白鶴酒造（まるっと戻ってくるキャンペーン2026／アルファ経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>「お買い物レシート合計金額が『まる』っと戻ってくる⁉キャンペーン2026」の応募受付・運営を委託するアルファのキャンペーンシステム用サーバーへの不正アクセスにより、10,000件の応募者情報（メールアドレス・都道府県・性別・年代・レシート合計金額・購入店舗・対象商品選択内容・レシート画像ファイル名等）の流出が12/23に判明。氏名・詳細住所・レシート画像本体・カード情報は含まない&lt;br&gt;&lt;br&gt;件数：1万件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
+    </item>
+    <item>
+      <title>亀田製菓（亀田の年末年始ジャンボキャンペーン／アルファ経由）（調査中）</title>
+      <link>https://www.kamedaseika.co.jp/wp-content/uploads/2026/12/%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%90%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E6%A5%AD%E5%8B%99%E5%A7%94%E8%A8%97%E5%85%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%BF%9C%E5%8B%9F%E8%80%85%E3%81%AE%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3%E3%80%91.pdf</link>
+      <guid isPermaLink="false">2026-12-23/亀田製菓（亀田の年末年始ジャンボキャンペーン／アルファ経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>キャンペーン業務を委託するアルファの管理システムへの不正アクセス（12/16発生）により、関西以西の一部スーパーで実施中の「亀田の年末年始ジャンボキャンペーン」にLINEから応募した顧客の個人情報が漏えいした可能性があり対象範囲を確認中。ハガキ応募分はシステム未登録のため対象外、カード情報は含まない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
+    </item>
+    <item>
+      <title>四日市市（ふるさと納税返礼品発送／佐川急便経由）（調査中）</title>
+      <link>https://www.city.yokkaichi.lg.jp/www/contents/1797934479129/index.html</link>
+      <guid isPermaLink="false">2026-12-23/四日市市（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>佐川急便から通知を受け公表。「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が預かったふるさと納税返礼品の送り状データ（届け先の氏名・住所・電話番号）に漏えいのおそれ。カード情報・パスワードは含まず、流出範囲は調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>山江村（ふるさと納税返礼品発送／佐川急便経由）（調査中）</title>
+      <link>https://www.vill.yamae.lg.jp/furusato/kiji0031705/index.html</link>
+      <guid isPermaLink="false">2026-12-23/山江村（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が預かったふるさと納税返礼品の送り状データ（依頼主・届け先の氏名・住所・電話番号）が漏えいしたかを調査中。カード情報・パスワード・銀行口座情報は含まない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
       <title>デジタル庁（マイナポータル関連システム）（調査中）</title>
       <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html</link>
       <guid isPermaLink="false">2026-12-22/デジタル庁（マイナポータル関連システム）</guid>
@@ -702,110 +806,6 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/11からの点検停止中の過去ログ調査で12/14に発覚。7/14〜10/1にシステムの脆弱性を突く断続的な不正データ読み出し、10/20〜21に管理画面への不正ログインとデータ閲覧・取得があり、10/21までの会員（管理不備で残存していた退会・削除依頼済み含む）・非会員応募者・就業者の氏名・住所・電話・メール・生年月日・性別・職務経歴・応募選考履歴・ログインIDとパスワード等2万1,714件が漏えいした可能性。カード・口座・マイナンバーは保有せず対象外&lt;br&gt;&lt;br&gt;件数：2万1,714件（退会済み含む）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>阪急阪神ホテルズ（第一ホテル東京／NCS&amp;A経由）（119件）</title>
-      <link>https://www.hankyu-hotel.com/topics/2026/20261222</link>
-      <guid isPermaLink="false">2026-12-22/阪急阪神ホテルズ（第一ホテル東京／NCS&amp;A経由）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>NCS&amp;Aが提供していた専用の宿泊予約システムへの不正アクセス（12/18検知）により、第一ホテル東京の公式予約サイトで2025/1/1〜31を宿泊日とした一部予約情報119件（氏名・住所・電話・メール・生年月日・性別・会員番号・宿泊予約情報等）が漏えいした可能性。カード情報・パスポートデータは含まず、現在の公式予約サイトでは同社システムは未使用&lt;br&gt;&lt;br&gt;件数：119件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NCS&amp;A（宿泊予約システム）</description>
-    </item>
-    <item>
-      <title>山口県教育委員会（県立高等学校 生徒の「個別の教育支援計画」紛失）（1名分）</title>
-      <link>https://www.pref.yamaguchi.lg.jp/press/374675.html</link>
-      <guid isPermaLink="false">2026-12-22/山口県教育委員会（県立高等学校 生徒の「個別の教育支援計画」紛失）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>県立高等学校で職員室内の棚の保管ボックスに保管していた生徒1名分の「個別の教育支援計画」ファイルが紛失し、校内捜索でも未発見。生徒の氏名・生年月日・住所・電話番号・保護者氏名・障害に関する情報・教育的ニーズ・支援内容等を記載。現時点で外部への漏えいは未確認&lt;br&gt;&lt;br&gt;件数：1名分&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>アルム（ARUM Factory365）（247件（うちカードブランド・下4桁含む59件））</title>
-      <link>https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf</link>
-      <guid isPermaLink="false">2026-12-22/アルム（ARUM Factory365）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/19に製造業向けサービス「ARUM Factory365」へのサイバー攻撃・不正アクセスを検知。退会済み含む247件の氏名・メールアドレス・住所・電話番号・請求情報（金額・明細・宛先・請求書閲覧URL/PDFリンク）・サブスクリプション情報（うち59件はクレジットカードのブランドと下4桁を含む）が外部へ漏えい。図面・切削条件・工具情報等の解析関連情報や金銭の奪取・不正利用は未確認&lt;br&gt;&lt;br&gt;件数：247件（うちカードブランド・下4桁含む59件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>沖縄県（介護関係事業のセミナー・研修／リザエン経由）（65件（実人員調査中））</title>
-      <link>https://www.pref.okinawa.lg.jp/kyoiku/kaigofukushi/1007256/1033668/1042488.html</link>
-      <guid isPermaLink="false">2026-12-22/沖縄県（介護関係事業のセミナー・研修／リザエン経由）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>介護労働安定センター沖縄支部へ委託する介護関係5事業のセミナー・研修申込に利用していた外部予約システム「リザエン」が12/13未明〜14日に不正アクセスを受け、法人名・事業所名・住所・メールアドレス・電話番号・申込者名（フリガナ）・役職/職種など65件が漏えいまたは漏えいのおそれ。ログインID・パスワード・入金情報・受講者氏名等は対象外&lt;br&gt;&lt;br&gt;件数：65件（実人員調査中）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：鈴与シンワート（リザエン）</description>
-    </item>
-    <item>
-      <title>きくや美粧堂（LifeKarte／ミルボン経由）（調査中）</title>
-      <link>https://www.kikuya-bisyodo.co.jp/column/information-1222-01/</link>
-      <guid isPermaLink="false">2026-12-22/きくや美粧堂（LifeKarte／ミルボン経由）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>商品出荷業務を委託するミルボンの受発注・出荷データ連携サーバーへの12/10の不正アクセスに関し12/18に報告を受けた。2023/1/6〜2026/12/9に「LifeKarte」でAujua・Global milbon等のプレミアムブランド商品を注文しミルボンから出荷された顧客の氏名・注文商品・出荷日・送り状番号等が漏えいしたおそれ。住所・電話番号・メール・カード番号は含まず、外部送信や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ミルボン（milbon:iDの出荷データ連携サーバー）</description>
-    </item>
-    <item>
-      <title>東北公益文科大学（教員の外部メールアカウントへの不正アクセス）（メール4,178通（学生の個人情報を含む））</title>
-      <link>https://www.koeki-u.ac.jp/site/about-us/20261222-apology-notice.html</link>
-      <guid isPermaLink="false">2026-12-22/東北公益文科大学（教員の外部メールアカウントへの不正アクセス）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>教員が個人で取得した外部メールアカウントへの不正アクセス（11/5に不審メール5件送信で発覚）により、当該教員が過去に大学アカウントから送受信した学生の個人情報を含むメール4,178通（メールアドレス・本文・添付資料等）が外部に流出した可能性&lt;br&gt;&lt;br&gt;件数：メール4,178通（学生の個人情報を含む）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ムービーウォーカー（映画鑑賞チケットオンライン販売システム）（43名）</title>
-      <link>https://moviewalker.co.jp/news/release/2026/release_20261222.pdf</link>
-      <guid isPermaLink="false">2026-12-22/ムービーウォーカー（映画鑑賞チケットオンライン販売システム）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/17に映画鑑賞チケットのオンライン販売システムが不正アクセスを受け、購入完了メールの転送機能を悪用されて購入者43名の氏名が外部に漏えい（12/18判明）。メールアドレス・電話番号・住所・決済情報・ID/パスワードは含まず。転送機能は廃止&lt;br&gt;&lt;br&gt;件数：43名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>モトヤエデュケイツ（自動車学校等ウェブサイトサーバー）（調査中）</title>
-      <link>https://motoya-educates.co.jp/notice2026/</link>
-      <guid isPermaLink="false">2026-12-22/モトヤエデュケイツ（自動車学校等ウェブサイトサーバー）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>10/29に自動車学校等ウェブサイトの管理画面へ不正ログインされ不正プログラムを設置（同日隔離）。2026/10/29までにフォームから送信された氏名・生年月日・住所・電話・メール・顔写真・運転免許証・住民票（本籍記載含む）・学生証・マイナンバー記載書類の画像等が流出したおそれ。DB接続情報を含む設定ファイルの外部送信と一部画像の削除を確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>八十二長野銀行（諸届Web受付システム）（約4万5,000件（手続き件数））</title>
-      <link>https://www.82bank.co.jp/file.jsp?id=release/2026/pdf/news20261221.pdf</link>
-      <guid isPermaLink="false">2026-12-21/八十二長野銀行（諸届Web受付システム）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>口座開設・住所変更・カード再発行などを受け付ける業務委託先のシステムへの不正アクセスを12/6に検知し停止。12/17に、2024/5/21〜2026/12/6に受け付けた手続き（口座開設は2025/7/14以降）の氏名・住所・電話番号・生年月日・申込情報が閲覧された可能性が判明。うち44先は本人確認書類等も対象。勘定系やインターネットバンキングへの侵入は未確認&lt;br&gt;&lt;br&gt;件数：約4万5,000件（手続き件数）&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>和歌山県立医科大学（経費精算システム／Miletos「SAPPHIRE」経由）（1万2,194件（教職員・学生9,308件、取引先2,886件。重複あり））</title>
-      <link>https://www.wakayama-med.ac.jp/info/osirase.html</link>
-      <guid isPermaLink="false">2026-12-21/和歌山県立医科大学（経費精算システム／Miletos「SAPPHIRE」経由）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>経費精算システムを管理するMiletosが12/11〜13に不正アクセスを受け、退職者を含む教職員・学生の氏名・住所・メールアドレス・所属・職員番号と、取引のある法人・個人の名称・住所・メールアドレス・担当者・電話番号が漏えいした可能性&lt;br&gt;&lt;br&gt;件数：1万2,194件（教職員・学生9,308件、取引先2,886件。重複あり）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Miletos（経費精算・支払処理サービス「SAPPHIRE」「STREAM」）</description>
-    </item>
-    <item>
-      <title>大和証券（ダイワファンドラップオンライン）（243口座）</title>
-      <link>https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf</link>
-      <guid isPermaLink="false">2026-12-21/大和証券（ダイワファンドラップオンライン）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/18に投資一任サービスのシステムで通常の認証を経ない不審なアクセスを確認し、14:41に停止、12/21に再開。本店の顧客の氏名・支店コード・口座番号・担当者名・契約履歴（一部は申込金額・運用開始日）が漏えい。パスワード・暗証番号・住所・電話番号は含まない。調査継続中で件数は変わる可能性&lt;br&gt;&lt;br&gt;件数：243口座&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>AOKIホールディングス（AOKI・ORIHICAの店舗用アカウント・管理画面）（非公表）</title>
-      <link>https://www.release.tdnet.info/inbs/140120261217598739.pdf</link>
-      <guid isPermaLink="false">2026-12-21/AOKIホールディングス（AOKI・ORIHICAの店舗用アカウント・管理画面）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/2公表のアクル経由の件とは別の2件。12/5〜7に公式オンラインショップのシステムの店舗用アカウントに不正ログインされ、店頭で配送サービスを使った注文者・配送先の氏名・住所・電話番号・メールアドレス・注文内容が漏えい。12/6〜7には管理画面のアカウント情報から社員と一部取引先社員の氏名・メールアドレス等も漏えい。カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ベーシック（ferret One・2026年12月の不正アクセス）（1万4,507人分（自社Salesforce。ほか顧客110サイトの連携用認証情報・Salesforceユーザー27人分））</title>
-      <link>https://www.release.tdnet.info/inbs/140120261221500200.pdf</link>
-      <guid isPermaLink="false">2026-12-21/ベーシック（ferret One・2026年12月の不正アクセス）</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>11/27〜12/17にferret Oneの不備を突かれ、外部サービス連携用認証情報が取得され一部顧客の外部環境と自社Salesforceに不正アクセス。12/24の第2報で、認証情報取得は顧客110サイト（ほか非個人情報設定23サイト・Salesforceユーザー27人分）に拡大し、自社Salesforceから顧客・見込み客・従業員計1万4,507人分のメール・活動履歴・問い合わせ履歴・リード等が読み出されたと判明。10月公表の件とは別&lt;br&gt;&lt;br&gt;件数：1万4,507人分（自社Salesforce。ほか顧客110サイトの連携用認証情報・Salesforceユーザー27人分）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
