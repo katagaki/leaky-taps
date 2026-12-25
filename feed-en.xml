@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Zurich Life Japan (My Page / Z-Life and Z-Navi) (1,500,000 records)</title>
+      <link>https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225</link>
+      <guid isPermaLink="false">2026-12-25/チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,500,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
@@ -219,6 +227,62 @@
       <title>Yamanouchi Town (furusato nozei return-gift deliveries, via Sagawa Express) (count undisclosed)</title>
       <link>https://www.town.yamanouchi.nagano.jp/chogai/4775.html</link>
       <guid isPermaLink="false">2026-12-24/山ノ内町（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Infomart (F-Portal / V-Manage restaurant operations platform) (12,500 records)</title>
+      <link>https://corp.infomart.co.jp/news/20261224_6234/</link>
+      <guid isPermaLink="false">2026-12-24/インフォマート（飲食店向け業務支援サービス「F-Portal／V-Manage」）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 12,500&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Tokyo Metropolitan Government (Akachan First childcare goods deliveries, via Sagawa Express) (7,891 records)</title>
+      <link>https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419</link>
+      <guid isPermaLink="false">2026-12-24/東京都（赤ちゃんファーストサイト育児用品等配送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 7,891&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>National Consumer Affairs Center of Japan (training portal, via ODK Solutions) (7,238 records)</title>
+      <link>https://www.kokusen.go.jp/hello/data/kk-20261224.html</link>
+      <guid isPermaLink="false">2026-12-24/国民生活センター（教育研修事業総合サイト／ODKソリューションズ経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 7,238&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>J-Stream (Webinar Stream online event management system) (count undisclosed)</title>
+      <link>https://www.stream.co.jp/news/news-77385/</link>
+      <guid isPermaLink="false">2026-12-24/Ｊストリーム（オンラインイベント管理システム「Webinar Stream」）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Kushiro Town (furusato nozei return-gift deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>http://www.town.kushiro.lg.jp/information/20304/00029/262724581215.html</link>
+      <guid isPermaLink="false">2026-12-24/釧路町（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Central Medical (parcel deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://www.centralmedical.co.jp/info20261224-1/</link>
+      <guid isPermaLink="false">2026-12-24/セントラルメディカル（荷物配送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Nihon Bunka Kagakusha (parcel deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://www.nichibun.co.jp/NEWS/important/news_20261224.html</link>
+      <guid isPermaLink="false">2026-12-24/日本文化科学社（荷物発送／佐川急便経由）</guid>
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
@@ -560,6 +624,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Kaitori Okoku (merchandise deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://okoku.co.jp/inc/news/618</link>
+      <guid isPermaLink="false">2026-12-23/買取王国（商品配送／佐川急便経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Digital Agency (Mynaportal electronic application systems) (count undisclosed)</title>
       <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html</link>
       <guid isPermaLink="false">2026-12-22/デジタル庁（マイナポータル関連システム）</guid>
@@ -734,78 +806,6 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 500&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Yamagata Prefecture (misdirected trade skill test certificate) (1 records)</title>
-      <link>https://www.pref.yamagata.jp/110009/press/r8ginokentei.html</link>
-      <guid isPermaLink="false">2026-12-22/山形県（技能検定合格証書の誤送付）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 1&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Rokinren Bank (Rokin loan application system) (count undisclosed)</title>
-      <link>https://www.rokinren.com/upload/20261222_emergency.pdf</link>
-      <guid isPermaLink="false">2026-12-22/労働金庫連合会（ろうきんローン受付システム）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Hakuyosha (Sendai branch, via Tokyo Otas Landpia Cloud) (3,742 records)</title>
-      <link>https://www.hakuyosha.co.jp/dcms_media/other/261222_%E5%A4%96%E9%83%A8%E5%A7%94%E8%A8%97%E5%85%88%E3%81%8C%E5%8F%97%E3%81%91%E3%81%9F%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E4%BB%99%E5%8F%B0%E6%94%AF%E5%BA%97%E3%81%AE%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
-      <guid isPermaLink="false">2026-12-22/白洋舍（仙台支店／東京オータス「ランドピア運用クラウド」経由）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 3,742&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Tokyo Otas (Landpia Operations Cloud) (count undisclosed)</title>
-      <link>https://otas.co.jp/news/3049/</link>
-      <guid isPermaLink="false">2026-12-22/東京オータス（「ランドピア運用クラウド」）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Mitsubishi Fuso Truck and Bus (Japan website catalog request form) (count undisclosed)</title>
-      <link>https://rocket-boys.co.jp/security-measures-lab/mitsubishi-fuso-catalog-data-breach-sql-injection-20261222/</link>
-      <guid isPermaLink="false">2026-12-22/三菱ふそうトラック・バス（国内向け公式Webサイト・カタログ請求フォーム）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Yamanashi Construction Technology Center (building inspection application system) (10,473 records)</title>
-      <link>https://www.yctc.or.jp/6364</link>
-      <guid isPermaLink="false">2026-12-22/山梨県建設技術センター（確認検査受付システム）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 10,473&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>DCM Holdings (DCM Online and XPRICE, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.dcm-hc.co.jp/news/news_file/file/20261222news.pdf</link>
-      <guid isPermaLink="false">2026-12-22/DCMホールディングス（DCMオンライン・XPRICE／佐川急便経由）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kumamoto City (lost rehabilitation handbooks in internal mail) (2 records)</title>
-      <link>https://www.kab.co.jp/news/article/17154185</link>
-      <guid isPermaLink="false">2026-12-22/熊本市（療育手帳の庁内発送時紛失）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Loss / theft</category>
-      <description>Records affected: 2&lt;br&gt;Cause: Loss / theft</description>
-    </item>
-    <item>
-      <title>macs REALIZ (Yattane! job site) (21,714 records)</title>
-      <link>https://www.macs-realiz.jp/news/%E5%BD%93%E7%A4%BE%E9%81%8B%E5%96%B6%E6%B1%82%E4%BA%BA%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Cyattane%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88</link>
-      <guid isPermaLink="false">2026-12-22/マックス リアライズ（求人サイト「Yattane!」）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 21,714&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

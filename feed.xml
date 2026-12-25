@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）（最大150万件）</title>
+      <link>https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225</link>
+      <guid isPermaLink="false">2026-12-25/チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/22に顧客向けサイト「マイページ/Z-Life」および代理店向けサイト「Z-Navi」への不正アクセスを検知し、同日から両サイトを停止。現・過去の契約者（契約者・被保険者・受取人等）、過去の申込者・資料請求者、生命保険募集人の証券番号・氏名・生年月日・電話番号・住所・メールアドレス・お客さま番号・募集人コード・募集人登録番号などが最大150万件漏えい。口座情報・カード情報・マイナンバー・健康情報等の機微情報の漏えいは未確認&lt;br&gt;&lt;br&gt;件数：最大150万件&lt;br&gt;原因：不正アクセス</description>
+    </item>
     <item>
       <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
@@ -222,6 +230,62 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>12/22に連絡を受け公表。佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便に依頼したふるさと納税返礼品の送り状データ（依頼主・届け先の氏名・住所・電話番号）が流出した可能性。手書き送り状・カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>インフォマート（飲食店向け業務支援サービス「F-Portal／V-Manage」）（最大1万2,500件（アカウント最大1万2,500件、ほか29社の従業員情報最大4,526件・招待情報最大302件・その他136件））</title>
+      <link>https://corp.infomart.co.jp/news/20261224_6234/</link>
+      <guid isPermaLink="false">2026-12-24/インフォマート（飲食店向け業務支援サービス「F-Portal／V-Manage」）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/17夕方〜18日14:34に飲食店向け業務支援サービスの管理基盤「F-Portal」へ不正アクセスがあり、全サービスを緊急停止（12/24再開）。グループ会社Restartz提供の「V-Manage」利用者のアカウント情報最大1万2,500件（氏名・フリガナ・性別・アカウントID等）、29社の従業員情報最大4,526件（氏名・社員番号・雇用区分・役職・所属店舗・メール等）、招待情報最大302件、その他136件（チャット情報・会社/店舗住所・電話等）が流出し、一部データの改ざんも確認。パスワード・口座情報の漏えいはなくカード情報は未保有&lt;br&gt;&lt;br&gt;件数：最大1万2,500件（アカウント最大1万2,500件、ほか29社の従業員情報最大4,526件・招待情報最大302件・その他136件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>東京都（赤ちゃんファーストサイト育児用品等配送／佐川急便経由）（延べ7,891件）</title>
+      <link>https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419</link>
+      <guid isPermaLink="false">2026-12-24/東京都（赤ちゃんファーストサイト育児用品等配送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、12/24に同社から都へ連絡を受け公表。2026/6/21〜9/30に「赤ちゃんファーストポイント交換サイト」で交換・発送された育児用品等（区市町村の広域連携事業分含む）の送り状に記載された配送先の氏名・住所・電話番号延べ7,891件が流出した可能性。現時点で実際の流出は未確認&lt;br&gt;&lt;br&gt;件数：延べ7,891件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>国民生活センター（教育研修事業総合サイト／ODKソリューションズ経由）（最大7,238名）</title>
+      <link>https://www.kokusen.go.jp/hello/data/kk-20261224.html</link>
+      <guid isPermaLink="false">2026-12-24/国民生活センター（教育研修事業総合サイト／ODKソリューションズ経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>研修の受講申込・オンライン配信に使う「教育研修事業総合サイト」を管理するODKソリューションズから12/23に不正アクセスの可能性について報告を受け、同日にサイトを閉鎖し侵入経路を遮断。アカウント登録者や研修受講申込者ら最大7,238名の受講者情報が外部へ漏えいした可能性があり、詳細項目・対象範囲を調査中&lt;br&gt;&lt;br&gt;件数：最大7,238名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ODKソリューションズ</description>
+    </item>
+    <item>
+      <title>Ｊストリーム（オンラインイベント管理システム「Webinar Stream」）（調査中）</title>
+      <link>https://www.stream.co.jp/news/news-77385/</link>
+      <guid isPermaLink="false">2026-12-24/Ｊストリーム（オンラインイベント管理システム「Webinar Stream」）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/22に顧客からの連絡で不審な事象を認識し調査したところ、12/21夕刻からオンラインイベント管理システム「Webinar Stream」へ不正アクセスがあり、保存情報が外部送信されていたことが判明。利用者に関する情報やアンケート回答情報等の流出を確認し、対象システムの一部を停止して具体的な項目・対象顧客・件数を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>釧路町（ふるさと納税返礼品発送／佐川急便経由）（確認中）</title>
+      <link>http://www.town.kushiro.lg.jp/information/20304/00029/262724581215.html</link>
+      <guid isPermaLink="false">2026-12-24/釧路町（ふるさと納税返礼品発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>ふるさと納税返礼品の配送委託事業者から報告を受け公表。佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が預かった返礼品の送り状データ（依頼主・届け先の氏名・住所・電話番号）が流出した可能性。カード情報・パスワード・手書き送り状は対象外で、対象情報の有無・範囲を確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>セントラルメディカル（荷物配送／佐川急便経由）（確認中）</title>
+      <link>https://www.centralmedical.co.jp/info20261224-1/</link>
+      <guid isPermaLink="false">2026-12-24/セントラルメディカル（荷物配送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>一部荷物の配送を委託する佐川急便から通知を受け公表。「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が預かった荷物の送り状データ（依頼主・届け先の氏名・法人名・担当者名・住所・電話番号）が漏えいした可能性。手書き送り状・カード情報・銀行口座・パスワードは含まず、対象者・範囲は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>日本文化科学社（荷物発送／佐川急便経由）（調査中）</title>
+      <link>https://www.nichibun.co.jp/NEWS/important/news_20261224.html</link>
+      <guid isPermaLink="false">2026-12-24/日本文化科学社（荷物発送／佐川急便経由）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>12/21に佐川急便から対象に含まれる旨の報告を受け公表。「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便に預けた荷物の送り状データ（届け先・依頼主の氏名・住所・電話番号）が漏えいした可能性。販売代理店への連絡に加え、販売代理店以外の対象範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
     </item>
     <item>
       <title>名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）（最大約3万件）</title>
@@ -560,6 +624,14 @@
       <description>佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が預かったふるさと納税返礼品の送り状データ（依頼主・届け先の氏名・住所・電話番号）が漏えいしたかを調査中。カード情報・パスワード・銀行口座情報は含まない&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
     </item>
     <item>
+      <title>買取王国（商品配送／佐川急便経由）（確認中）</title>
+      <link>https://okoku.co.jp/inc/news/618</link>
+      <guid isPermaLink="false">2026-12-23/買取王国（商品配送／佐川急便経由）</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>12/21に佐川急便から対象に含まれる旨の連絡を受け公表。「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便に配送を委託した荷物の送り状データ（依頼主・届け先の氏名・住所・電話番号）が漏えいした可能性。カード情報・パスワード・手書き送り状は対象外で、自社関係件数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
       <title>デジタル庁（マイナポータル関連システム）（調査中）</title>
       <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html</link>
       <guid isPermaLink="false">2026-12-22/デジタル庁（マイナポータル関連システム）</guid>
@@ -734,78 +806,6 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/14頃から寄宿舎給食管理システムが起動不能となり、事業者（NTT西日本中国支店）の現地調査でファイル書き換えや不正プログラム感染などのサイバー攻撃が判明。12/17から同中高のネットワークを停止。サーバーのソフトウェア脆弱性が疑われ、寄宿舎を利用する生徒・職員（卒業生含む）約500人の氏名・システム内IDとパスワード・入寮期間・欠食の有無が漏えいしたおそれ&lt;br&gt;&lt;br&gt;件数：約500人（卒業生含む）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>山形県（技能検定合格証書の誤送付）（1名分）</title>
-      <link>https://www.pref.yamagata.jp/110009/press/r8ginokentei.html</link>
-      <guid isPermaLink="false">2026-12-22/山形県（技能検定合格証書の誤送付）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>設定不備・人為的ミス</category>
-      <description>9/25に産業労働部雇用・産業人材育成課が技能実習生の技能検定合格証書を別の監理団体へ誤郵送し、12/3に誤送付先からの連絡で発覚。合格者1名分の氏名・生年月日・技能士番号・証書番号・等級・職種・試験科目・技能士の名称が漏えい。12/4に回収済み&lt;br&gt;&lt;br&gt;件数：1名分&lt;br&gt;原因：設定不備・人為的ミス</description>
-    </item>
-    <item>
-      <title>労働金庫連合会（ろうきんローン受付システム）（調査中）</title>
-      <link>https://www.rokinren.com/upload/20261222_emergency.pdf</link>
-      <guid isPermaLink="false">2026-12-22/労働金庫連合会（ろうきんローン受付システム）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/15 13:53から緊急システムメンテナンスで停止していた「ろうきんローン受付システム」について、12/22に外部からの不正アクセスの痕跡を確認したと公表。現時点で個人情報・取引情報の外部持ち出しや漏えい、不正利用は未確認だが、外部専門機関と連携し侵入経路や影響範囲を調査中で、安全確認までサービス停止を継続&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>白洋舍（仙台支店／東京オータス「ランドピア運用クラウド」経由）（最大3,742件）</title>
-      <link>https://www.hakuyosha.co.jp/dcms_media/other/261222_%E5%A4%96%E9%83%A8%E5%A7%94%E8%A8%97%E5%85%88%E3%81%8C%E5%8F%97%E3%81%91%E3%81%9F%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E4%BB%99%E5%8F%B0%E6%94%AF%E5%BA%97%E3%81%AE%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
-      <guid isPermaLink="false">2026-12-22/白洋舍（仙台支店／東京オータス「ランドピア運用クラウド」経由）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>仙台支店で工場入出荷システムに利用する外部サービス「ランドピア専用クラウド」（提供：東京オータス）のサーバーが12/10〜11にWebサーバーの脆弱性を突かれた不正アクセスを受け（12/18報告）、仙台支店の顧客情報最大3,742件（氏名・住所・電話番号・明細情報）が漏えいした可能性。カード等の決済情報は含まず、他支店への影響もなし&lt;br&gt;&lt;br&gt;件数：最大3,742件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：東京オータス（「ランドピア運用クラウド」）</description>
-    </item>
-    <item>
-      <title>東京オータス（「ランドピア運用クラウド」）（調査中）</title>
-      <link>https://otas.co.jp/news/3049/</link>
-      <guid isPermaLink="false">2026-12-22/東京オータス（「ランドピア運用クラウド」）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/10未明〜11未明にクリーニング向け等のクラウドサービス「ランドピア運用クラウド」のサーバーの一部がWebサーバーソフトウェアの脆弱性（12/11修正プログラム公表）を突かれ不正アクセスを受けた。業務システムに登録された顧客情報が閲覧・取得された可能性を否定できず調査中。ランサムウェア暗号化・改ざん・システム停止は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>三菱ふそうトラック・バス（国内向け公式Webサイト・カタログ請求フォーム）（非公表）</title>
-      <link>https://rocket-boys.co.jp/security-measures-lab/mitsubishi-fuso-catalog-data-breach-sql-injection-20261222/</link>
-      <guid isPermaLink="false">2026-12-22/三菱ふそうトラック・バス（国内向け公式Webサイト・カタログ請求フォーム）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/3〜4に日本国内向け公式Webサイトの製品カタログ請求フォームの脆弱性を突くSQLインジェクション攻撃を受け（12/4検知・遮断、12/9漏えい確認）、2022/1/14〜2026/4/9にカタログを請求した利用者の氏名・フリガナ・住所・電話番号・メールアドレス・会社名・部署名・トラック保有状況や購入予定・問い合わせ内容が漏えい。カード情報は収集しておらず対象外&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>山梨県建設技術センター（確認検査受付システム）（約1万473件（建築確認申請書等約1万件・電子申請利用者473件））</title>
-      <link>https://www.yctc.or.jp/6364</link>
-      <guid isPermaLink="false">2026-12-22/山梨県建設技術センター（確認検査受付システム）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/17にサーバーへの不正アクセスを確認しシステムを停止、12/21に漏えいを確認。2018/2/1〜2026/12/14に登録された電子申請利用者の情報473件（氏名・住所・電話番号・メールアドレス・FAX番号・ログインID）と、建築確認申請書等の記載事項約1万件（建築主・代理者・設計者・監理者の氏名・住所・電話番号、建物の地名地番・構造・規模・用途、工事予定日等）が漏えい&lt;br&gt;&lt;br&gt;件数：約1万473件（建築確認申請書等約1万件・電子申請利用者473件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>DCMホールディングス（DCMオンライン・XPRICE／佐川急便経由）（調査中）</title>
-      <link>https://www.dcm-hc.co.jp/news/news_file/file/20261222news.pdf</link>
-      <guid isPermaLink="false">2026-12-22/DCMホールディングス（DCMオンライン・XPRICE／佐川急便経由）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>配送を委託していた佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、12/21に佐川急便から報告を受け公表。2026/6/21〜9/30に「DCMオンライン」「XPRICE」で購入し佐川急便で発送された荷物の送り状に記載された氏名・住所・電話番号・送り状番号が漏えいした可能性。カード情報・パスワードは含まず、件数は確認中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>熊本市（療育手帳の庁内発送時紛失）（2人分）</title>
-      <link>https://www.kab.co.jp/news/article/17154185</link>
-      <guid isPermaLink="false">2026-12-22/熊本市（療育手帳の庁内発送時紛失）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>9月に障がい者福祉相談所が作成した知的障がい者向け療育手帳2人分（氏名・住所等記載）を庁内便で西区役所福祉課へ発送後、所在不明となり12月に未交付が発覚。庁内での集配のため外部流出の可能性は極めて低いとしており、対象者へ謝罪・再交付済み&lt;br&gt;&lt;br&gt;件数：2人分&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>マックス リアライズ（求人サイト「Yattane!」）（2万1,714件（退会済み含む））</title>
-      <link>https://www.macs-realiz.jp/news/%E5%BD%93%E7%A4%BE%E9%81%8B%E5%96%B6%E6%B1%82%E4%BA%BA%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Cyattane%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88</link>
-      <guid isPermaLink="false">2026-12-22/マックス リアライズ（求人サイト「Yattane!」）</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/11からの点検停止中の過去ログ調査で12/14に発覚。7/14〜10/1にシステムの脆弱性を突く断続的な不正データ読み出し、10/20〜21に管理画面への不正ログインとデータ閲覧・取得があり、10/21までの会員（管理不備で残存していた退会・削除依頼済み含む）・非会員応募者・就業者の氏名・住所・電話・メール・生年月日・性別・職務経歴・応募選考履歴・ログインIDとパスワード等2万1,714件が漏えいした可能性。カード・口座・マイナンバーは保有せず対象外&lt;br&gt;&lt;br&gt;件数：2万1,714件（退会済み含む）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
