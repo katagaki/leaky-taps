@@ -232,6 +232,70 @@
       <description>12/25に公式サイトへの不正アクセスを確認し一時閉鎖。原因および個人情報への影響の有無を調査中。同サイト上でオーケークラブ会員・ネットスーパー会員・会員カードアプリの個人情報は保有していないとしている&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>ゆうちょ銀行（ゆうちょの国際送金）（最大約4.5万名（漏えい確認済み：送金人379名・受取人360名））</title>
+      <link>https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf</link>
+      <guid isPermaLink="false">2026-12-25/ゆうちょ銀行（ゆうちょの国際送金）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/20〜21にWeb申し込みの国際送金サービス「ゆうちょの国際送金」への不正アクセスがあり、12/24に判明し外部通信を遮断・サービスを一時停止。利用登録者約4.5万名と受取人が対象となる可能性があり、送金人379名（アルファベット氏名・住所・口座番号・電話番号）と受取人360名（アルファベット氏名・住所・受取銀行・送金内容・口座番号）の漏えいを確認。口座残高・暗証番号・パスワードの漏えいや不正送金は未確認&lt;br&gt;&lt;br&gt;件数：最大約4.5万名（漏えい確認済み：送金人379名・受取人360名）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>東京大学（データ活用社会創成プラットフォーム「mdx I」）（利用者情報888名（うち個人情報454名・認証情報53件・研究データ15件））</title>
+      <link>https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html</link>
+      <guid isPermaLink="false">2026-12-25/東京大学（データ活用社会創成プラットフォーム「mdx I」）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>情報基盤センターが運用する研究データ基盤「データ活用社会創成プラットフォーム（mdx I）」で12/8にシステムの脆弱性に起因する外部からの不正アクセスが発生し、12/9に認証情報を無効化・一部サービスを停止。12/22時点の調査で、プロジェクト管理者名（ユーザ名・所属プロジェクト名）888名分、個人情報454名分（氏名・メール・電話・所属・役職・所属先所在地の全部または一部）、認証情報53件、研究データ15件（全224件中）の漏えいまたは漏えいの可能性を確認。研究データの改竄や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：利用者情報888名（うち個人情報454名・認証情報53件・研究データ15件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>EPSホールディングス（採用応募者情報／TalentX経由）（554名（EPSホールディングス553名・イーピーエス1名））</title>
+      <link>https://www.eps-holdings.co.jp/news/detail/20261225154934.html</link>
+      <guid isPermaLink="false">2026-12-25/EPSホールディングス（採用応募者情報／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>TalentXが提供する採用候補者管理システム「MyTalent CRM」への不正アクセス（12/20確認・12/24報告受領）により、2024年4月期採用以降のイーピーエス・EPLink・EPファーマラインの新卒応募者およびEPNextSキャリア登録者553名（氏名・メール・電話・生年月日・性別・登録時入力情報等）と、イーピーエスが「MyTalentRefer」に登録した1名（メールアドレス）の計554名の個人情報が漏えい。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：554名（EPSホールディングス553名・イーピーエス1名）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>中国電力（発電者マイページ／サービス提供会社経由）（約350件）</title>
+      <link>https://www.energia.co.jp/assets/info/2026/info20261225.pdf</link>
+      <guid isPermaLink="false">2026-12-25/中国電力（発電者マイページ／サービス提供会社経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>太陽光発電等の売電契約者向けWEBサービス「発電者マイページ」のサービス提供会社が第三者による不正アクセスを受け、登録顧客の個人情報約350件（契約番号・契約名義・受電地点特定番号・インボイス登録番号・メールアドレス・ログインID・購入電力量/購入料金実績・発電設備住所/出力/設備認定ID/受給開始日/検針日）が外部に流出した可能性。銀行口座情報は含まず、提供会社がサービスを停止。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：約350件&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>日本自動車連盟（採用タレントプール／TalentX経由）（255件）</title>
+      <link>https://jaf.or.jp/common/news/2026/20261225-001</link>
+      <guid isPermaLink="false">2026-12-25/日本自動車連盟（採用タレントプール／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>採用活動用のタレントプール管理を委託するTalentXの採用候補者管理システム「MyTalent CRM」への不正アクセス（12/20確認・12/24漏えい確認）により、キャリア登録希望者・アルムナイ採用対象者・新卒採用辞退者のうち登録希望者255件の氏名・メールアドレス・生年月日・性別・電話番号・登録時入力内容が外部に漏えい。JAFとTalentX連名で個人情報保護委員会へ報告&lt;br&gt;&lt;br&gt;件数：255件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>九州フィナンシャルグループ（アルムナイ・キャリア登録／TalentX経由）（178名）</title>
+      <link>https://www.kyushu-fg.co.jp/cmn_sorry/pdf/News1225_2.pdf</link>
+      <guid isPermaLink="false">2026-12-25/九州フィナンシャルグループ（アルムナイ・キャリア登録／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>アルムナイ登録・キャリア登録の運営に利用するTalentXの「MyTalent CRM」への不正アクセスにより、「KFGグループアルムナイ・キャリア登録」に登録していた178名の氏名・メールアドレス・電話番号・生年月日・職務経歴等が外部に漏えい。利用を停止し対象者へ個別連絡を実施。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：178名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>赤磐市（体育施設定期利用団体向けメール誤送信）（45件）</title>
+      <link>https://news.ksb.co.jp/article/17164075</link>
+      <guid isPermaLink="false">2026-12-25/赤磐市（体育施設定期利用団体向けメール誤送信）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>設定不備・人為的ミス</category>
+      <description>12/22に市職員が体育施設定期利用団体へ一斉メールを送信した際、BCCとすべき宛先をCCで送信し、個人名とメールアドレス45件が他の受信者から閲覧可能な状態となり漏えい（同日受信者からの連絡で判明）。追跡調査の結果、12/8・12・15・18・22にも同様の誤送信が確認された&lt;br&gt;&lt;br&gt;件数：45件&lt;br&gt;原因：設定不備・人為的ミス</description>
+    </item>
+    <item>
+      <title>日本野球機構（NPBオフィシャルオンラインショップ配送／佐川急便経由）（非公表）</title>
+      <link>https://npb.jp/news/detail/20261225_01.html</link>
+      <guid isPermaLink="false">2026-12-25/日本野球機構（NPBオフィシャルオンラインショップ配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>NPBオフィシャルオンラインショップ（運営会社経由）の配送委託先である佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便を通じて発送された商品の届け先氏名・住所・電話番号が流出した可能性。カード情報・パスワードは含まず、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
       <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -742,70 +806,6 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>リソルHD連結子会社が運営する会員サイト「メンバーズナビ」が12/12〜14に不正アクセスを受け12/15から停止。メールアドレス24万7,662件とデジタルギフト（QUOカードPay）関連情報1万1,753件が漏えいした可能性が高く、約400ID・最大500万円程度の不正利用を確認（全額補償予定）。氏名・生年月日・住所・電話番号・ログインID・パスワード等も漏えいの可能性を否定できない状況。カード情報は対象外&lt;br&gt;&lt;br&gt;件数：24万7,662件（メールアドレス。QUOカードPay関連1万1,753件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>東海市教育委員会（市立小中学校の学習用Microsoft 365）（約1,600件）</title>
-      <link>https://www.city.tokai.aichi.jp/_res/projects/default_project/_page_/001/011/122/26122301.pdf</link>
-      <guid isPermaLink="false">2026-12-23/東海市教育委員会（市立小中学校の学習用Microsoft 365）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>市立小中学校の学習用端末で利用するMicrosoft 365アカウントへの不正アクセスがあり（12/21に保守委託業者から連絡）、一部児童生徒の氏名・学校名・学年・学級とMicrosoftアカウントのID・パスワード約1,600件が漏えい。接続を遮断し全児童生徒のパスワードを変更済み&lt;br&gt;&lt;br&gt;件数：約1,600件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>群馬県教育委員会（県立桐生工業高校・県立勢多農林高校の設定誤り）（637名（桐生工業高：生徒145名・保護者等410名、勢多農林高：生徒82名））</title>
-      <link>https://www.pref.gunma.jp/site/houdou/788138.html</link>
-      <guid isPermaLink="false">2026-12-23/群馬県教育委員会（県立桐生工業高校・県立勢多農林高校の設定誤り）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>設定不備・人為的ミス</category>
-      <description>県立桐生工業高校で修学旅行の引率教員用メッセージアプリの公開型グループチャット設定を誤り12/2〜10に外部閲覧可能（外部7名が閲覧形跡）となり2年生145名のクラス・出席番号・氏名、保護者等410名の緊急連絡先、生徒2名の画像が漏えいの可能性。また県立勢多農林高校でクラウドアンケートに誤って2年生全員へ編集権限を付与し11/25〜12/11に生徒82名分の心身の状況等の回答が閲覧可能に&lt;br&gt;&lt;br&gt;件数：637名（桐生工業高：生徒145名・保護者等410名、勢多農林高：生徒82名）&lt;br&gt;原因：設定不備・人為的ミス</description>
-    </item>
-    <item>
-      <title>フューチャーイン（法人向け生成AIサービス「KeepMIRAI」）（401ファイル（ファイル名取得1,000件））</title>
-      <link>https://www.futureinn.co.jp/news/1002014.html</link>
-      <guid isPermaLink="false">2026-12-23/フューチャーイン（法人向け生成AIサービス「KeepMIRAI」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/17夜間に生成AIサービス「KeepMIRAI」へ第三者による不正アクセスがあり12/18に検知・サービス停止。チャットに添付されたファイルのファイル名1,000件が取得され、うち401ファイルがダウンロードされたことを確認。ログ上のファイル名から個人情報・機密情報を含むと推測されるファイルが数件あり該当顧客を特定中&lt;br&gt;&lt;br&gt;件数：401ファイル（ファイル名取得1,000件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>令和健康科学大学（学務システム「CampusMagic」）（調査中）</title>
-      <link>https://www.rhs-u.ac.jp/news/2026/12/6257/</link>
-      <guid isPermaLink="false">2026-12-23/令和健康科学大学（学務システム「CampusMagic」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>学務システム「CampusMagic」への第三者による不正アクセスを12/15夜間に確認しサーバーを緊急停止（12/18より学内ネットワーク限定で暫定稼働）。現時点で個人情報の外部流出は未確認だが可能性を否定できず、システム提供会社等と原因・影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>エイチ・アイ・エス（HISフランス法人・欧州ホテル予約管理システム）（最大約56万件）</title>
-      <link>https://www.his.co.jp/assets/n_co_20261223.pdf</link>
-      <guid isPermaLink="false">2026-12-23/エイチ・アイ・エス（HISフランス法人・欧州ホテル予約管理システム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>ランサムウェア</category>
-      <description>フランス現地法人のホテル予約管理システム（外部委託事業者が開発・運営）の一部サーバーが12/12に不正アクセスを受けデータが暗号化（12/14までに全サーバーを遮断）。アルファベット氏名・性別・年齢・ホテル予約時特記事項が最大約56万件流出のおそれ。メール・住所・電話番号・カード情報・パスポート情報は含まず、現時点で外部流出の事実は未確認&lt;br&gt;&lt;br&gt;件数：最大約56万件&lt;br&gt;原因：ランサムウェア</description>
-    </item>
-    <item>
-      <title>ハッカズーク（アルムナイ専門サービス「オフィシャル・アルムナイ」）（約6万人（ほか承認待ち7人））</title>
-      <link>https://rocket-boys.co.jp/security-measures-lab/hackazouk-official-alumni-cyberattack-data-breach-60000-20261223/</link>
-      <guid isPermaLink="false">2026-12-23/ハッカズーク（アルムナイ専門サービス「オフィシャル・アルムナイ」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/22に退職者ネットワークサービス「オフィシャル・アルムナイ」への不正アクセスを検知しサービス全機能を停止（年内は停止継続）。退会済みを含む登録ユーザー約6万人と登録承認待ち7人の個人情報（氏名・メールアドレス・登録先企業名等）が漏えいしたおそれ。カード情報・口座情報・要配慮個人情報・特定個人情報は未保有&lt;br&gt;&lt;br&gt;件数：約6万人（ほか承認待ち7人）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>エフ・コード（旧チャットボットサービス「hachidori basic」等）（想定8,383件（登録メールアドレス。ほかアップロードファイル・旧問い合わせ等調査中））</title>
-      <link>https://f-code.co.jp/news/news_2237/</link>
-      <guid isPermaLink="false">2026-12-23/エフ・コード（旧チャットボットサービス「hachidori basic」等）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>2025/10/1に提供終了した「hachidori basic」のデータ保管ストレージが12/17未明に不正アクセスを受け、データの参照・変更・削除が発生（12/18未明までにアクセス権限を無効化）。残存していた登録メールアドレス想定8,383件やアップロードファイル、管理画面エラー報告フォーム（hachidori plus含む）・旧問い合わせフォーム（2023年まで公開）の企業担当者連絡先等が漏えいしたおそれ。ログインパスワード・カード情報は未保存&lt;br&gt;&lt;br&gt;件数：想定8,383件（登録メールアドレス。ほかアップロードファイル・旧問い合わせ等調査中）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ヘルスケアテクノロジーズ（ヘルスケアアプリ「HELPO」業務系システム）（4,304件（メールアドレス4,304件、うち電話番号62件））</title>
-      <link>https://healthcare-tech.co.jp/news/20261223</link>
-      <guid isPermaLink="false">2026-12-23/ヘルスケアテクノロジーズ（ヘルスケアアプリ「HELPO」業務系システム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>ソフトバンク子会社。12/20夜間にサービス運営・管理用の業務系システムへの不正アクセスを検知し、顧客のメールアドレス4,304件（うち62件は電話番号も）の漏えいと、正規メールアドレスを使った不正メール18件の送信を確認。健康医療相談や診療情報等の健康・医療情報は保管されておらず漏えい未確認。安全性確認のため「HELPO」および関連サービスを一時停止&lt;br&gt;&lt;br&gt;件数：4,304件（メールアドレス4,304件、うち電話番号62件）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>

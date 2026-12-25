@@ -232,6 +232,70 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Japan Post Bank (International Remittance Web Service) (45,000 records)</title>
+      <link>https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf</link>
+      <guid isPermaLink="false">2026-12-25/ゆうちょ銀行（ゆうちょの国際送金）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 45,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>University of Tokyo (mdx I research data platform) (888 records)</title>
+      <link>https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html</link>
+      <guid isPermaLink="false">2026-12-25/東京大学（データ活用社会創成プラットフォーム「mdx I」）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 888&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>EPS Holdings (job applicant data, via TalentX) (554 records)</title>
+      <link>https://www.eps-holdings.co.jp/news/detail/20261225154934.html</link>
+      <guid isPermaLink="false">2026-12-25/EPSホールディングス（採用応募者情報／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 554&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Chugoku Electric Power (Power Generator My Page, via service provider) (350 records)</title>
+      <link>https://www.energia.co.jp/assets/info/2026/info20261225.pdf</link>
+      <guid isPermaLink="false">2026-12-25/中国電力（発電者マイページ／サービス提供会社経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 350&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>JAF (recruitment talent pool, via TalentX) (255 records)</title>
+      <link>https://jaf.or.jp/common/news/2026/20261225-001</link>
+      <guid isPermaLink="false">2026-12-25/日本自動車連盟（採用タレントプール／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 255&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kyushu Financial Group (alumni and career registration, via TalentX) (178 records)</title>
+      <link>https://www.kyushu-fg.co.jp/cmn_sorry/pdf/News1225_2.pdf</link>
+      <guid isPermaLink="false">2026-12-25/九州フィナンシャルグループ（アルムナイ・キャリア登録／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 178&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Akaiwa City (email misdirection to sports facility user groups) (45 records)</title>
+      <link>https://news.ksb.co.jp/article/17164075</link>
+      <guid isPermaLink="false">2026-12-25/赤磐市（体育施設定期利用団体向けメール誤送信）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 45&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>Nippon Professional Baseball (NPB official online shop deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://npb.jp/news/detail/20261225_01.html</link>
+      <guid isPermaLink="false">2026-12-25/日本野球機構（NPBオフィシャルオンラインショップ配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -742,70 +806,6 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 247,662&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Tokai City Board of Education (school Microsoft 365 accounts) (1,600 records)</title>
-      <link>https://www.city.tokai.aichi.jp/_res/projects/default_project/_page_/001/011/122/26122301.pdf</link>
-      <guid isPermaLink="false">2026-12-23/東海市教育委員会（市立小中学校の学習用Microsoft 365）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,600&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Gunma Prefectural Board of Education (Kiryu Technical HS &amp; Seta Agricultural and Forestry HS) (637 records)</title>
-      <link>https://www.pref.gunma.jp/site/houdou/788138.html</link>
-      <guid isPermaLink="false">2026-12-23/群馬県教育委員会（県立桐生工業高校・県立勢多農林高校の設定誤り）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 637&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Futureinn (KeepMIRAI enterprise generative AI service) (401 records)</title>
-      <link>https://www.futureinn.co.jp/news/1002014.html</link>
-      <guid isPermaLink="false">2026-12-23/フューチャーイン（法人向け生成AIサービス「KeepMIRAI」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 401&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Reiwa Health Sciences University (CampusMagic academic system) (count undisclosed)</title>
-      <link>https://www.rhs-u.ac.jp/news/2026/12/6257/</link>
-      <guid isPermaLink="false">2026-12-23/令和健康科学大学（学務システム「CampusMagic」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>H.I.S. (France subsidiary European hotel reservation system) (560,000 records)</title>
-      <link>https://www.his.co.jp/assets/n_co_20261223.pdf</link>
-      <guid isPermaLink="false">2026-12-23/エイチ・アイ・エス（HISフランス法人・欧州ホテル予約管理システム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Ransomware</category>
-      <description>Records affected: 560,000&lt;br&gt;Cause: Ransomware</description>
-    </item>
-    <item>
-      <title>Hackazouk (Official-Alumni.com) (60,000 records)</title>
-      <link>https://rocket-boys.co.jp/security-measures-lab/hackazouk-official-alumni-cyberattack-data-breach-60000-20261223/</link>
-      <guid isPermaLink="false">2026-12-23/ハッカズーク（アルムナイ専門サービス「オフィシャル・アルムナイ」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 60,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>f-code (legacy hachidori basic chatbot storage) (8,383 records)</title>
-      <link>https://f-code.co.jp/news/news_2237/</link>
-      <guid isPermaLink="false">2026-12-23/エフ・コード（旧チャットボットサービス「hachidori basic」等）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 8,383&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Healthcare Technologies (HELPO app operational system) (4,304 records)</title>
-      <link>https://healthcare-tech.co.jp/news/20261223</link>
-      <guid isPermaLink="false">2026-12-23/ヘルスケアテクノロジーズ（ヘルスケアアプリ「HELPO」業務系システム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 4,304&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
