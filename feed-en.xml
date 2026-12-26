@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Intermestic (Zoff deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://www.zoff.com/news/20261226-9415/</link>
+      <guid isPermaLink="false">2026-12-26/インターメスティック（Zoff・商品配送／佐川急便経由）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
     <item>
       <title>Zurich Life Japan (My Page / Z-Life and Z-Navi) (1,500,000 records)</title>
       <link>https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225</link>
@@ -328,6 +336,46 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>TOTO (TOTO Highliving delivery management server) (4,493 records)</title>
+      <link>https://jp.toto.com/importantnews/info20261225_1/</link>
+      <guid isPermaLink="false">2026-12-25/TOTO（TOTOハイリビング配送管理サーバー）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 4,493&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Japan Gymnastics Association (JGA-WEB electronic barcode payment, via Densan System) (76 records)</title>
+      <link>https://jpn-gym.or.jp/news/news-11664/</link>
+      <guid isPermaLink="false">2026-12-25/日本体操協会（「JGA-WEB」電子バーコード決済／電算システム経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 76&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>JASSO (study-abroad survey and event system, via Coresoft) (21 records)</title>
+      <link>https://www.jasso.go.jp/news/1218777_1579.html</link>
+      <guid isPermaLink="false">2026-12-25/日本学生支援機構（留学関連調査・イベント等システム／コアソフト経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 21&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>TOTO (catalog and print deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://jp.toto.com/importantnews/info20261225_2/</link>
+      <guid isPermaLink="false">2026-12-25/TOTO（カタログ・印刷物等配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Rescue Now (external business system, via Basic ferret One) (count undisclosed)</title>
+      <link>https://www.rescuenow.co.jp/release/20261225</link>
+      <guid isPermaLink="false">2026-12-25/レスキューナウ（業務利用の外部システム／ベーシック「ferret One」経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -640,6 +688,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Benesse Corporation (member sites / all digital services suspended) (count undisclosed)</title>
+      <link>https://faq.benesse.co.jp/info_and_news/show/1854?site_domain=help</link>
+      <guid isPermaLink="false">2026-12-24/ベネッセコーポレーション（一部会員サイト・全デジタルサービス停止）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Nagoya Railroad (Densha Tabi and other travel packages, via Meitetsu World Travel) (30,000 records)</title>
       <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
       <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
@@ -750,62 +806,6 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 15,540&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Japan Football Association (JFA Media Channel, coach e-learning and other sites) (4,414 records)</title>
-      <link>https://www.jfa.jp/news/00037203/</link>
-      <guid isPermaLink="false">2026-12-23/日本サッカー協会（JFAメディアチャンネル・指導者向けEラーニング等）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 4,414&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Cover Corp (Notion AI, via Fireworks AI) (784 records)</title>
-      <link>https://cover-corp.com/news/detail/c2026122301</link>
-      <guid isPermaLink="false">2026-12-23/カバー（Notion AI／Fireworks AI経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 784&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Tohoku Electric Power Frontier (my Frontier member website) (337 records)</title>
-      <link>https://www.tohoku-epco.co.jp/news/normal/1249440_2558.html</link>
-      <guid isPermaLink="false">2026-12-23/東北電力フロンティア（会員Webサイト「myフロンティア」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 337&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Mediagene (CoSTORY and Giz-Yatai, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.mediagene.co.jp/news/20261223-sagawa-security-incident</link>
-      <guid isPermaLink="false">2026-12-23/メディアジーン（CoSTORY・ギズ屋台／佐川急便経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kyoto City (Kyoto Point voucher and starter kit deliveries, via Sagawa Express) (20,000 records)</title>
-      <link>https://www.city.kyoto.lg.jp/bunshi/page/0000361222.html</link>
-      <guid isPermaLink="false">2026-12-23/京都市（京都ポイント現物支給商品券・参加店舗スターターキット配送／佐川急便経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 20,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Accea (online print submission system) (980 records)</title>
-      <link>https://www.accea.co.jp/news/14582</link>
-      <guid isPermaLink="false">2026-12-23/アクセア（印刷物等制作WEB入稿システム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 980&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Core Concept Technologies (cloud environment and internal collaboration platform) (count undisclosed)</title>
-      <link>https://tdnet-pdf.kabutan.jp/20261223/140120261223501825.pdf</link>
-      <guid isPermaLink="false">2026-12-23/コアコンセプト・テクノロジー（クラウド環境・社内情報共有基盤等）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

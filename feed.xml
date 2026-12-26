@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>インターメスティック（Zoff・商品配送／佐川急便経由）（非公表）</title>
+      <link>https://www.zoff.com/news/20261226-9415/</link>
+      <guid isPermaLink="false">2026-12-26/インターメスティック（Zoff・商品配送／佐川急便経由）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>配送業務を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、12/25に報告を受け公表。2026/6/21〜9/30に佐川急便へ配送委託した荷物の送り状データ（氏名・住所・電話番号）が外部に流出した可能性。カード情報・パスワード・手書き送り状は対象外&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
     <item>
       <title>チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）（最大150万件）</title>
       <link>https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225</link>
@@ -328,6 +336,46 @@
       <description>Power Plate（パワープレート）等の商品配送に利用する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便を通じて発送した荷物の送り状データ（依頼主・届け先の氏名・住所・電話番号）が外部に流出した可能性。カード情報・パスワード・手書き送り状は含まず、佐川急便にて対象を確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
     </item>
     <item>
+      <title>TOTO（TOTOハイリビング配送管理サーバー）（4,493名（システムキッチン配送先1,619名・他荷主配送先2,874名））</title>
+      <link>https://jp.toto.com/importantnews/info20261225_1/</link>
+      <guid isPermaLink="false">2026-12-25/TOTO（TOTOハイリビング配送管理サーバー）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/10、グループ会社のTOTOハイリビングが管理する商品配送管理サーバーでソフトウェアの脆弱性を悪用した不正アクセスを検知し遮断。同日午前5時半頃に2017年5月〜2024年3月手配のクリナップロジスティクス協同配送関連データから、システムキッチン届け先1,619名と他の荷主の届け先2,874名の計4,493名分の氏名・住所・電話番号が外部に漏えい。出荷・配送や他システムへの影響や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：4,493名（システムキッチン配送先1,619名・他荷主配送先2,874名）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>日本体操協会（「JGA-WEB」電子バーコード決済／電算システム経由）（76件（71名））</title>
+      <link>https://jpn-gym.or.jp/news/news-11664/</link>
+      <guid isPermaLink="false">2026-12-25/日本体操協会（「JGA-WEB」電子バーコード決済／電算システム経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>「JGA-WEB」で利用する電算システムの電子バーコード決済サービスで、12/10〜11にアクセス制限不備の公開ディレクトリ内の入金情報連携ログ（10/26および12/8〜11分）が第三者にダウンロードされ、12/18に当協会分を特定。利用者76件（71名）の氏名・電話番号・注文管理ID・注文番号・決済金額・支払期限・決済用URL・ショップ名等が漏えい。カード情報・口座・パスワード・メール・住所等は含まず&lt;br&gt;&lt;br&gt;件数：76件（71名）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：電算システム（決済ゲートウェイサーバー）</description>
+    </item>
+    <item>
+      <title>日本学生支援機構（留学関連調査・イベント等システム／コアソフト経由）（21件（メールアドレス））</title>
+      <link>https://www.jasso.go.jp/news/1218777_1579.html</link>
+      <guid isPermaLink="false">2026-12-25/日本学生支援機構（留学関連調査・イベント等システム／コアソフト経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>留学に関する各種調査・アンケート・イベント等で利用し運営を委託するコアソフト管理のシステムで12/11に不正アクセスが発覚し、外部接続を遮断・認証情報を無効化。調査の結果、同システムで使用されたメールアドレス21件が外部から閲覧され漏えいしたことを確認。給付・貸与・返還等の奨学金事業および留学奨学金情報は別管理のため影響なし&lt;br&gt;&lt;br&gt;件数：21件（メールアドレス）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：コアソフト</description>
+    </item>
+    <item>
+      <title>TOTO（カタログ・印刷物等配送／佐川急便経由）（確認中）</title>
+      <link>https://jp.toto.com/importantnews/info20261225_2/</link>
+      <guid isPermaLink="false">2026-12-25/TOTO（カタログ・印刷物等配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>直接またはジェイリンク・アイティーエムを通じて配送を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、12/21〜22に連絡を受け公表。2026/6/21〜9/30に佐川急便でカタログ・ツール・印刷物等を発送した届け先の氏名（法人名・担当者名）・住所・電話番号が流出した可能性。対象件数は関係各社と確認中。カード情報・パスワードは含まず、同日公表の配送管理サーバー事案とは別&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>レスキューナウ（業務利用の外部システム／ベーシック「ferret One」経由）（非公表）</title>
+      <link>https://www.rescuenow.co.jp/release/20261225</link>
+      <guid isPermaLink="false">2026-12-25/レスキューナウ（業務利用の外部システム／ベーシック「ferret One」経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>ベーシック提供の「ferret One」から外部システム連携用認証情報（APIキー）が第三者に不正取得され、12/17に連携先外部システムから顧客情報（氏名・メール・電話・住所・部署・役職等）・所属先情報（企業名・所在地・法人番号等）・営業情報（案件名・取引条件・営業記録等）・自社従業員情報（氏名・メール・所属等）が読み取られ漏えい（12/21に認証情報無効化）。自社提供サービスや添付ファイルへの影響はなし&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ベーシック（ferret One・2026年12月の不正アクセス）</description>
+    </item>
+    <item>
       <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -640,6 +688,14 @@
       <description>10/28に情報ネットワークシステムへの不審なアクセスを公表し該当機器を遮断。12/24の第2報で、内部調査により不正アクセスで教職員等の個人情報が外部に流出している可能性が高いことが判明したと発表。影響が見込まれる関係者へメール等で個別連絡し個人情報保護委員会へ報告、外部業者による詳細調査を継続中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>ベネッセコーポレーション（一部会員サイト・全デジタルサービス停止）（調査中）</title>
+      <link>https://faq.benesse.co.jp/info_and_news/show/1854?site_domain=help</link>
+      <guid isPermaLink="false">2026-12-24/ベネッセコーポレーション（一部会員サイト・全デジタルサービス停止）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/24に一部会員サイトで不正アクセスを検知し、個人情報保護および安全確認のため個人向け（進研ゼミ・こどもちゃれんじ等）および学校向けの全デジタルサービスを一時停止。侵入経路や個人情報への影響の有無は調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）（最大約3万件）</title>
       <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
       <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
@@ -750,62 +806,6 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/17のソフトウェア開発元からの注意喚起を受け保守委託先が調査したところ、12/18に管理画面・会員情報への不正アクセス痕跡を確認しサイトを閉鎖。設定上の不備に起因し、10/10・11・13の計6回にわたり2026/10/13以前登録の会員情報1万5,540件（氏名・住所・電話番号・メールアドレス・性別・生年月日・ローズカードお客様番号等）が外部出力されていた。カード番号やローズカード決済用パスワードは対象外&lt;br&gt;&lt;br&gt;件数：1万5,540件（仮登録・退会済み含む）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>日本サッカー協会（JFAメディアチャンネル・指導者向けEラーニング等）（約4,414件（漏えい確認214件・漏えいのおそれ約4,200名））</title>
-      <link>https://www.jfa.jp/news/00037203/</link>
-      <guid isPermaLink="false">2026-12-23/日本サッカー協会（JFAメディアチャンネル・指導者向けEラーニング等）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/9にJFAメディアチャンネル・登録指導者向けEラーニング・審判指導教材サイト・CMSツール等を運用する同一サーバーへ脆弱性を突いた不正アクセスがあり、サーバーを停止。メディアチャンネル仮登録者10名のメール・ハッシュ化パスワード、指導者登録番号4件・協力会社メール4件、審判登録番号193件、元制作担当者メール3件の計214件の漏えいを確認。メディアチャンネル本登録者約4,200名のメール・ハッシュ化パスワードにも漏えいのおそれ。カード情報は含まない&lt;br&gt;&lt;br&gt;件数：約4,414件（漏えい確認214件・漏えいのおそれ約4,200名）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>カバー（Notion AI／Fireworks AI経由）（延べ784件（関係者・取引先772件、顧客12件））</title>
-      <link>https://cover-corp.com/news/detail/c2026122301</link>
-      <guid isPermaLink="false">2026-12-23/カバー（Notion AI／Fireworks AI経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>業務で利用するNotionのAI機能の分類処理委託先Fireworks AIの環境への不正アクセスで、2026/10/5〜24に業務で入出力した文章情報から関係者・取引先772件、顧客12件の延べ784件（氏名・メールアドレス・会社情報・所属・本文の一部または全部）が漏えいした可能性。二次被害や自社関連サービスへの侵入は未確認&lt;br&gt;&lt;br&gt;件数：延べ784件（関係者・取引先772件、顧客12件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Notion（Fireworks AI）</description>
-    </item>
-    <item>
-      <title>東北電力フロンティア（会員Webサイト「myフロンティア」）（最大337アカウント）</title>
-      <link>https://www.tohoku-epco.co.jp/news/normal/1249440_2558.html</link>
-      <guid isPermaLink="false">2026-12-23/東北電力フロンティア（会員Webサイト「myフロンティア」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>東北電力が開発・管理する会員Webサイト「myフロンティア」で12/21に不正アクセスを確認しサイトを停止。電気契約者のうち最大337アカウントのログインID・氏名（カナ含む）・性別・生年月日・電話番号・住所・メールアドレスが漏えいした可能性。カード情報・口座番号・パスワードは対象外&lt;br&gt;&lt;br&gt;件数：最大337アカウント&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>メディアジーン（CoSTORY・ギズ屋台／佐川急便経由）（調査中）</title>
-      <link>https://www.mediagene.co.jp/news/20261223-sagawa-security-incident</link>
-      <guid isPermaLink="false">2026-12-23/メディアジーン（CoSTORY・ギズ屋台／佐川急便経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>コマース事業の発送委託先パスクリエの再委託先である佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が受け付けた「CoSTORY」企画販売商品および「ギズ屋台」の届け先等の氏名・住所・電話番号が漏えいした可能性。カード・口座・パスワードは対象外で影響範囲を確認中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>京都市（京都ポイント現物支給商品券・参加店舗スターターキット配送／佐川急便経由）（最大約2万件（商品券申込者約1万1,200件・参加店舗約8,800件））</title>
-      <link>https://www.city.kyoto.lg.jp/bunshi/page/0000361222.html</link>
-      <guid isPermaLink="false">2026-12-23/京都市（京都ポイント現物支給商品券・参加店舗スターターキット配送／佐川急便経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>デジタル地域ポイント給付事業「京都ポイント」の委託先コンソーシアム（キャリアリンク・JTB京都支店）の再委託先である佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し（12/22連絡）、8/3〜9/25に現物支給の京都商店連盟商品券を申し込んだ市民の氏名・住所・電話番号最大約1万1,200件と、7/21〜10/2に参加店舗向けスターターキットを発送した店舗の事業者名・担当者名・住所・電話番号最大約8,800件が漏えいした可能性。マイナンバー関連情報や食料品・日用品申込者は対象外&lt;br&gt;&lt;br&gt;件数：最大約2万件（商品券申込者約1万1,200件・参加店舗約8,800件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>アクセア（印刷物等制作WEB入稿システム）（980人（顧客198人・従業員等782人））</title>
-      <link>https://www.accea.co.jp/news/14582</link>
-      <guid isPermaLink="false">2026-12-23/アクセア（印刷物等制作WEB入稿システム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/17に「印刷物等制作WEB入稿システム」のサーバーを介した外部からの不正アクセスを確認し遮断・修正。注文登録顧客198人（氏名・住所・電話・FAX・メール・会社名・請求先住所、うち発送先106人・登録のみ9人を含む）と、同システムを使う従業員等782人（直営等500人・FC282人の氏名・所属・等級・ログインID・ハッシュ化パスワード）が漏えいした可能性。カード情報は保有せず対象外、一括取得の証跡や不正利用は未確認&lt;br&gt;&lt;br&gt;件数：980人（顧客198人・従業員等782人）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>コアコンセプト・テクノロジー（クラウド環境・社内情報共有基盤等）（調査中）</title>
-      <link>https://tdnet-pdf.kabutan.jp/20261223/140120261223501825.pdf</link>
-      <guid isPermaLink="false">2026-12-23/コアコンセプト・テクノロジー（クラウド環境・社内情報共有基盤等）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>過去に利用していた外部IT管理サービスへの不正アクセスで認証情報が窃取され、12/1に自社クラウド環境へ不正アクセスが発生（12/8検知）。他の認証情報も取得され社内開発環境・社内情報共有基盤・一部取引先環境へ拡大（情報共有基盤への経路は12/18把握・遮断）。社内情報共有基盤のメール・業務文書ファイルと一部取引先案件のソースコード・認証情報の流出を確認したほか、役職員・協力会社要員・サービス利用者・取引先担当者等の氏名・メールアドレス・連絡先等が漏えいまたは漏えいのおそれ（件数調査中）&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
