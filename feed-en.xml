@@ -24,6 +24,22 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>i-Television (i-Television e! Marche deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://www.itv6.jp/p18628/</link>
+      <guid isPermaLink="false">2026-12-26/あいテレビ（公式通販「あいテレビe!マルシェ」商品配送／佐川急便経由）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Musashino Gakuin University (campus information system) (count undisclosed)</title>
+      <link>https://www.musashino.ac.jp/mgu/news/16234/</link>
+      <guid isPermaLink="false">2026-12-26/武蔵野学院大学（学内情報システム）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Zurich Life Japan (My Page / Z-Life and Z-Navi) (1,500,000 records)</title>
       <link>https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225</link>
       <guid isPermaLink="false">2026-12-25/チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）</guid>
@@ -448,6 +464,62 @@
       <description>Records affected: 1&lt;br&gt;Cause: Insider misconduct</description>
     </item>
     <item>
+      <title>Gunma Prefectural Public Enterprise Bureau (financial accounting outsourcing, via Futureinn KeepMIRAI) (260 records)</title>
+      <link>https://www.pref.gunma.jp/site/houdou/788405.html</link>
+      <guid isPermaLink="false">2026-12-25/群馬県企業局（財務会計システム業務委託／フューチャーイン「KeepMIRAI」経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 260&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>CTI Engineering (job applicant data, via TalentX) (228 records)</title>
+      <link>https://www.ctie.co.jp/news/company/2026/20261225_1843.html</link>
+      <guid isPermaLink="false">2026-12-25/建設技術研究所（採用応募者情報／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 228&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>BuySell Technologies (former Lexst HD group HR cloud service) (144 records)</title>
+      <link>https://buysell-technologies.com/announcement/202612255610/</link>
+      <guid isPermaLink="false">2026-12-25/BuySell Technologies（旧レクストHDグループ等の人事労務管理クラウド）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 144&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Members Co. (mid-career job applicant data, via TalentX) (100 records)</title>
+      <link>https://www.members.co.jp/company/news/2026/1225</link>
+      <guid isPermaLink="false">2026-12-25/メンバーズ（キャリア採用候補者情報／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 100&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Taiju Life Insurance (Taiju Life My Page) (count undisclosed)</title>
+      <link>https://www.taiju-life.co.jp/corporate/news/pdf/20261225_1.pdf</link>
+      <guid isPermaLink="false">2026-12-25/大樹生命保険（大樹生命マイページ）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>MOL Cruises (cruise reservation system) (count undisclosed)</title>
+      <link>https://www.mitsuioceancruises.com/news/20261225.html</link>
+      <guid isPermaLink="false">2026-12-25/商船三井クルーズ（クルーズ予約システム）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Sugita Ace (Sugikau staging system) (count undisclosed)</title>
+      <link>https://www.sugita-ace.co.jp/news/2026/entry4642.html</link>
+      <guid isPermaLink="false">2026-12-25/杉田エース（「スギカウ」検証用システム）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -734,78 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nagasaki Harbor Medical Center (doctor&apos;s personal USB drive lost) (204 records)</title>
-      <link>https://nmh.jp/news/medical/20261224a/</link>
-      <guid isPermaLink="false">2026-12-24/長崎みなとメディカルセンター（医師の私物USBメモリ紛失）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Loss / theft</category>
-      <description>Records affected: 204&lt;br&gt;Cause: Loss / theft</description>
-    </item>
-    <item>
-      <title>Aomori Prefecture (lost medical expense application documents) (2 records)</title>
-      <link>https://www.pref.aomori.lg.jp/release/2026/82047.html</link>
-      <guid isPermaLink="false">2026-12-24/青森県（高齢福祉保険課の療養費支給申請書等紛失）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Loss / theft</category>
-      <description>Records affected: 2&lt;br&gt;Cause: Loss / theft</description>
-    </item>
-    <item>
-      <title>Asahikawa City University (information network system) (count undisclosed)</title>
-      <link>https://www.asahikawa-u.ac.jp/news/19922/</link>
-      <guid isPermaLink="false">2026-12-24/旭川市立大学（情報ネットワークシステム）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Benesse Corporation (member sites / all digital services suspended) (count undisclosed)</title>
-      <link>https://faq.benesse.co.jp/info_and_news/show/1854?site_domain=help</link>
-      <guid isPermaLink="false">2026-12-24/ベネッセコーポレーション（一部会員サイト・全デジタルサービス停止）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Imizu Cable Network (company servers) (32,905 records)</title>
-      <link>https://www.canet.ne.jp/news_important/unauthorized_access_2/</link>
-      <guid isPermaLink="false">2026-12-24/射水ケーブルネットワーク（保有・運営サーバー）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 32,905&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Nagoya Railroad (Densha Tabi and other travel packages, via Meitetsu World Travel) (30,000 records)</title>
-      <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
-      <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 30,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Autobacs Seven (Anshin Pit Camera system) (20,953 records)</title>
-      <link>https://www.autobacs.co.jp/ja/information/info-20261223.html</link>
-      <guid isPermaLink="false">2026-12-23/オートバックスセブン（安心ピットカメラシステム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 20,953&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Kyoto Shinkin Bank (online consultation and branch reservation, via Spinshell) (15,152 records)</title>
-      <link>https://www.nikkinonline.com/article/450281</link>
-      <guid isPermaLink="false">2026-12-23/京都信用金庫（オンライン相談・来店予約サービス／スピンシェル経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 15,152&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>JR East (eki-net / JRE ID, second attack) (2,022 records)</title>
-      <link>https://www.jreast.co.jp/press/2026/20261223_ho01.pdf</link>
-      <guid isPermaLink="false">2026-12-23/JR東日本（えきねっと／JRE ID・12月21日確認分）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,022&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

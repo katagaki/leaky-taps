@@ -24,6 +24,22 @@
       <description>公開サーバーで第三者による不正アクセスを受けた可能性があることを確認し、被害拡大防止のため12/26 13:18から図書館ホームページの公開を一時停止。情報漏えいの有無を含め影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>あいテレビ（公式通販「あいテレビe!マルシェ」商品配送／佐川急便経由）（非公表）</title>
+      <link>https://www.itv6.jp/p18628/</link>
+      <guid isPermaLink="false">2026-12-26/あいテレビ（公式通販「あいテレビe!マルシェ」商品配送／佐川急便経由）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>商品発送を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便で発送した購入商品の依頼主・届け先の氏名・住所・電話番号が流出した可能性。クレジットカード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>武蔵野学院大学（学内情報システム）（調査中）</title>
+      <link>https://www.musashino.ac.jp/mgu/news/16234/</link>
+      <guid isPermaLink="false">2026-12-26/武蔵野学院大学（学内情報システム）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/9〜10にサーバーの脆弱性を狙った不正アクセスの試行を確認し12/17に侵入確認サーバーの運用を即時停止（学外アクセス遮断）。12/26公表の第4報で第三者によるシステム侵入と不正操作が判明し、流出の決定的証拠は未確認ながら学生・教職員の氏名・メールアドレス等が漏えいした可能性を否定できないとして注意喚起&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）（最大150万件）</title>
       <link>https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225</link>
       <guid isPermaLink="false">2026-12-25/チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）</guid>
@@ -448,6 +464,62 @@
       <description>財政局の20代男性職員が2025年10月および年末に私的な外出・会食の場で、職務上知り得た共通の知人1人の税滞納事実を正当な理由なく漏らした（2026年5月に被害者からの確認で発覚）。12/25付で減給10分の1（6か月）の懲戒処分&lt;br&gt;&lt;br&gt;件数：1人&lt;br&gt;原因：内部不正</description>
     </item>
     <item>
+      <title>群馬県企業局（財務会計システム業務委託／フューチャーイン「KeepMIRAI」経由）（260件（うち個人情報50件））</title>
+      <link>https://www.pref.gunma.jp/site/houdou/788405.html</link>
+      <guid isPermaLink="false">2026-12-25/群馬県企業局（財務会計システム業務委託／フューチャーイン「KeepMIRAI」経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>財務会計システム構築・運用保守の委託先フューチャーインが業務で利用していた同社提供の生成AIサービス「KeepMIRAI」への第三者による不正アクセス（12/18停止）により、当局と取引実績のある相手方情報260件（うち個人情報50件）の商号（個人名）・代表者名・住所・電話番号・口座情報が漏えい。悪用・二次被害は未確認&lt;br&gt;&lt;br&gt;件数：260件（うち個人情報50件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：フューチャーイン（法人向け生成AIサービス「KeepMIRAI」）</description>
+    </item>
+    <item>
+      <title>建設技術研究所（採用応募者情報／TalentX経由）（228件）</title>
+      <link>https://www.ctie.co.jp/news/company/2026/20261225_1843.html</link>
+      <guid isPermaLink="false">2026-12-25/建設技術研究所（採用応募者情報／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>応募者情報の管理を委託するTalentXの採用候補者管理システム「MyTalent CRM」への不正アクセス（12/20確認・12/24報告受領）により、2023年12月以降に登録フォームから登録したキャリア/新卒選考辞退者・退職者・情報配信希望者228件の氏名・メールアドレス・生年月日・性別・電話番号・登録時入力情報が漏えい。不正利用・二次被害は未確認&lt;br&gt;&lt;br&gt;件数：228件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>BuySell Technologies（旧レクストHDグループ等の人事労務管理クラウド）（144名（個別連絡不可分。うち1名は口座・社会保険情報含む））</title>
+      <link>https://buysell-technologies.com/announcement/202612255610/</link>
+      <guid isPermaLink="false">2026-12-25/BuySell Technologies（旧レクストHDグループ等の人事労務管理クラウド）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/12、吸収合併した旧レクストHD傘下各社およびREGATE・日晃堂が人事労務管理に利用していたクラウドサービスに対し、合併後も無効化されず残存していたシステム連携用認証情報を悪用した不正アクセスが発生。個別連絡先を把握していない従業員・退職者144名の氏名・生年月日・性別・住所・電話・会社メール・人事情報（従業員番号・所属・役職等）が漏えいし、うち1名は給与振込口座情報と基礎年金番号・雇用保険被保険者番号も含む。悪用は未確認&lt;br&gt;&lt;br&gt;件数：144名（個別連絡不可分。うち1名は口座・社会保険情報含む）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>メンバーズ（キャリア採用候補者情報／TalentX経由）（100名（精査中））</title>
+      <link>https://www.members.co.jp/company/news/2026/1225</link>
+      <guid isPermaLink="false">2026-12-25/メンバーズ（キャリア採用候補者情報／TalentX経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>キャリア採用活動で利用するTalentXの採用管理サービス「MyTalent CRM」への不正アクセス（12/20確認・12/24影響範囲受領）により、キャリア採用候補者100名（精査中）の氏名・メールアドレス・電話番号・生年月日・性別・在籍企業名・学歴・処遇等の登録入力情報および選考時入力情報が漏えい。決済情報は未保有で二次被害は未確認&lt;br&gt;&lt;br&gt;件数：100名（精査中）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>大樹生命保険（大樹生命マイページ）（調査中）</title>
+      <link>https://www.taiju-life.co.jp/corporate/news/pdf/20261225_1.pdf</link>
+      <guid isPermaLink="false">2026-12-25/大樹生命保険（大樹生命マイページ）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>ウェブサービス「大樹生命マイページ」において、第三者が顧客のID・パスワードを使用してログインした事象を検知し、顧客情報保護と影響調査のためマイページを一時停止。原因と影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>商船三井クルーズ（クルーズ予約システム）（調査中）</title>
+      <link>https://www.mitsuioceancruises.com/news/20261225.html</link>
+      <guid isPermaLink="false">2026-12-25/商船三井クルーズ（クルーズ予約システム）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/20に決済代行会社から不正決済操作の疑いの連絡を受け調査したところ、12/22に予約システムへの外部からの不正アクセス痕跡を確認しWeb予約・変更等のサービスを停止。保有する顧客の個人情報が閲覧・外部漏えいした可能性が判明し、影響範囲と件数を調査中。クルーズ運航への影響や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>杉田エース（「スギカウ」検証用システム）（非公表）</title>
+      <link>https://www.sugita-ace.co.jp/news/2026/entry4642.html</link>
+      <guid isPermaLink="false">2026-12-25/杉田エース（「スギカウ」検証用システム）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>建築金物通販サイト「スギカウ」の検証用システムでアクセス制限の設定不備を突かれ、10月〜12月に第三者による不正ログインがあったことが判明（12/17検知・緊急メンテナンスとしてサイト停止、12/21本番サイト再開）。取引先の会社情報（社名/屋号・所在地・電話・FAX・営業担当者名）と従業員情報（氏名・一部会社メール）が漏えいしたおそれ。個人顧客が含まれていた対象者には個別連絡済み。本番サイトへの侵害や顧客メール・パスワード・注文履歴・カード/口座情報の漏えいはなし&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -734,78 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>2026年4〜6月実施の「劇団四季キャンペーン」事務局運営を委託していたアルファのキャンペーンシステムへの不正アクセスを確認。現時点で把握している該当顧客へアルファから個別にメール・電話で連絡しており、詳細な被害状況を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
-    </item>
-    <item>
-      <title>長崎みなとメディカルセンター（医師の私物USBメモリ紛失）（204名（前勤務先の長崎大学病院患者200名・当院患者4名））</title>
-      <link>https://nmh.jp/news/medical/20261224a/</link>
-      <guid isPermaLink="false">2026-12-24/長崎みなとメディカルセンター（医師の私物USBメモリ紛失）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>医師が患者情報を保存した暗号化なしの個人所有USBデバイスを紛失していたことが12/15に判明。当院患者4名分の学会発表用資料（氏名・患者ID含まず、画像データ等）と、前勤務先の長崎大学病院患者200名分の患者ID・氏名・年齢・性別・血液検査結果等が保存されていた。紛失場所未特定で未発見のため流出の可能性を否定できないとし、個人情報保護委員会へ報告。不正利用は未確認&lt;br&gt;&lt;br&gt;件数：204名（前勤務先の長崎大学病院患者200名・当院患者4名）&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>青森県（高齢福祉保険課の療養費支給申請書等紛失）（2件（県内1市町村分））</title>
-      <link>https://www.pref.aomori.lg.jp/release/2026/82047.html</link>
-      <guid isPermaLink="false">2026-12-24/青森県（高齢福祉保険課の療養費支給申請書等紛失）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>12/16、健康医療福祉部高齢福祉保険課で療養費等頻度調査の作業中に個人情報を含む関係書類（柔道整復施術・国民健康保険の療養費支給申請書、治療用装具製作指示装着証明書、領収書の写し）2件を紛失していたことが判明。氏名・生年月日・住所・国保被保険者証記号番号・傷病（負傷）名が記載。対象者へ説明・謝罪済みで、執務室外への漏えい・不正利用は未確認&lt;br&gt;&lt;br&gt;件数：2件（県内1市町村分）&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>旭川市立大学（情報ネットワークシステム）（調査中）</title>
-      <link>https://www.asahikawa-u.ac.jp/news/19922/</link>
-      <guid isPermaLink="false">2026-12-24/旭川市立大学（情報ネットワークシステム）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>10/28に情報ネットワークシステムへの不審なアクセスを公表し該当機器を遮断。12/24の第2報で、内部調査により不正アクセスで教職員等の個人情報が外部に流出している可能性が高いことが判明したと発表。影響が見込まれる関係者へメール等で個別連絡し個人情報保護委員会へ報告、外部業者による詳細調査を継続中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ベネッセコーポレーション（一部会員サイト・全デジタルサービス停止）（調査中）</title>
-      <link>https://faq.benesse.co.jp/info_and_news/show/1854?site_domain=help</link>
-      <guid isPermaLink="false">2026-12-24/ベネッセコーポレーション（一部会員サイト・全デジタルサービス停止）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/24に一部会員サイトで不正アクセスを検知し、個人情報保護および安全確認のため個人向け（進研ゼミ・こどもちゃれんじ等）および学校向けの全デジタルサービスを一時停止。侵入経路や個人情報への影響の有無は調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>射水ケーブルネットワーク（保有・運営サーバー）（3万2,905件（流出確認。ほか口座情報2万6,042件・カード情報4,935件・メール6,355件の閲覧確認））</title>
-      <link>https://www.canet.ne.jp/news_important/unauthorized_access_2/</link>
-      <guid isPermaLink="false">2026-12-24/射水ケーブルネットワーク（保有・運営サーバー）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/15に自社保有・運営サーバーへの不正アクセスを確認し隔離・停止。12/24の第1報でデジタルギフト対象者の顧客番号・姓（最大3,953件）の流出を公表し、12/26の第2報で契約者情報3万2,905件（氏名・電話・住所・性別・生年月日）の外部流出と、過去の口座情報2万6,042件（2006〜2017年）・クレジットカード情報4,935件（2000〜2017年）・メールアドレス6,355件の第三者閲覧が判明（閲覧分の外部流出痕跡は未確認）&lt;br&gt;&lt;br&gt;件数：3万2,905件（流出確認。ほか口座情報2万6,042件・カード情報4,935件・メール6,355件の閲覧確認）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）（最大約3万件）</title>
-      <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
-      <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>主催する旅行商品「でんしゃ旅」等の予約に使う名鉄観光サービス管理のWEBシステムが不正アクセスを受け、駅やサービスセンターで申し込んだ顧客の代表者氏名・性別・電話番号が最大約3万件漏えいした可能性。カード情報・銀行口座・パスワードは対象外。12/10からWEB予約受付を停止（駅・窓口申込は継続）&lt;br&gt;&lt;br&gt;件数：最大約3万件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：名鉄観光サービス（旅行商品予約Webシステム）</description>
-    </item>
-    <item>
-      <title>オートバックスセブン（安心ピットカメラシステム）（2万953名）</title>
-      <link>https://www.autobacs.co.jp/ja/information/info-20261223.html</link>
-      <guid isPermaLink="false">2026-12-23/オートバックスセブン（安心ピットカメラシステム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/11に「安心ピットカメラシステム」のサーバーへの不正アクセスを確認し外部接続を遮断。第三者が侵入し、顧客管理システムと接続するAPIを不正利用してオートバックス会員2万953名の氏名（フリガナ含む）・電話番号・メールアドレス・会員番号等の識別情報・会員区分・登録店舗に関する情報を取得した可能性。ピット作業映像やカード情報の漏えいはなく、不正変更や乗っ取りも未確認&lt;br&gt;&lt;br&gt;件数：2万953名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>京都信用金庫（オンライン相談・来店予約サービス／スピンシェル経由）（1万5,152件（来店予約1万3,718件・オンライン相談1,434件））</title>
-      <link>https://www.nikkinonline.com/article/450281</link>
-      <guid isPermaLink="false">2026-12-23/京都信用金庫（オンライン相談・来店予約サービス／スピンシェル経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>オンライン相談や来店予約サービスで利用する外部システム（運営：スピンシェル）が第三者による不正アクセスを受け（12/16検知、12/21報告）、顧客情報計1万5,152件（氏名・電話番号・メールアドレス・取引店舗・口座番号など）が漏えい。インターネットバンキングのログイン情報や取引内容は含まない。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：1万5,152件（来店予約1万3,718件・オンライン相談1,434件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：スピンシェル</description>
-    </item>
-    <item>
-      <title>JR東日本（えきねっと／JRE ID・12月21日確認分）（2,022人分）</title>
-      <link>https://www.jreast.co.jp/press/2026/20261223_ho01.pdf</link>
-      <guid isPermaLink="false">2026-12-23/JR東日本（えきねっと／JRE ID・12月21日確認分）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/18公表の事案とは異なる手法による攻撃で、12/21 14:50に「えきねっと」利用者のJRE ID（メールアドレスまたは任意の文字列）2,022人分の新たな漏えいを確認。氏名・住所・電話番号・カード情報・パスワードの漏えいは未確認。第三者アクセス遮断の追加対策を実施しサービスは通常通り利用可能&lt;br&gt;&lt;br&gt;件数：2,022人分&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
