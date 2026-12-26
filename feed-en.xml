@@ -296,6 +296,38 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>IKEA Japan (IKEA Family product review service, via external vendor) (2,880,000 records)</title>
+      <link>https://www.ikea.com/jp/ja/newsroom/corporate-news/20261225-data-breach-announce-pub97f63c00/</link>
+      <guid isPermaLink="false">2026-12-25/イケア・ジャパン（IKEA Family 商品レビュー機能／外部委託先経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 2,880,000&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Saitama Prefecture (survey enumerator deliveries, via Sagawa Express) (281 records)</title>
+      <link>https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html</link>
+      <guid isPermaLink="false">2026-12-25/埼玉県（社会生活基本調査 統計調査員向け発送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 281&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Denkyosha (online store and repair deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://www.denkyosha.co.jp/wp-content/uploads/2026/12/%E9%85%8D%E9%80%81%E5%A7%94%E8%A8%97%E5%85%88%EF%BC%88%E4%BD%90%E5%B7%9D%E6%80%A5%E4%BE%BF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%EF%BC%89%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
+      <guid isPermaLink="false">2026-12-25/電響社（オンラインショップ・修理品等配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Sanct Japan (Power Plate product deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://powerplate.jp/post/261225</link>
+      <guid isPermaLink="false">2026-12-25/サンクト・ジャパン（Power Plate商品配送等／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -584,6 +616,30 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Nagasaki Harbor Medical Center (doctor&apos;s personal USB drive lost) (204 records)</title>
+      <link>https://nmh.jp/news/medical/20261224a/</link>
+      <guid isPermaLink="false">2026-12-24/長崎みなとメディカルセンター（医師の私物USBメモリ紛失）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Loss / theft</category>
+      <description>Records affected: 204&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
+      <title>Aomori Prefecture (lost medical expense application documents) (2 records)</title>
+      <link>https://www.pref.aomori.lg.jp/release/2026/82047.html</link>
+      <guid isPermaLink="false">2026-12-24/青森県（高齢福祉保険課の療養費支給申請書等紛失）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Loss / theft</category>
+      <description>Records affected: 2&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
+      <title>Asahikawa City University (information network system) (count undisclosed)</title>
+      <link>https://www.asahikawa-u.ac.jp/news/19922/</link>
+      <guid isPermaLink="false">2026-12-24/旭川市立大学（情報ネットワークシステム）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>Nagoya Railroad (Densha Tabi and other travel packages, via Meitetsu World Travel) (30,000 records)</title>
       <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
       <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
@@ -750,62 +806,6 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Osaka Prefecture (WHX Leaders Osaka international conference, via eventos) (count undisclosed)</title>
-      <link>https://www.pref.osaka.lg.jp/hodo/fumin/o020060/prs_51200.html</link>
-      <guid isPermaLink="false">2026-12-23/大阪府（国際会議「WHX Leaders Osaka」／eventos経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Thirdwave (Dospara customer management system) (7,275,328 records)</title>
-      <link>https://www.dospara.co.jp/event/info-261223.html</link>
-      <guid isPermaLink="false">2026-12-23/サードウェーブ（ドスパラ等の顧客管理システム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 7,275,328&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Bandai Namco Entertainment (THE iDOLM@STER MILLION LIVE! THEATER DAYS dev environment) (500,000 records)</title>
-      <link>https://www.bandainamcoent.co.jp/corporate/press/other/doc/%E3%80%8C%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%96%EF%BC%81%20%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
-      <guid isPermaLink="false">2026-12-23/バンダイナムコエンターテインメント（「アイドルマスター ミリオンライブ！ シアターデイズ」開発環境）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 500,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Nippon Travel Agency Corporate Solutions (overseas business travel system, via USAEL TRIPHOO) (20,000 records)</title>
-      <link>https://www.nta-ncs.com/news/importantnotice1223</link>
-      <guid isPermaLink="false">2026-12-23/日本旅行コーポレートソリューションズ（海外出張手配システム／USAEL「TRIPHOO」経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 20,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>JR East (luggage transport reservation service) (513 records)</title>
-      <link>https://www.jreast.co.jp/press/2026/20261223_ho02.pdf</link>
-      <guid isPermaLink="false">2026-12-23/JR東日本（JR東日本荷物輸送総合予約サービス）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 513&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Misumi (Misumi Car Life Support member app, via DataBank) (count undisclosed)</title>
-      <link>https://kk-misumi.jp/archives/16143</link>
-      <guid isPermaLink="false">2026-12-23/Misumi（会員アプリ「Misumi Car Life Support」／データバンク経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Resol Life Support (Members Navi welfare portal) (247,662 records)</title>
-      <link>https://www.resol.jp/news/contents/20261223/pdf/20261223_notification.pdf</link>
-      <guid isPermaLink="false">2026-12-23/リソルライフサポート（福利厚生会員サイト「メンバーズナビ」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 247,662&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

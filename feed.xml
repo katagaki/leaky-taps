@@ -296,6 +296,38 @@
       <description>NPBオフィシャルオンラインショップ（運営会社経由）の配送委託先である佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便を通じて発送された商品の届け先氏名・住所・電話番号が流出した可能性。カード情報・パスワードは含まず、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
     </item>
     <item>
+      <title>イケア・ジャパン（IKEA Family 商品レビュー機能／外部委託先経由）（約288万人）</title>
+      <link>https://www.ikea.com/jp/ja/newsroom/corporate-news/20261225-data-breach-announce-pub97f63c00/</link>
+      <guid isPermaLink="false">2026-12-25/イケア・ジャパン（IKEA Family 商品レビュー機能／外部委託先経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>商品レビューの管理を委託する外部サービス提供会社への不正アクセスにより、IKEA Familyメンバーのうち2024/8/31以前に商品レビュー依頼メールを送付した日本国内の顧客約288万人の氏名またはニックネーム・メールアドレス・レビュー対象商品の注文情報が漏えいした可能性。住所・電話番号・生年月日・ログインパスワード・クレジットカード情報は含まれず、不正利用は未確認&lt;br&gt;&lt;br&gt;件数：約288万人&lt;br&gt;原因：委託先・サプライチェーン</description>
+    </item>
+    <item>
+      <title>埼玉県（社会生活基本調査 統計調査員向け発送／佐川急便経由）（281名）</title>
+      <link>https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html</link>
+      <guid isPermaLink="false">2026-12-25/埼玉県（社会生活基本調査 統計調査員向け発送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>2026年8月に令和8年社会生活基本調査の統計調査員への調査用物品発送を委託した佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、12/21に報告を受け公表。統計調査員281名の氏名・住所・電話番号が外部に流出した可能性。対象者へ郵送で通知し、不正利用は未確認&lt;br&gt;&lt;br&gt;件数：281名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>電響社（オンラインショップ・修理品等配送／佐川急便経由）（確認中）</title>
+      <link>https://www.denkyosha.co.jp/wp-content/uploads/2026/12/%E9%85%8D%E9%80%81%E5%A7%94%E8%A8%97%E5%85%88%EF%BC%88%E4%BD%90%E5%B7%9D%E6%80%A5%E4%BE%BF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%EF%BC%89%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
+      <guid isPermaLink="false">2026-12-25/電響社（オンラインショップ・修理品等配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>配送業務を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便で発送した同社オンラインショップ（MAXZEN・CHIQ）、マクセルオンラインショップ購入品、修理依頼品、公式Xキャンペーン当選賞品の送り状データ（届け先の氏名・住所・電話番号）が流出した可能性。カード情報・パスワードは含まず、件数は佐川急便で確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>サンクト・ジャパン（Power Plate商品配送等／佐川急便経由）（確認中）</title>
+      <link>https://powerplate.jp/post/261225</link>
+      <guid isPermaLink="false">2026-12-25/サンクト・ジャパン（Power Plate商品配送等／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>Power Plate（パワープレート）等の商品配送に利用する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便を通じて発送した荷物の送り状データ（依頼主・届け先の氏名・住所・電話番号）が外部に流出した可能性。カード情報・パスワード・手書き送り状は含まず、佐川急便にて対象を確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
       <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -584,6 +616,30 @@
       <description>2026年4〜6月実施の「劇団四季キャンペーン」事務局運営を委託していたアルファのキャンペーンシステムへの不正アクセスを確認。現時点で把握している該当顧客へアルファから個別にメール・電話で連絡しており、詳細な被害状況を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
     </item>
     <item>
+      <title>長崎みなとメディカルセンター（医師の私物USBメモリ紛失）（204名（前勤務先の長崎大学病院患者200名・当院患者4名））</title>
+      <link>https://nmh.jp/news/medical/20261224a/</link>
+      <guid isPermaLink="false">2026-12-24/長崎みなとメディカルセンター（医師の私物USBメモリ紛失）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>紛失・盗難</category>
+      <description>医師が患者情報を保存した暗号化なしの個人所有USBデバイスを紛失していたことが12/15に判明。当院患者4名分の学会発表用資料（氏名・患者ID含まず、画像データ等）と、前勤務先の長崎大学病院患者200名分の患者ID・氏名・年齢・性別・血液検査結果等が保存されていた。紛失場所未特定で未発見のため流出の可能性を否定できないとし、個人情報保護委員会へ報告。不正利用は未確認&lt;br&gt;&lt;br&gt;件数：204名（前勤務先の長崎大学病院患者200名・当院患者4名）&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
+      <title>青森県（高齢福祉保険課の療養費支給申請書等紛失）（2件（県内1市町村分））</title>
+      <link>https://www.pref.aomori.lg.jp/release/2026/82047.html</link>
+      <guid isPermaLink="false">2026-12-24/青森県（高齢福祉保険課の療養費支給申請書等紛失）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>紛失・盗難</category>
+      <description>12/16、健康医療福祉部高齢福祉保険課で療養費等頻度調査の作業中に個人情報を含む関係書類（柔道整復施術・国民健康保険の療養費支給申請書、治療用装具製作指示装着証明書、領収書の写し）2件を紛失していたことが判明。氏名・生年月日・住所・国保被保険者証記号番号・傷病（負傷）名が記載。対象者へ説明・謝罪済みで、執務室外への漏えい・不正利用は未確認&lt;br&gt;&lt;br&gt;件数：2件（県内1市町村分）&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
+      <title>旭川市立大学（情報ネットワークシステム）（調査中）</title>
+      <link>https://www.asahikawa-u.ac.jp/news/19922/</link>
+      <guid isPermaLink="false">2026-12-24/旭川市立大学（情報ネットワークシステム）</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>10/28に情報ネットワークシステムへの不審なアクセスを公表し該当機器を遮断。12/24の第2報で、内部調査により不正アクセスで教職員等の個人情報が外部に流出している可能性が高いことが判明したと発表。影響が見込まれる関係者へメール等で個別連絡し個人情報保護委員会へ報告、外部業者による詳細調査を継続中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）（最大約3万件）</title>
       <link>https://www.meitetsu.co.jp/info/1289588_8009.html</link>
       <guid isPermaLink="false">2026-12-23/名古屋鉄道（「でんしゃ旅」等旅行商品／名鉄観光サービス経由）</guid>
@@ -750,62 +806,6 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>過去に利用していた外部IT管理サービスへの不正アクセスで認証情報が窃取され、12/1に自社クラウド環境へ不正アクセスが発生（12/8検知）。他の認証情報も取得され社内開発環境・社内情報共有基盤・一部取引先環境へ拡大（情報共有基盤への経路は12/18把握・遮断）。社内情報共有基盤のメール・業務文書ファイルと一部取引先案件のソースコード・認証情報の流出を確認したほか、役職員・協力会社要員・サービス利用者・取引先担当者等の氏名・メールアドレス・連絡先等が漏えいまたは漏えいのおそれ（件数調査中）&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>大阪府（国際会議「WHX Leaders Osaka」／eventos経由）（非公表）</title>
-      <link>https://www.pref.osaka.lg.jp/hodo/fumin/o020060/prs_51200.html</link>
-      <guid isPermaLink="false">2026-12-23/大阪府（国際会議「WHX Leaders Osaka」／eventos経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>大阪府・大阪市・インフォーママーケッツジャパンによる実行委員会が7/3に開催した国際会議「WHX Leaders Osaka」の参加登録に使ったbravesoftの「eventos」への不正アクセスで、参加登録者の氏名・会社名・部署名が漏えい。不正利用は未確認&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ブレイブソフト（イベント管理プラットフォーム「eventos」）</description>
-    </item>
-    <item>
-      <title>サードウェーブ（ドスパラ等の顧客管理システム）（727万5,328名）</title>
-      <link>https://www.dospara.co.jp/event/info-261223.html</link>
-      <guid isPermaLink="false">2026-12-23/サードウェーブ（ドスパラ等の顧客管理システム）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/18〜19に自社システムへの不正アクセスが発生（12/21〜23に痕跡発見・遮断）。2000/6/16〜2026/12/19のドスパラ会員・セーフティサービス加入者・購入者・中古買取利用者・AIアートグランプリ応募者ら727万5,328名の会員番号・氏名・メールアドレス・電話番号・FAX番号・生年月日・性別・住所・銀行口座情報・見積もり/購入情報等が閲覧され漏えいした可能性。クレジットカード情報・パスワード・本人確認書類は対象外。12/16公表のYotpo経由の件とは別事案&lt;br&gt;&lt;br&gt;件数：727万5,328名&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>バンダイナムコエンターテインメント（「アイドルマスター ミリオンライブ！ シアターデイズ」開発環境）（最大約50万アカウント）</title>
-      <link>https://www.bandainamcoent.co.jp/corporate/press/other/doc/%E3%80%8C%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%96%EF%BC%81%20%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
-      <guid isPermaLink="false">2026-12-23/バンダイナムコエンターテインメント（「アイドルマスター ミリオンライブ！ シアターデイズ」開発環境）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/17にスマートフォン向けゲーム「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境への不正アクセスを確認（12/18に経路遮断）。最大約50万アカウントのバンダイナムコID管理用識別番号・ゲームアカウント管理用識別番号・課金購入履歴・IPアドレス・端末識別情報等の漏えいを確認。氏名・住所・電話番号・メールアドレス・ログインパスワード・クレジットカード番号は含まず、サービスは通常稼働&lt;br&gt;&lt;br&gt;件数：最大約50万アカウント&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>日本旅行コーポレートソリューションズ（海外出張手配システム／USAEL「TRIPHOO」経由）（約2万人）</title>
-      <link>https://www.nta-ncs.com/news/importantnotice1223</link>
-      <guid isPermaLink="false">2026-12-23/日本旅行コーポレートソリューションズ（海外出張手配システム／USAEL「TRIPHOO」経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>海外出張手配業務に利用するUSAELのクラウドサービス「TRIPHOO」のサーバーがプログラムの脆弱性を突く不正アクセスを受け（12/2最早操作、12/6検知）、2023年1月以降に海外出張手配を依頼した約2万人の旅程情報・渡航目的・ローマ字氏名・性別・生年月日・国籍・職業・パスポート情報（番号・発行日・有効期限・発行国）・メール・個人/勤務先住所および電話・マイレージ番号が外部参照された可能性。カード番号とパスポート画像は未保有。12/7以降「出張なび」からの遷移を停止&lt;br&gt;&lt;br&gt;件数：約2万人&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：USAEL（TRIPHOO）</description>
-    </item>
-    <item>
-      <title>JR東日本（JR東日本荷物輸送総合予約サービス）（513人）</title>
-      <link>https://www.jreast.co.jp/press/2026/20261223_ho02.pdf</link>
-      <guid isPermaLink="false">2026-12-23/JR東日本（JR東日本荷物輸送総合予約サービス）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>個人向け荷物輸送（「はこビュン Quick」「当日ホテル配送サービス」「手荷物一時預かりサービス」）の事前予約サイト「JR東日本荷物輸送総合予約サービス」で12/18・20に第三者による不正アクセスを確認し、利用者513人の氏名とメールアドレスが漏えい。JRE IDやクレジットカード情報の漏えいは未確認。予約サービスを一時停止（各サービス自体は事前予約なしで利用可能）&lt;br&gt;&lt;br&gt;件数：513人&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>Misumi（会員アプリ「Misumi Car Life Support」／データバンク経由）（調査中）</title>
-      <link>https://kk-misumi.jp/archives/16143</link>
-      <guid isPermaLink="false">2026-12-23/Misumi（会員アプリ「Misumi Car Life Support」／データバンク経由）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>顧客管理システムを委託するデータバンクのシステムへの不正アクセスに関し12/17に報告を受け公表。4店舗（Dr.Driveセルフ国分店・Dr.Driveセルフ青葉町店・セルフ小林SS・セルフアクアドーム前SS）で利用する会員アプリ「Misumi Car Life Support」で扱う氏名・電話番号・メールアドレス・車両情報等が第三者に取得された可能性があり調査中。取得の事実は現時点で未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：データバンク（顧客情報連携システム）</description>
-    </item>
-    <item>
-      <title>リソルライフサポート（福利厚生会員サイト「メンバーズナビ」）（24万7,662件（メールアドレス。QUOカードPay関連1万1,753件））</title>
-      <link>https://www.resol.jp/news/contents/20261223/pdf/20261223_notification.pdf</link>
-      <guid isPermaLink="false">2026-12-23/リソルライフサポート（福利厚生会員サイト「メンバーズナビ」）</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>リソルHD連結子会社が運営する会員サイト「メンバーズナビ」が12/12〜14に不正アクセスを受け12/15から停止。メールアドレス24万7,662件とデジタルギフト（QUOカードPay）関連情報1万1,753件が漏えいした可能性が高く、約400ID・最大500万円程度の不正利用を確認（全額補償予定）。氏名・生年月日・住所・電話番号・ログインID・パスワード等も漏えいの可能性を否定できない状況。カード情報は対象外&lt;br&gt;&lt;br&gt;件数：24万7,662件（メールアドレス。QUOカードPay関連1万1,753件）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
