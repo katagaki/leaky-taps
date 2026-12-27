@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>MBS（番組宣伝システム「よんチャンネル」）（32名（利用者一覧。ほか番組宣伝用情報））</title>
+      <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
+      <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/23に保守・運用会社から同構造の他社システムが不正アクセスを受けたとの連絡を受け、直ちに運用を中止しインターネットから切り離した。ログ調査により12/25 21時に海外からの不正アクセスが判明し、利用者一覧32名分（氏名・メールアドレス・会社名・媒体名・申請理由等）および番組宣伝用情報（出演者やスタッフ名・取材先情報等）が漏えいした可能性が高いと12/27に公表。視聴者の個人情報は未登録で、放送業務への影響や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：32名（利用者一覧。ほか番組宣伝用情報）&lt;br&gt;原因：不正アクセス</description>
+    </item>
     <item>
       <title>インターメスティック（Zoff・商品配送／佐川急便経由）（非公表）</title>
       <link>https://www.zoff.com/news/20261226-9415/</link>
@@ -38,6 +46,14 @@
       <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/9〜10にサーバーの脆弱性を狙った不正アクセスの試行を確認し12/17に侵入確認サーバーの運用を即時停止（学外アクセス遮断）。12/26公表の第4報で第三者によるシステム侵入と不正操作が判明し、流出の決定的証拠は未確認ながら学生・教職員の氏名・メールアドレス等が漏えいした可能性を否定できないとして注意喚起&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>三重県（障害福祉従事者処遇改善支援事業費補助金／名鉄観光サービス経由）（法人3社）</title>
+      <link>https://www.pref.mie.lg.jp/TOPICS/m0324000284.htm</link>
+      <guid isPermaLink="false">2026-12-26/三重県（障害福祉従事者処遇改善支援事業費補助金／名鉄観光サービス経由）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>子ども・福祉部障がい福祉課が「三重県障害福祉従事者処遇改善支援事業費補助金」の審査業務を委託する名鉄観光サービス三重支店管理のWebシステムへの不正アクセスにより、補助金を申請した法人3社の法人名・所在地・代表者名・電話番号・メールアドレス・補助金申請額および実績報告額が外部に漏えい（12/24に委託事業者から報告）。対象法人へ委託事業者から個別に説明・謝罪を実施、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：法人3社&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：名鉄観光サービス（旅行商品予約Webシステム）</description>
     </item>
     <item>
       <title>チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）（最大150万件）</title>
@@ -584,6 +600,22 @@
       <description>物流委託先を通じた配送再委託先の佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便へ配送再委託した荷物の送り状データ（氏名・住所・電話番号）が外部に流出した可能性。クレジットカード情報・パスワード・手書き送り状は対象外で、当社関係件数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
     </item>
     <item>
+      <title>横浜市（市立矢向中学校）（211名分）</title>
+      <link>https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kyoiku/2026/1225tobu.html</link>
+      <guid isPermaLink="false">2026-12-25/横浜市（市立矢向中学校）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>紛失・盗難</category>
+      <description>市立矢向中学校（鶴見区）の教諭が11/26に1年生の音楽の成績一覧表と学級名簿（生徒211名分の氏名・学年・学級・音楽の観点別学習状況・評定）を使って事務作業後、帰宅途中に私物リュックを紛失。11/30に書類の所在不明に気づき12/3に校長へ報告、校内捜索でも未発見。全校生徒と保護者へ説明・謝罪し、漏えい・二次被害は未確認&lt;br&gt;&lt;br&gt;件数：211名分&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
+      <title>北九州市立医療センター（私物ノートパソコン紛失）（163名）</title>
+      <link>https://www.kitakyu-cho.jp/center/2026/12/content-3.html</link>
+      <guid isPermaLink="false">2026-12-25/北九州市立医療センター（私物ノートパソコン紛失）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>紛失・盗難</category>
+      <description>患者163名分の個人情報（患者ID・氏名・病名・年齢・性別・退院日等）にアクセス可能な職員の個人所有ノートパソコンを紛失し、警察へ盗難届を提出。パソコンにはパスワードを設定しており、データはクラウド上のみに保存され紛失判明後に削除済み。外部流出は未確認で、対象患者全員へ個別に通知・謝罪&lt;br&gt;&lt;br&gt;件数：163名&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
       <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>物流委託先を通じて12/23に連絡を受け公表。佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30にオンラインショップ等で注文され佐川急便が預かった荷物の送り状に記載された依頼主・届け先の氏名・住所・電話番号が漏えいした可能性。カード・口座・パスワードは含まず、件数は確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>じほう（書籍・出版物等配送／佐川急便経由）（非公表）</title>
-      <link>https://www.jiho.co.jp/blogs/information/20261224</link>
-      <guid isPermaLink="false">2026-12-24/じほう（書籍・出版物等配送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>配送業務を委託する佐川急便から12/21に報告を受け公表。「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便が預かった荷物の送り状データ（届け先氏名・住所・電話番号）が漏えいした可能性。メールアドレス・カード情報・パスワード・購入商品名は含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>玉野市（ふるさと納税返礼品発送／佐川急便経由）（調査中）</title>
-      <link>https://www.city.tamano.lg.jp/site/furusatotax/60612.html</link>
-      <guid isPermaLink="false">2026-12-24/玉野市（ふるさと納税返礼品発送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>佐川急便から通知を受け公表。「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便で配送したふるさと納税返礼品の送り状データ（依頼主・届け先の氏名・住所・電話番号）が漏えいしたおそれ。漏えいの範囲等は調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>山ノ内町（ふるさと納税返礼品発送／佐川急便経由）（非公表）</title>
-      <link>https://www.town.yamanouchi.nagano.jp/chogai/4775.html</link>
-      <guid isPermaLink="false">2026-12-24/山ノ内町（ふるさと納税返礼品発送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>12/22に連絡を受け公表。佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、2026/6/21〜9/30に佐川急便に依頼したふるさと納税返礼品の送り状データ（依頼主・届け先の氏名・住所・電話番号）が流出した可能性。手書き送り状・カード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>インフォマート（飲食店向け業務支援サービス「F-Portal／V-Manage」）（最大1万2,500件（アカウント最大1万2,500件、ほか29社の従業員情報最大4,526件・招待情報最大302件・その他136件））</title>
-      <link>https://corp.infomart.co.jp/news/20261224_6234/</link>
-      <guid isPermaLink="false">2026-12-24/インフォマート（飲食店向け業務支援サービス「F-Portal／V-Manage」）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/17夕方〜18日14:34に飲食店向け業務支援サービスの管理基盤「F-Portal」へ不正アクセスがあり、全サービスを緊急停止（12/24再開）。グループ会社Restartz提供の「V-Manage」利用者のアカウント情報最大1万2,500件（氏名・フリガナ・性別・アカウントID等）、29社の従業員情報最大4,526件（氏名・社員番号・雇用区分・役職・所属店舗・メール等）、招待情報最大302件、その他136件（チャット情報・会社/店舗住所・電話等）が流出し、一部データの改ざんも確認。パスワード・口座情報の漏えいはなくカード情報は未保有&lt;br&gt;&lt;br&gt;件数：最大1万2,500件（アカウント最大1万2,500件、ほか29社の従業員情報最大4,526件・招待情報最大302件・その他136件）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>

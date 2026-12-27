@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>MBS (Yon Channel PR system) (32 records)</title>
+      <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
+      <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 32&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>Intermestic (Zoff deliveries, via Sagawa Express) (count undisclosed)</title>
       <link>https://www.zoff.com/news/20261226-9415/</link>
@@ -38,6 +46,14 @@
       <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Mie Prefecture (disability welfare subsidy review, via Meitetsu World Travel) (3 records)</title>
+      <link>https://www.pref.mie.lg.jp/TOPICS/m0324000284.htm</link>
+      <guid isPermaLink="false">2026-12-26/三重県（障害福祉従事者処遇改善支援事業費補助金／名鉄観光サービス経由）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 3&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>Zurich Life Japan (My Page / Z-Life and Z-Navi) (1,500,000 records)</title>
@@ -584,6 +600,22 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Yokohama City (Yako Junior High School) (211 records)</title>
+      <link>https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kyoiku/2026/1225tobu.html</link>
+      <guid isPermaLink="false">2026-12-25/横浜市（市立矢向中学校）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Loss / theft</category>
+      <description>Records affected: 211&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
+      <title>Kitakyushu Municipal Medical Center (lost personal laptop) (163 records)</title>
+      <link>https://www.kitakyu-cho.jp/center/2026/12/content-3.html</link>
+      <guid isPermaLink="false">2026-12-25/北九州市立医療センター（私物ノートパソコン紛失）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Loss / theft</category>
+      <description>Records affected: 163&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Jiho (book and publication deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.jiho.co.jp/blogs/information/20261224</link>
-      <guid isPermaLink="false">2026-12-24/じほう（書籍・出版物等配送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Tamano City (furusato nozei return-gift deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.city.tamano.lg.jp/site/furusatotax/60612.html</link>
-      <guid isPermaLink="false">2026-12-24/玉野市（ふるさと納税返礼品発送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Yamanouchi Town (furusato nozei return-gift deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.town.yamanouchi.nagano.jp/chogai/4775.html</link>
-      <guid isPermaLink="false">2026-12-24/山ノ内町（ふるさと納税返礼品発送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Infomart (F-Portal / V-Manage restaurant operations platform) (12,500 records)</title>
-      <link>https://corp.infomart.co.jp/news/20261224_6234/</link>
-      <guid isPermaLink="false">2026-12-24/インフォマート（飲食店向け業務支援サービス「F-Portal／V-Manage」）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 12,500&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
