@@ -16,6 +16,38 @@
       <description>Records affected: 32&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Hamagakuen (My Page member site) (270,000 records)</title>
+      <link>https://www.hamagakuen.co.jp/member/press/press-39837/</link>
+      <guid isPermaLink="false">2026-12-27/浜学園（会員サイト「マイページ」）</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 270,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Credit Saison (internal system monitoring platform) (5,919 records)</title>
+      <link>https://www.saisoncard.co.jp/customer-support/information/20261227/</link>
+      <guid isPermaLink="false">2026-12-27/クレディセゾン（システム稼働監視用内部システム）</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 5,919&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>NHK Gakuen High School (report management system) (5,114 records)</title>
+      <link>https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6</link>
+      <guid isPermaLink="false">2026-12-27/NHK学園高等学校（レポート管理システム）</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 5,114&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>UC Card (customer numbers, via Credit Saison) (15 records)</title>
+      <link>https://www2.uccard.co.jp/important/pop/20261227_uc.html</link>
+      <guid isPermaLink="false">2026-12-27/ユーシーカード（UCカード顧客番号／クレディセゾン経由）</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 15&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Intermestic (Zoff deliveries, via Sagawa Express) (count undisclosed)</title>
       <link>https://www.zoff.com/news/20261226-9415/</link>
       <guid isPermaLink="false">2026-12-26/インターメスティック（Zoff・商品配送／佐川急便経由）</guid>
@@ -54,6 +86,14 @@
       <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 3&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>ISE Co. (web application servers) (count undisclosed)</title>
+      <link>https://www.ise-hp.com/information/5150/</link>
+      <guid isPermaLink="false">2026-12-26/アイエスイー（Webアプリケーションサーバー）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Zurich Life Japan (My Page / Z-Life and Z-Navi) (1,500,000 records)</title>
@@ -616,6 +656,38 @@
       <description>Records affected: 163&lt;br&gt;Cause: Loss / theft</description>
     </item>
     <item>
+      <title>EDION (renovation quote and project management system) (166,129 records)</title>
+      <link>https://www.edion.co.jp/system/files/news-release/pdf/ja/2026-12/20261225_pr_1_0.pdf</link>
+      <guid isPermaLink="false">2026-12-25/エディオン（リフォーム見積・案件管理システム）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 166,129&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Senior Housing Association (serviced senior housing information system) (62,478 records)</title>
+      <link>https://www.mlit.go.jp/report/press/house07_hh_000322.html</link>
+      <guid isPermaLink="false">2026-12-25/高齢者住宅協会（サービス付き高齢者向け住宅情報提供システム）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 62,478&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Search Core (job portal for people with disabilities) (12,000 records)</title>
+      <link>https://www.search-core.com/notice/</link>
+      <guid isPermaLink="false">2026-12-25/サーチコア（障害者向け求人サイト）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 12,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Granvista Hotels &amp; Resorts (Granvillage membership, via Ignition Point) (92 records)</title>
+      <link>https://www.granvista.co.jp/news/detail/1469</link>
+      <guid isPermaLink="false">2026-12-25/グランビスタ ホテル＆リゾート（会員組織「グランビレッジ」／イグニション・ポイント経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 92&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -734,78 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 536&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>NHK (Japan Prize 2026 festival registration system) (535 records)</title>
-      <link>https://www.daily.co.jp/society/culture/2026/12/24/0021169143.shtml</link>
-      <guid isPermaLink="false">2026-12-24/日本放送協会（日本賞映像祭2026 参加登録システム）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 535&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Tottori Bank (Torigin electronic contract service, via Seiko Solutions) (171 records)</title>
-      <link>https://www.tottoribank.co.jp/oshirase/pdf/2026-12-24.pdf</link>
-      <guid isPermaLink="false">2026-12-24/鳥取銀行（とりぎん電子契約サービス／セイコーソリューションズ経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 171&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>dinos (Fuji TV Flower Net) (count undisclosed)</title>
-      <link>https://dinos-corp.co.jp/whatsnew/2026/12/post-63.html</link>
-      <guid isPermaLink="false">2026-12-24/dinos（フジテレビフラワーネット）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Yamaguchi Prefecture (elderly care facility staff training, via Care Work Foundation / Resaien) (600 records)</title>
-      <link>https://www.pref.yamaguchi.lg.jp/press/375146.html</link>
-      <guid isPermaLink="false">2026-12-24/山口県（高齢者施設等の職員向け研修／介護労働安定センター・リザエン経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 600&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Tachiarai Town (furusato nozei return-gift deliveries, via Sagawa Express) (273 records)</title>
-      <link>https://www.town.tachiarai.fukuoka.jp/kiji0032555/index.html</link>
-      <guid isPermaLink="false">2026-12-24/大刀洗町（ふるさと納税返礼品発送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 273&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Bizen City (furusato nozei return-gift deliveries, via Sagawa Express) (145 records)</title>
-      <link>https://www.city.bizen.okayama.jp/soshiki/109/41429.html</link>
-      <guid isPermaLink="false">2026-12-24/備前市（ふるさと納税返礼品発送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 145&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kato City Hospital (CADA medical payment service, via CADA) (13 records)</title>
-      <link>https://www.city.kato.lg.jp/hospital/news/18344.html</link>
-      <guid isPermaLink="false">2026-12-24/加東市民病院（医療費支払支援「CADA払い」／CADA経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 13&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Sanko Seika (3.5M yen campaign, via Alpha) (count undisclosed)</title>
-      <link>https://www.sanko-seika.co.jp/wp-content/uploads/2026/12/eb19658f4119dbeb0cde3e1491636af8.pdf</link>
-      <guid isPermaLink="false">2026-12-24/三幸製菓（家計の味方 総額350万円分 山分けキャンペーン／アルファ経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>St. Cousair (online shop deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.stcousair.co.jp/company/news/37234</link>
-      <guid isPermaLink="false">2026-12-24/サンクゼール（オンラインショップ等配送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
