@@ -48,6 +48,14 @@
       <description>Records affected: 15&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
+      <link>https://www.takashimaya.co.jp/aboutinfo/excuse/top/info_detail.html?id=6541</link>
+      <guid isPermaLink="false">2026-12-27/高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>Intermestic (Zoff deliveries, via Sagawa Express) (count undisclosed)</title>
       <link>https://www.zoff.com/news/20261226-9415/</link>
       <guid isPermaLink="false">2026-12-26/インターメスティック（Zoff・商品配送／佐川急便経由）</guid>
@@ -688,6 +696,22 @@
       <description>Records affected: 92&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Hiroshima City (senior commemorative gift deliveries, via Sagawa Express) (510 records)</title>
+      <link>https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1054810/1055992.html</link>
+      <guid isPermaLink="false">2026-12-25/広島市（敬老記念品贈呈事業配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 510&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Ministry of Finance (Local Finance Bureau LAN) (count undisclosed)</title>
+      <link>https://lfb.mof.go.jp/gyomu/huseiakusesu_20261225.html</link>
+      <guid isPermaLink="false">2026-12-25/財務省（財務局LAN）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -782,30 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 84,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Saitama Prefectural Omiya Chuo High School (SchoolDB academic system, via Next Brain) (35,757 records)</title>
-      <link>https://www.pref.saitama.lg.jp/f2208/news/page/news2026122401.html</link>
-      <guid isPermaLink="false">2026-12-24/埼玉県立大宮中央高等学校（通信制・校務支援システム「SchoolDB」／ネクスト・ブレイン経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 35,757&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Chubu Electric Power (declined job applicants, via TalentX) (3,914 records)</title>
-      <link>https://www.chuden.co.jp/publicity/press/1218896_3273.html</link>
-      <guid isPermaLink="false">2026-12-24/中部電力（採用選考辞退者情報／TalentX経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 3,914&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kyodo Milk Industry (Meito Home Run Bar campaign, via Mindfree) (536 records)</title>
-      <link>https://www.meito.co.jp/news/20261224.html</link>
-      <guid isPermaLink="false">2026-12-24/協同乳業（メイトー・ホームランバーキャンペーン／マインドフリー経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 536&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>

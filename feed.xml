@@ -48,6 +48,14 @@
       <description>業務委託先クレディセゾンの内部向けシステム稼働監視システムへの不正アクセス（12/24連絡受領・12/25確認）により、ユーシーカードグループ発行のUCカード会員に関する社内システム用のお客さま番号15件が外部に漏えいした可能性。クレジットカード番号・氏名・住所・電話番号・メールアドレスは含まず&lt;br&gt;&lt;br&gt;件数：15件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：クレディセゾン（システム稼働監視用内部システム）</description>
     </item>
     <item>
+      <title>高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
+      <link>https://www.takashimaya.co.jp/aboutinfo/excuse/top/info_detail.html?id=6541</link>
+      <guid isPermaLink="false">2026-12-27/高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>クレディセゾンが運用するシステムへの不正アクセスにより、同社発行の「タカシマヤセゾンカード」「ジェイアール東海タカシマヤセゾンカード」の一部会員について顧客識別番号が漏えいしたおそれ。カード番号・有効期限・暗証番号・セキュリティコードの漏えいは未確認。高島屋ファイナンシャル・パートナーズ発行の各種タカシマヤカードは対象外&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：クレディセゾン（システム稼働監視用内部システム）</description>
+    </item>
+    <item>
       <title>インターメスティック（Zoff・商品配送／佐川急便経由）（非公表）</title>
       <link>https://www.zoff.com/news/20261226-9415/</link>
       <guid isPermaLink="false">2026-12-26/インターメスティック（Zoff・商品配送／佐川急便経由）</guid>
@@ -688,6 +696,22 @@
       <description>12/3 15:43〜18:37に公式アプリ・会員用Webサイトの会員本人確認機能へ複数アクセス元から大量の不正アクセスがあり、12/24に会員システム管理委託先のイグニション・ポイントの調査で判明。グランビレッジ会員92名の氏名・カナ・性別・生年月日・住所・メール・電話・会員ランク・ポイント残高・利用実績が閲覧・取得され漏えい。決済情報は未保有。Webサイトのログイン・新規入会機能を停止し調査継続&lt;br&gt;&lt;br&gt;件数：92名（現時点確認分）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：イグニション・ポイント</description>
     </item>
     <item>
+      <title>広島市（敬老記念品贈呈事業配送／佐川急便経由）（最大510名）</title>
+      <link>https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1054810/1055992.html</link>
+      <guid isPermaLink="false">2026-12-25/広島市（敬老記念品贈呈事業配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>敬老記念品贈呈事業の配送を委託する佐川急便「お荷物問い合わせサービス」への不正アクセス（9/30確認、12/21報告受領）により、今年度100歳を迎える方や家族などの配送先氏名・住所最大510名分が外部に漏えいした可能性。不正利用は未確認&lt;br&gt;&lt;br&gt;件数：最大510名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>財務省（財務局LAN）（調査中）</title>
+      <link>https://lfb.mof.go.jp/gyomu/huseiakusesu_20261225.html</link>
+      <guid isPermaLink="false">2026-12-25/財務省（財務局LAN）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>11/26に財務局が利用する外部とのやり取りが可能なネットワーク（財務局LAN）に対する不審なアクセスを検知し、直ちに遮断および認証情報の無効化を実施。現時点で情報漏えいや不正利用等の具体的被害は未確認ながら、影響範囲と情報漏えいの有無を関係機関・システム運用事業者と連携して調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -782,30 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>ポイントシステムの運用を委託する日本リテイルシステムの別Webサービス用サーバーが12/10〜16に不正アクセスを受け、同サーバー経由でパンジョポイントの顧客管理・ポイントシステムDBへ不正接続されたことを確認。会員および2026/9/1以降の退会者約8万4,000名の氏名（フリガナ含む）・住所・電話番号・生年月日・性別・メールアドレス・会員番号・ログインパスワード・ポイント残高等が漏えいしたおそれ。カード情報は未保有、外部持ち出しの事実は未確認&lt;br&gt;&lt;br&gt;件数：約8万4,000名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：日本リテイルシステム</description>
-    </item>
-    <item>
-      <title>埼玉県立大宮中央高等学校（通信制・校務支援システム「SchoolDB」／ネクスト・ブレイン経由）（3万5,757名（生徒3万5,635名・教職員122名））</title>
-      <link>https://www.pref.saitama.lg.jp/f2208/news/page/news2026122401.html</link>
-      <guid isPermaLink="false">2026-12-24/埼玉県立大宮中央高等学校（通信制・校務支援システム「SchoolDB」／ネクスト・ブレイン経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>通信制課程で利用する校務支援システム「SchoolDB」（提供：ネクスト・ブレイン）への第三者による不正アクセスが12/16に同社から報告され、12/19に情報漏えいの可能性が判明。2019年度以降在籍の生徒3万5,635名の氏名・性別・生年月日・出身中学校/前籍校・生徒番号・住所・電話番号・履修/成績情報・保護者登録データ等と、教職員122名の氏名・職名・ログインID・パスワード等が漏えいした可能性。不正利用は未確認&lt;br&gt;&lt;br&gt;件数：3万5,757名（生徒3万5,635名・教職員122名）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ネクスト・ブレイン</description>
-    </item>
-    <item>
-      <title>中部電力（採用選考辞退者情報／TalentX経由）（3,914件）</title>
-      <link>https://www.chuden.co.jp/publicity/press/1218896_3273.html</link>
-      <guid isPermaLink="false">2026-12-24/中部電力（採用選考辞退者情報／TalentX経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>応募者情報の管理業務を委託するTalentXの採用候補者管理システム「MyTalent CRM」への不正アクセス（12/20確認）に伴い、12/24に漏えいの報告を受け公表。2021〜2025年度のキャリア採用選考辞退者および2021〜2026年度の新卒採用選考辞退者計3,914件の氏名・メールアドレス・生年月日・性別・電話番号・応募時入力情報が漏えい。不正利用・二次被害は未確認&lt;br&gt;&lt;br&gt;件数：3,914件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
-    </item>
-    <item>
-      <title>協同乳業（メイトー・ホームランバーキャンペーン／マインドフリー経由）（536名）</title>
-      <link>https://www.meito.co.jp/news/20261224.html</link>
-      <guid isPermaLink="false">2026-12-24/協同乳業（メイトー・ホームランバーキャンペーン／マインドフリー経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>「家族で楽しむワクワクプレゼント」（ホームラン賞・マイレージ賞）の受付に利用したマインドフリー社のキャンペーン応募フォームサービスが12/13〜14に脆弱性を突く不正アクセスを受け（12/20判明）、2025年・2026年実施分の当選者536名の氏名・住所・電話番号・LINEユーザーID（2025年分は表示名も）が取得された。カード情報等の決済情報は未保有&lt;br&gt;&lt;br&gt;件数：536名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：マインドフリー</description>
     </item>
   </channel>
 </rss>
