@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
+      <link>https://www.jr-tgm.com/informations/detail/712</link>
+      <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>クレディセゾンが運用するシステムへの不正アクセスにより、同社発行の「タカシマヤセゾンカード」「ジェイアール東海タカシマヤセゾンカード」の一部会員について顧客識別番号が漏えいしたおそれ。カード番号・有効期限・暗証番号・セキュリティコードの漏えいは未確認。高島屋ファイナンシャル・パートナーズ発行の各種タカシマヤカードは対象外&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：クレディセゾン（システム稼働監視用内部システム）</description>
+    </item>
     <item>
       <title>MBS（番組宣伝システム「よんチャンネル」）（32名（利用者一覧。ほか番組宣伝用情報））</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
@@ -102,6 +110,14 @@
       <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>Webアプリケーションを運用するサーバーの一部が第三者による不正アクセスを受け、情報が漏えいした可能性が判明。被害拡大防止のため12/26 16時頃に未侵害サーバーを含む全サーバーを停止（「うみログ」「ほかパト」「まるみえホカクン」「いけログ」「TasuCall」「けものおと」など全サービスが停止中、再開未定）。漏えいの有無・内容・影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ビタブリッドジャパン（公式ECサイト・転売防止サービス／アクル経由）（最大延べ1万2,361件（IPアドレス。住所1万2,037・氏名1万1,978・カード一部8,162件等））</title>
+      <link>https://vitabrid.co.jp/information/20261226_01/</link>
+      <guid isPermaLink="false">2026-12-26/ビタブリッドジャパン（公式ECサイト・転売防止サービス／アクル経由）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>2024年8月まで利用していたアクルの「転売防止サービス」のデータ分析システム（Metabase）で2026/8/10〜12に脆弱性を悪用した不正アクセスが発生（11/26報告受領）。解約後もアクル社が保持していた2023/9/21〜2024/8/20の顧客情報（IPアドレス最大1万2,361件・住所1万2,037件・氏名1万1,978件・郵便番号1万1,908件・電話1万1,885件・カナ氏名1万1,398件・メール1万411件・ユーザーID8,866件・カード有効期限8,199件・カード番号の一部8,162件等）が漏えいしたおそれ。カード全桁・セキュリティコードは未保存で、持ち出し痕跡・二次被害は未確認。11月のKARTEの件とは別&lt;br&gt;&lt;br&gt;件数：最大延べ1万2,361件（IPアドレス。住所1万2,037・氏名1万1,978・カード一部8,162件等）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクル</description>
     </item>
     <item>
       <title>チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）（最大150万件）</title>
@@ -712,6 +728,22 @@
       <description>11/26に財務局が利用する外部とのやり取りが可能なネットワーク（財務局LAN）に対する不審なアクセスを検知し、直ちに遮断および認証情報の無効化を実施。現時点で情報漏えいや不正利用等の具体的被害は未確認ながら、影響範囲と情報漏えいの有無を関係機関・システム運用事業者と連携して調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>大阪府（枚方土木事務所・土地処分資料のメール誤送信）（27名）</title>
+      <link>https://www.pref.osaka.lg.jp/hodo/fumin/o130150/prs_50445.html</link>
+      <guid isPermaLink="false">2026-12-25/大阪府（枚方土木事務所・土地処分資料のメール誤送信）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>設定不備・人為的ミス</category>
+      <description>10/22に枚方土木事務所が土地処分に伴う分筆作業委託先の登記測量事務所へ土地登記事項証明書・地積測量図等を大容量ファイル送受信サービスで送付する際、メールアドレスを誤入力し第三者へ誤送信（同日受信者からの連絡で発覚、データ削除を依頼・了承）。計27名分の氏名・住所・印影が漏えい&lt;br&gt;&lt;br&gt;件数：27名&lt;br&gt;原因：設定不備・人為的ミス</description>
+    </item>
+    <item>
+      <title>Fun Standard（オンラインショップ配送／佐川急便経由）（確認中）</title>
+      <link>https://www.funstandard.jp/news/news261225fun</link>
+      <guid isPermaLink="false">2026-12-25/Fun Standard（オンラインショップ配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>商品配送を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便で配送した同社運営オンラインショップ購入者・届け先の送り状データ（氏名・住所・電話番号）が外部漏えいした可能性。カード情報・ログインパスワードは含まない&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
       <title>JKA（競輪・車両情報システム／KEIRIN.JP）（調査中）</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>cloud.configの運用レポート作成ツールでアクセス制御の不備により12/17〜21に外部からレポート（顧客Azure環境の構成・接続情報や担当者メールアドレス等を含み得る）が取得された形跡と、一部Azure環境への不正ログイン・顧客環境への接続試行を確認。またクラウド版GaiXerの開発環境から従業員メールアドレス等を含むユーザー一覧とテスト用問い合わせデータが外部取得されたことを確認。影響顧客数・個人情報件数は精査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>栄研化学（医療機関向け外部精度管理サービス「EQCS-Net」）（調査中）</title>
-      <link>https://www.release.tdnet.info/inbs/140120261224502681.pdf</link>
-      <guid isPermaLink="false">2026-12-24/栄研化学（医療機関向け外部精度管理サービス「EQCS-Net」）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>医療機関等が外部精度管理サービス（EQCS）の参加・結果確認に利用するWebサイト「EQCS-Net」に第三者からの不正アクセスが発生し、利用顧客に関する情報が外部に漏えいした可能性。サービスを一時停止し、流出有無・項目・件数を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>東洋水産（マルちゃんキャンペーン／アルファ経由）（調査中）</title>
-      <link>https://www.maruchan.co.jp/news_topics/entry/2026/12/post_20211226.html</link>
-      <guid isPermaLink="false">2026-12-24/東洋水産（マルちゃんキャンペーン／アルファ経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>キャンペーン運用を委託するアルファのキャンペーンシステム用サーバーが脆弱性を突く不正アクセスを受け（12/16発生）、「ワンタンを買ってその場で当たる！」キャンペーンの当選者未使用QUOカードPayバリューコードの一部窃取・不正使用と、応募者の個人情報（氏名・ふりがな・電話番号・住所・メールアドレス・LINE ID等）の外部漏えいが判明。カード情報は収集しておらず、対象範囲を確認中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
-    </item>
-    <item>
-      <title>藤田医科大学（REDCap・大学学事・事務基幹システム等7システム）（約6万3,000人（漏えい確認約4万3,000人：患者約1.3万人・教職員約3万人、漏えいのおそれ約2万人：学生・家族））</title>
-      <link>https://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html</link>
-      <guid isPermaLink="false">2026-12-24/藤田医科大学（REDCap・大学学事・事務基幹システム等7システム）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/13に複数システムへ不正アクセスがあり、翌14日に研究関連データ管理システム「REDCap」での不正操作が判明。大学学事・学務情報・REDCap・情報共有基盤・事務基幹・文書管理・KnowledgeDeliverの7システムが被害を受け、教職員約3万人と患者・研究対象者約1.3万人の計約4万3,000人の漏えいを確認し、学生・家族約2万人にも漏えいのおそれ。学生家族の運転免許証・健康保険証・マイナンバーカード表面画像や認証情報、一部銀行口座情報等を含む。12/17公表の学務情報システム事案との関連を調査中&lt;br&gt;&lt;br&gt;件数：約6万3,000人（漏えい確認約4万3,000人：患者約1.3万人・教職員約3万人、漏えいのおそれ約2万人：学生・家族）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>パンジョ（パンジョポイント／日本リテイルシステム経由）（約8万4,000名）</title>
-      <link>https://www.panjo.co.jp/pdf/oshirase.pdf</link>
-      <guid isPermaLink="false">2026-12-24/パンジョ（パンジョポイント／日本リテイルシステム経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>ポイントシステムの運用を委託する日本リテイルシステムの別Webサービス用サーバーが12/10〜16に不正アクセスを受け、同サーバー経由でパンジョポイントの顧客管理・ポイントシステムDBへ不正接続されたことを確認。会員および2026/9/1以降の退会者約8万4,000名の氏名（フリガナ含む）・住所・電話番号・生年月日・性別・メールアドレス・会員番号・ログインパスワード・ポイント残高等が漏えいしたおそれ。カード情報は未保有、外部持ち出しの事実は未確認&lt;br&gt;&lt;br&gt;件数：約8万4,000名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：日本リテイルシステム</description>
     </item>
   </channel>
 </rss>

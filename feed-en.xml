@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
+      <link>https://www.jr-tgm.com/informations/detail/712</link>
+      <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
     <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
@@ -102,6 +110,14 @@
       <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Vitabrid Japan (anti-resale service on official online shop, via Akuru) (12,361 records)</title>
+      <link>https://vitabrid.co.jp/information/20261226_01/</link>
+      <guid isPermaLink="false">2026-12-26/ビタブリッドジャパン（公式ECサイト・転売防止サービス／アクル経由）</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 12,361&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>Zurich Life Japan (My Page / Z-Life and Z-Navi) (1,500,000 records)</title>
@@ -712,6 +728,22 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Osaka Prefecture (Hirakata Civil Engineering Office email misdirection) (27 records)</title>
+      <link>https://www.pref.osaka.lg.jp/hodo/fumin/o130150/prs_50445.html</link>
+      <guid isPermaLink="false">2026-12-25/大阪府（枚方土木事務所・土地処分資料のメール誤送信）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 27&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>Fun Standard (online shop deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://www.funstandard.jp/news/news261225fun</link>
+      <guid isPermaLink="false">2026-12-25/Fun Standard（オンラインショップ配送／佐川急便経由）</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
       <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
       <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Eiken Chemical (EQCS-Net external quality control web service) (count undisclosed)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261224502681.pdf</link>
-      <guid isPermaLink="false">2026-12-24/栄研化学（医療機関向け外部精度管理サービス「EQCS-Net」）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Toyo Suisan (Maruchan promotional campaigns, via Alpha) (count undisclosed)</title>
-      <link>https://www.maruchan.co.jp/news_topics/entry/2026/12/post_20211226.html</link>
-      <guid isPermaLink="false">2026-12-24/東洋水産（マルちゃんキャンペーン／アルファ経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Fujita Health University (REDCap and 6 other internal systems) (63,000 records)</title>
-      <link>https://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html</link>
-      <guid isPermaLink="false">2026-12-24/藤田医科大学（REDCap・大学学事・事務基幹システム等7システム）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 63,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Panjo (Panjo Point, via Japan Retail System) (84,000 records)</title>
-      <link>https://www.panjo.co.jp/pdf/oshirase.pdf</link>
-      <guid isPermaLink="false">2026-12-24/パンジョ（パンジョポイント／日本リテイルシステム経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 84,000&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
