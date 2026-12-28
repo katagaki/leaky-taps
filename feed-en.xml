@@ -16,6 +16,126 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>MINKABU THE INFONOID (corporate FX and commodities info service) (280,000 records)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261228504603.pdf</link>
+      <guid isPermaLink="false">2026-12-28/ミンカブ・ジ・インフォノイド（法人向けFX・商品先物情報サービス）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 280,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Fukushima City (waterworks users and contractors, via Tenchijin) (129,055 records)</title>
+      <link>https://www.city.fukushima.fukushima.jp/suido/important-info/21143.html</link>
+      <guid isPermaLink="false">2026-12-28/福島市（上下水道局・水道使用者情報等／天地人経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 129,055&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Sendai City (intractable disease designated physicians list misposted) (1,512 records)</title>
+      <link>https://www.city.sendai.jp/shogai-nanbyo/20261228_kisyahappyou.html</link>
+      <guid isPermaLink="false">2026-12-28/仙台市（難病指定医・協力難病指定医一覧の誤掲載）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 1,512&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>North Medical Center, Kyoto Prefectural University of Medicine (lost SSD with patient photos) (1,201 records)</title>
+      <link>https://www.daily.co.jp/society/national/2026/12/28/0021180977.shtml</link>
+      <guid isPermaLink="false">2026-12-28/京都府立医科大学附属北部医療センター（皮膚科患者情報入りSSD紛失）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Loss / theft</category>
+      <description>Records affected: 1,201&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
+      <title>Hokkaido Otaru Oyo High School (Classi parent message misconfiguration) (102 records)</title>
+      <link>https://news.livedoor.com/article/detail/33173233/</link>
+      <guid isPermaLink="false">2026-12-28/北海道小樽桜陽高等学校（保護者連絡のクラウドサービス設定ミス）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 102&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>Yamaguchi Prefecture (gift deliveries for large families, via Sagawa Express) (96 records)</title>
+      <link>https://news.livedoor.com/article/detail/33174236/</link>
+      <guid isPermaLink="false">2026-12-28/山口県（多子世帯にお祝いギフトを贈る事業／佐川急便経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 96&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>WILLERS (mobi on-demand transit system) (8 records)</title>
+      <link>https://www.willer.co.jp/assets/img/page/top/mobi-news202612.pdf?20261228</link>
+      <guid isPermaLink="false">2026-12-28/WILLERS（オンデマンド交通「mobiシステム」）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 8&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Nissui (bottled food recipe campaign, via Alpha) (5 records)</title>
+      <link>https://www.nissui.co.jp/news/20261228.html</link>
+      <guid isPermaLink="false">2026-12-28/ニッスイ（びん詰レシピチャレンジキャンペーン／アルファ経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 5&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>KDDI Smart Mobility (mobi on-demand transit, via WILLERS) (3 records)</title>
+      <link>https://kddi.smartmobility.co.jp/news/news-3446/</link>
+      <guid isPermaLink="false">2026-12-28/KDDIスマートモビリティ（AIオンデマンド交通「mobi」／WILLERS経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 3&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Rifu Town, Miyagi (mobi on-demand transit, via WILLERS) (1 records)</title>
+      <link>https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html</link>
+      <guid isPermaLink="false">2026-12-28/利府町（AIオンデマンド交通「mobi」／WILLERS経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 1&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>E-Store (ShopServe and 5 other services) (count undisclosed)</title>
+      <link>https://estore.jp/press/20261228/</link>
+      <guid isPermaLink="false">2026-12-28/Eストアー（ショップサーブ等全6サービス）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>AEON Retail (AEON Net Super online grocery) (count undisclosed)</title>
+      <link>https://www.aeonretail.jp/pdf/261228R_0.pdf</link>
+      <guid isPermaLink="false">2026-12-28/イオンリテール（おうちでイオン イオンネットスーパー）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Tsukuba Bank (Tsukuba App, via vendor) (count undisclosed)</title>
+      <link>https://www.tsukubabank.co.jp/cms/article/84e764be8564d458d1b187bdca6afdbae9984f19/</link>
+      <guid isPermaLink="false">2026-12-28/筑波銀行（つくばアプリ／業務委託先経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Zeekstar Tokyo (ticket sales via LivePocket / NHN Techorus) (count undisclosed)</title>
+      <link>https://www.zeekstar.tokyo/news/info/30419/</link>
+      <guid isPermaLink="false">2026-12-28/ジークスター東京（チケット販売「LivePocket」／NHNテコラス経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Veltex Shizuoka (official online store deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://veltex-shop.jp/blogs/news/20261228</link>
+      <guid isPermaLink="false">2026-12-28/ベルテックス静岡（公式オンラインストア商品配送／佐川急便経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -686,126 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 166,129&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Senior Housing Association (serviced senior housing information system) (62,478 records)</title>
-      <link>https://www.mlit.go.jp/report/press/house07_hh_000322.html</link>
-      <guid isPermaLink="false">2026-12-25/高齢者住宅協会（サービス付き高齢者向け住宅情報提供システム）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 62,478&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Search Core (job portal for people with disabilities) (12,000 records)</title>
-      <link>https://www.search-core.com/notice/</link>
-      <guid isPermaLink="false">2026-12-25/サーチコア（障害者向け求人サイト）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 12,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Granvista Hotels &amp; Resorts (Granvillage membership, via Ignition Point) (92 records)</title>
-      <link>https://www.granvista.co.jp/news/detail/1469</link>
-      <guid isPermaLink="false">2026-12-25/グランビスタ ホテル＆リゾート（会員組織「グランビレッジ」／イグニション・ポイント経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 92&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Hiroshima City (senior commemorative gift deliveries, via Sagawa Express) (510 records)</title>
-      <link>https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1054810/1055992.html</link>
-      <guid isPermaLink="false">2026-12-25/広島市（敬老記念品贈呈事業配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 510&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Ministry of Finance (Local Finance Bureau LAN) (count undisclosed)</title>
-      <link>https://lfb.mof.go.jp/gyomu/huseiakusesu_20261225.html</link>
-      <guid isPermaLink="false">2026-12-25/財務省（財務局LAN）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Osaka Prefecture (Hirakata Civil Engineering Office email misdirection) (27 records)</title>
-      <link>https://www.pref.osaka.lg.jp/hodo/fumin/o130150/prs_50445.html</link>
-      <guid isPermaLink="false">2026-12-25/大阪府（枚方土木事務所・土地処分資料のメール誤送信）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 27&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Fun Standard (online shop deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.funstandard.jp/news/news261225fun</link>
-      <guid isPermaLink="false">2026-12-25/Fun Standard（オンラインショップ配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>JKA (Keirin vehicle information system / KEIRIN.JP) (count undisclosed)</title>
-      <link>https://www.keirin-autorace.or.jp/NEWS/20261224.html</link>
-      <guid isPermaLink="false">2026-12-24/JKA（競輪・車両情報システム／KEIRIN.JP）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Daimaru Matsuzakaya Department Stores (Daimaru Matsuzakaya ID / Conesligne) (572,198 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261224502754.pdf</link>
-      <guid isPermaLink="false">2026-12-24/大丸松坂屋百貨店（大丸松坂屋ID・大丸松坂屋アプリ・コネスリーニュ等）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 572,198&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Aioi Nissay Dowa Insurance (Rakutto Movie video service, via livepass) (49,099 records)</title>
-      <link>https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026122401542.pdf</link>
-      <guid isPermaLink="false">2026-12-24/あいおいニッセイ同和損害保険（動画配信サービス「らくっとMovie」／livepass経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 49,099&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>ANA X (ANA Travelers overseas tours) (24,800 records)</title>
-      <link>https://www.ana.co.jp/ja/jp/special-notice/001658.html</link>
-      <guid isPermaLink="false">2026-12-24/ANA X（ANAトラベラーズ海外ツアー）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 24,800&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Ise Municipal General Hospital (health checkup web reservation form) (1,754 records)</title>
-      <link>https://hospital.city.ise.mie.jp/2026/12/16551/</link>
-      <guid isPermaLink="false">2026-12-24/市立伊勢総合病院（健康診断Web予約フォーム）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,754&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>B.LEAGUE (application management system) (1,169 records)</title>
-      <link>https://www.bleague.jp/news_detail/id=669331</link>
-      <guid isPermaLink="false">2026-12-24/ジャパン・プロフェッショナル・バスケットボールリーグ（B.LEAGUE 申請関連業務システム）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,169&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Tokyo FM (listener prize deliveries, via Sagawa Express) (125 records)</title>
-      <link>https://www.tfm.co.jp/company/about/ir/news/108110</link>
-      <guid isPermaLink="false">2026-12-24/エフエム東京（TOKYO FM・リスナープレゼント等発送／佐川急便経由）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 125&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>FIXER (cloud.config reporting tool / cloud GaiXer) (count undisclosed)</title>
-      <link>https://fixer.co.jp/news/2026/12/2026_1224_001_information/</link>
-      <guid isPermaLink="false">2026-12-24/FIXER（cloud.config運用レポート作成ツール・クラウド版GaiXer）</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
