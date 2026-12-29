@@ -32,6 +32,62 @@
       <description>Records affected: 4,711&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Shogakukan (Shogakukan ID and related services) (2,280,000 records)</title>
+      <link>https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf</link>
+      <guid isPermaLink="false">2026-12-29/小学館（小学館IDおよび関連サービス）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 2,280,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Sofmap (customer inquiry system, via PKSHA Technology) (110,798 records)</title>
+      <link>https://www.sofmap.com/contents/?id=info&amp;sid=261229</link>
+      <guid isPermaLink="false">2026-12-29/ソフマップ（問い合わせシステム「PKSHA FAQ」／PKSHA Technology経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 110,798&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Mitsui Sumitomo Insurance (mid-career job candidates, via TalentX) (21,159 records)</title>
+      <link>https://www.ms-ins.com/news/fy2026/pdf/1229_1.pdf</link>
+      <guid isPermaLink="false">2026-12-29/三井住友海上火災保険（キャリア採用候補者情報／TalentX経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 21,159&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Treasure Factory (TREFAC ONLINE and TREFAC FASHION) (1,952 records)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261229504936.pdf</link>
+      <guid isPermaLink="false">2026-12-29/トレジャー・ファクトリー（ECサイト「トレファクONLINE」「TREFAC FASHION」）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,952&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Aioi Nissay Dowa Insurance (mid-career job candidates, via TalentX) (1,729 records)</title>
+      <link>https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026122901543.pdf</link>
+      <guid isPermaLink="false">2026-12-29/あいおいニッセイ同和損害保険（キャリア採用候補者情報／TalentX経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 1,729&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Bic Camera / Kojima (Cycle Anshin Pack roadside service, via Prestige Core Solution) (1,543 records)</title>
+      <link>https://www.kojima.net/corporation/ir/pdf/release20261229.pdf</link>
+      <guid isPermaLink="false">2026-12-29/ビックカメラ・コジマ（ビックカメラサイクル安心パック／プレステージ・コアソリューション経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 1,543&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Virtualex Holdings (Virtualex Consulting external cloud service) (count undisclosed)</title>
+      <link>https://fs2.magicalir.net/tdnet/2026/6193/20261229504902.pdf</link>
+      <guid isPermaLink="false">2026-12-29/バーチャレクス・ホールディングス（バーチャレクス・コンサルティングの外部クラウドサービス）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -750,62 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>San-ei (Online Auto Salon) (count undisclosed)</title>
-      <link>https://carview.yahoo.co.jp/news/detail/b6949eba0a913376605e84bc78ad66d1ddd96572/</link>
-      <guid isPermaLink="false">2026-12-25/三栄（オンラインオートサロン）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Youji Katsudou Kenkyukai (COSMONET customer website) (count undisclosed)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261225504099.pdf</link>
-      <guid isPermaLink="false">2026-12-25/幼児活動研究会（顧客向けWebサイト「COSMONET」）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>OK Corporation (official website) (count undisclosed)</title>
-      <link>https://www.ok-corporation.jp/notice</link>
-      <guid isPermaLink="false">2026-12-25/オーケー（公式サイト）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Japan Post Bank (International Remittance Web Service) (45,000 records)</title>
-      <link>https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf</link>
-      <guid isPermaLink="false">2026-12-25/ゆうちょ銀行（ゆうちょの国際送金）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 45,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>University of Tokyo (mdx I research data platform) (888 records)</title>
-      <link>https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html</link>
-      <guid isPermaLink="false">2026-12-25/東京大学（データ活用社会創成プラットフォーム「mdx I」）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 888&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>EPS Holdings (job applicant data, via TalentX) (554 records)</title>
-      <link>https://www.eps-holdings.co.jp/news/detail/20261225154934.html</link>
-      <guid isPermaLink="false">2026-12-25/EPSホールディングス（採用応募者情報／TalentX経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 554&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Chugoku Electric Power (Power Generator My Page, via service provider) (350 records)</title>
-      <link>https://www.energia.co.jp/assets/info/2026/info20261225.pdf</link>
-      <guid isPermaLink="false">2026-12-25/中国電力（発電者マイページ／サービス提供会社経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 350&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>

@@ -32,6 +32,62 @@
       <description>採用活動で利用するTalentXの採用支援サービス「MyTalent CRM」が12/20に不正アクセスを受け（12/24報告受領、連名で個人情報保護委員会へ報告）、同社採用活動に関連する個人情報4,711名分（TalentX提供の他サービス登録者情報も一部含む）の氏名・メールアドレス・電話番号・生年月日・性別・登録時入力情報等が外部に漏えい。クレジットカード番号等の決済情報は未登録で不正利用・二次被害は未確認&lt;br&gt;&lt;br&gt;件数：4,711名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
     </item>
     <item>
+      <title>小学館（小学館IDおよび関連サービス）（約228万人（推計・調査中））</title>
+      <link>https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf</link>
+      <guid isPermaLink="false">2026-12-29/小学館（小学館IDおよび関連サービス）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/25に不審なアクセスを確認し、第三者が不正取得した管理者認証情報でサーバーに侵入し「小学館ID」および複数関連システムへ不正アクセスしたことが判明（同日システム停止・再構築後、小学館IDは再開）。会員情報や一部関連サービスのメールアドレス・氏名・購入/配送情報等、約228万人分（調査段階の推計）が漏えいしたおそれ。クレジットカード情報の漏えいはなく二次被害も未確認（11月のアララ経由の件とは別）&lt;br&gt;&lt;br&gt;件数：約228万人（推計・調査中）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ソフマップ（問い合わせシステム「PKSHA FAQ」／PKSHA Technology経由）（11万798件（実質ポイントカード番号対象2万5,932件・カード番号とみられる情報14件含む））</title>
+      <link>https://www.sofmap.com/contents/?id=info&amp;sid=261229</link>
+      <guid isPermaLink="false">2026-12-29/ソフマップ（問い合わせシステム「PKSHA FAQ」／PKSHA Technology経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>問い合わせ対応に利用するPKSHA Technologyの「PKSHA FAQ」で、11/6〜7に管理画面への不正ログイン、12/3・9に問い合わせフォーム機能を悪用した別の不正アクセスが発生。2017/9/26〜2026/11/6の顧客情報計110,798件（メール・氏名・ポイントカード番号登録項目82,187件うち初期値216のみを除き実質25,932件、メール・氏名6,214件、メールのみ22,396件、氏名のみ1件）が漏えい。ポイントカード番号入力欄にクレジットカード番号とみられる情報14件が含まれていた。セキュリティコード・電話番号・住所・ログインパスワードは未保有&lt;br&gt;&lt;br&gt;件数：11万798件（実質ポイントカード番号対象2万5,932件・カード番号とみられる情報14件含む）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：PKSHA Technology</description>
+    </item>
+    <item>
+      <title>三井住友海上火災保険（キャリア採用候補者情報／TalentX経由）（最大2万1,159件（登録中1万2,434件・削除済み8,725件））</title>
+      <link>https://www.ms-ins.com/news/fy2026/pdf/1229_1.pdf</link>
+      <guid isPermaLink="false">2026-12-29/三井住友海上火災保険（キャリア採用候補者情報／TalentX経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>キャリア採用候補者の情報管理に利用するTalentXの「MyTalent CRM」が12/20に不正アクセスを受け（12/23報告受領）、2022〜2026年度応募のキャリア採用候補者情報最大21,159件（登録中12,434件・同社側で削除済みだがTalentX側DBに保持されていた8,725件）の氏名・メールアドレス・電話番号・生年月日・性別・居住地・採用関連情報（在籍企業・職種・年収・職歴・最終学歴等）が漏えい。口座番号・クレジットカード番号は含まず不正使用は未確認&lt;br&gt;&lt;br&gt;件数：最大2万1,159件（登録中1万2,434件・削除済み8,725件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>トレジャー・ファクトリー（ECサイト「トレファクONLINE」「TREFAC FASHION」）（1,952件（クレカ決済1,261件・その他決済690件・DB読取り1名））</title>
+      <link>https://www.release.tdnet.info/inbs/140120261229504936.pdf</link>
+      <guid isPermaLink="false">2026-12-29/トレジャー・ファクトリー（ECサイト「トレファクONLINE」「TREFAC FASHION」）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/25の自主点検で不審ファイルを発見し、Webサーバー脆弱性を悪用した不正アクセスを確認（12/26脆弱性修正、12/28クレカ決済停止）。12/7にDBから顧客1名の個人情報（氏名・住所・メール・電話）を読み取られたほか、12/7〜16に計3回注文・決済画面が改ざんされ、改ざん期間中の決済情報1,951件（クレカ決済1,261件：カード名義・番号・有効期限・セキュリティコード等含む、その他決済690件：氏名・住所・メール・電話）が漏えいしたおそれ（10月公表の出張買取・トレファク引越の事案とは別システム）&lt;br&gt;&lt;br&gt;件数：1,952件（クレカ決済1,261件・その他決済690件・DB読取り1名）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>あいおいニッセイ同和損害保険（キャリア採用候補者情報／TalentX経由）（最大1,729件（登録中1,623件・削除済み106件））</title>
+      <link>https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026122901543.pdf</link>
+      <guid isPermaLink="false">2026-12-29/あいおいニッセイ同和損害保険（キャリア採用候補者情報／TalentX経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>キャリア採用候補者の情報管理に利用するTalentXの「MyTalent CRM」が12/20に不正アクセスを受け（12/23報告受領）、2024〜2026年度応募のキャリア採用候補者情報最大1,729件（登録中1,623件・同社側で削除済みだがTalentX側DBに保持されていた106件）の氏名・メールアドレス・電話番号・生年月日・性別・居住地・採用関連情報（在籍企業・職種・年収・職歴・最終学歴等）が漏えい。口座番号・クレジットカード番号は含まず不正使用は未確認&lt;br&gt;&lt;br&gt;件数：最大1,729件（登録中1,623件・削除済み106件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>ビックカメラ・コジマ（ビックカメラサイクル安心パック／プレステージ・コアソリューション経由）（1,543件）</title>
+      <link>https://www.kojima.net/corporation/ir/pdf/release20261229.pdf</link>
+      <guid isPermaLink="false">2026-12-29/ビックカメラ・コジマ（ビックカメラサイクル安心パック／プレステージ・コアソリューション経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>両社が提供する「ビックカメラサイクル安心パック」付帯ロードサービスの業務委託先プレステージ・コアソリューションのシステムが10/29〜30に不正アクセスを受け（12/15報告・12/22件数受領）、2016年8月〜2026年10月のロードサービス利用分1,543件の契約者氏名・住所・要請者氏名（カタカナ）が外部漏えい。クレジットカード情報・口座情報・電話番号・メールアドレスの漏えいや二次被害は未確認&lt;br&gt;&lt;br&gt;件数：1,543件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：プレステージ・インターナショナル（ロードサービス利用者）</description>
+    </item>
+    <item>
+      <title>バーチャレクス・ホールディングス（バーチャレクス・コンサルティングの外部クラウドサービス）（調査中）</title>
+      <link>https://fs2.magicalir.net/tdnet/2026/6193/20261229504902.pdf</link>
+      <guid isPermaLink="false">2026-12-29/バーチャレクス・ホールディングス（バーチャレクス・コンサルティングの外部クラウドサービス）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/27夜に子会社バーチャレクス・コンサルティングが社内業務で利用する外部クラウドサービスの一部へ、不正取得された認証情報を悪用した第三者の不正アクセスが判明（認証情報無効化・アクセス遮断済み）。保存されていた一部ファイルが外部ダウンロードされ、取引先情報および一部取引先関係者の氏名・住所等の個人情報が含まれていた。同社提供のCRM「inspirX」「iXClouZ」や「TENKEI」等への不正アクセスはなく二次利用も未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -750,62 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>海外ツアーブランド「Cui Cui」の予約管理に利用していたUSAELの旅行業システム「TRIPHOO」サーバーが12/2〜6に脆弱性を突く不正アクセスを受けた。2023/1/1以降帰着の渡航者予約情報・顧客マスタ（氏名・生年月日・性別・住所・国籍・旅券番号・電話・メール等、暗号化済みだが復号鍵が影響範囲内に存在した可能性）・Web問い合わせ情報が流出のおそれ。カード情報は未保有、外部流出の事実は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：USAEL（TRIPHOO）</description>
-    </item>
-    <item>
-      <title>三栄（オンラインオートサロン）（調査中）</title>
-      <link>https://carview.yahoo.co.jp/news/detail/b6949eba0a913376605e84bc78ad66d1ddd96572/</link>
-      <guid isPermaLink="false">2026-12-25/三栄（オンラインオートサロン）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>東京オートサロンの展示車両情報等を掲載する「オンラインオートサロン」が11/22〜28に外部から不正アクセスを受け、利用者の氏名・メールアドレス・住所などが流出したおそれがあると12/25に公表（利用者へメール通知）。範囲・件数は未特定で、パスワードは漏れていないとみられ、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>幼児活動研究会（顧客向けWebサイト「COSMONET」）（調査中）</title>
-      <link>https://www.release.tdnet.info/inbs/140120261225504099.pdf</link>
-      <guid isPermaLink="false">2026-12-25/幼児活動研究会（顧客向けWebサイト「COSMONET」）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/14に顧客向けWebサイト「COSMONET」で不審なアクセスログを確認し緊急停止（12/9〜14にWebサーバーソフトウェアの脆弱性悪用とみられる攻撃リクエストを確認）。改ざんや不正プログラム生成等の侵害痕跡は未確認だが、外部通信詳細が確認できないため侵害・情報外部流出の可能性を完全には否定できないとして公表。12/17公表の公式サイト改ざんとは別事案&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>オーケー（公式サイト）（調査中）</title>
-      <link>https://www.ok-corporation.jp/notice</link>
-      <guid isPermaLink="false">2026-12-25/オーケー（公式サイト）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/25に公式サイトへの不正アクセスを確認し一時閉鎖。原因および個人情報への影響の有無を調査中。同サイト上でオーケークラブ会員・ネットスーパー会員・会員カードアプリの個人情報は保有していないとしている&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ゆうちょ銀行（ゆうちょの国際送金）（最大約4.5万名（漏えい確認済み：送金人379名・受取人360名））</title>
-      <link>https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf</link>
-      <guid isPermaLink="false">2026-12-25/ゆうちょ銀行（ゆうちょの国際送金）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/20〜21にWeb申し込みの国際送金サービス「ゆうちょの国際送金」への不正アクセスがあり、12/24に判明し外部通信を遮断・サービスを一時停止。利用登録者約4.5万名と受取人が対象となる可能性があり、送金人379名（アルファベット氏名・住所・口座番号・電話番号）と受取人360名（アルファベット氏名・住所・受取銀行・送金内容・口座番号）の漏えいを確認。口座残高・暗証番号・パスワードの漏えいや不正送金は未確認&lt;br&gt;&lt;br&gt;件数：最大約4.5万名（漏えい確認済み：送金人379名・受取人360名）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>東京大学（データ活用社会創成プラットフォーム「mdx I」）（利用者情報888名（うち個人情報454名・認証情報53件・研究データ15件））</title>
-      <link>https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html</link>
-      <guid isPermaLink="false">2026-12-25/東京大学（データ活用社会創成プラットフォーム「mdx I」）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>情報基盤センターが運用する研究データ基盤「データ活用社会創成プラットフォーム（mdx I）」で12/8にシステムの脆弱性に起因する外部からの不正アクセスが発生し、12/9に認証情報を無効化・一部サービスを停止。12/22時点の調査で、プロジェクト管理者名（ユーザ名・所属プロジェクト名）888名分、個人情報454名分（氏名・メール・電話・所属・役職・所属先所在地の全部または一部）、認証情報53件、研究データ15件（全224件中）の漏えいまたは漏えいの可能性を確認。研究データの改竄や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：利用者情報888名（うち個人情報454名・認証情報53件・研究データ15件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>EPSホールディングス（採用応募者情報／TalentX経由）（554名（EPSホールディングス553名・イーピーエス1名））</title>
-      <link>https://www.eps-holdings.co.jp/news/detail/20261225154934.html</link>
-      <guid isPermaLink="false">2026-12-25/EPSホールディングス（採用応募者情報／TalentX経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>TalentXが提供する採用候補者管理システム「MyTalent CRM」への不正アクセス（12/20確認・12/24報告受領）により、2024年4月期採用以降のイーピーエス・EPLink・EPファーマラインの新卒応募者およびEPNextSキャリア登録者553名（氏名・メール・電話・生年月日・性別・登録時入力情報等）と、イーピーエスが「MyTalentRefer」に登録した1名（メールアドレス）の計554名の個人情報が漏えい。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：554名（EPSホールディングス553名・イーピーエス1名）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
-    </item>
-    <item>
-      <title>中国電力（発電者マイページ／サービス提供会社経由）（約350件）</title>
-      <link>https://www.energia.co.jp/assets/info/2026/info20261225.pdf</link>
-      <guid isPermaLink="false">2026-12-25/中国電力（発電者マイページ／サービス提供会社経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>太陽光発電等の売電契約者向けWEBサービス「発電者マイページ」のサービス提供会社が第三者による不正アクセスを受け、登録顧客の個人情報約350件（契約番号・契約名義・受電地点特定番号・インボイス登録番号・メールアドレス・ログインID・購入電力量/購入料金実績・発電設備住所/出力/設備認定ID/受給開始日/検針日）が外部に流出した可能性。銀行口座情報は含まず、提供会社がサービスを停止。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：約350件&lt;br&gt;原因：委託先・サプライチェーン</description>
     </item>
   </channel>
 </rss>
