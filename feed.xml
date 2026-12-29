@@ -16,6 +16,22 @@
       <description>12/28 2:05に「WebARENA VPSクラウド」の管理システムで第三者による不正アクセスが発生し、同日11:21にサービスを緊急停止（バックアップサービスも停止）。一部顧客731契約の監視アラート送付先メールアドレス・サービス利用に関わる認証情報・サーバー情報（IPアドレス・サーバー名等）が外部漏えいした可能性があり原因・影響範囲を調査中。クレジットカード情報は含まず&lt;br&gt;&lt;br&gt;件数：731契約&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>シャープ（公式通販「COCORO STORE」応募・アンケートフォーム）（19万8,466人（会員データ19万7,279人・非会員データ1,187人））</title>
+      <link>https://corporate.jp.sharp/info/notices/261229-a.html</link>
+      <guid isPermaLink="false">2026-12-29/シャープ（公式通販「COCORO STORE」応募・アンケートフォーム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/27に公式通販「COCORO STORE」で使用するECシステム内の応募フォーム・アンケートフォームへの第三者による不正アクセスを確認し、同日5:30にストアを停止。会員データ（退会済み含む）19万7,279人および非会員データ1,187人の計19万8,466人分の氏名・住所・電話番号・メールアドレス・性別・年齢・生年月日・注文金額・カート内容・フォーム回答内容（添付ファイル含む）等が外部流出。クレジットカード情報・パスワードは含まず&lt;br&gt;&lt;br&gt;件数：19万8,466人（会員データ19万7,279人・非会員データ1,187人）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>日立製作所（採用活動関連情報／TalentX経由）（4,711名）</title>
+      <link>https://www.hitachi.com/ja-jp/information/articles/2026/1229/</link>
+      <guid isPermaLink="false">2026-12-29/日立製作所（採用活動関連情報／TalentX経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>採用活動で利用するTalentXの採用支援サービス「MyTalent CRM」が12/20に不正アクセスを受け（12/24報告受領、連名で個人情報保護委員会へ報告）、同社採用活動に関連する個人情報4,711名分（TalentX提供の他サービス登録者情報も一部含む）の氏名・メールアドレス・電話番号・生年月日・性別・登録時入力情報等が外部に漏えい。クレジットカード番号等の決済情報は未登録で不正利用・二次被害は未確認&lt;br&gt;&lt;br&gt;件数：4,711名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
       <title>ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -374,6 +390,54 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>「AI等を活用した水道管路診断業務」を委託する天地人のサーバーへの不正アクセスを12/27に覚知し公表。市町村が提供した水道の漏水履歴データおよび関連する住所・氏名・電話番号等の個人情報が漏えいした可能性があり件数は調査中。取得や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：天地人（クラウドストレージ「宇宙水道局」・「天地人コンパス」）</description>
+    </item>
+    <item>
+      <title>ニチイ学館（採用応募者・研修修了者情報／TalentX経由）（47,733件（うち6件は要配慮個人情報含む））</title>
+      <link>https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf</link>
+      <guid isPermaLink="false">2026-12-28/ニチイ学館（採用応募者・研修修了者情報／TalentX経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>採用に関するメール配信に利用するTalentXの「MyTalent CRM」への不正アクセス（12/20連絡・12/23漏えい報告受領）により、介護職採用辞退者・介護おさらいレッスン/相談会参加者・介護職員初任者研修修了者・キャリア登録者等の一部47,733件（12/23時点、うち6件に要配慮個人情報含む）の氏名・メールアドレス・電話番号・生年月日・性別・保有資格等が外部に漏えい。決済情報は未保有で二次被害は未確認&lt;br&gt;&lt;br&gt;件数：47,733件（うち6件は要配慮個人情報含む）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>ニチイケアパレス（採用応募者・退職者情報／TalentX経由）（2,149件）</title>
+      <link>https://www.nichii-carepalace.co.jp/news/20261228-48229.html</link>
+      <guid isPermaLink="false">2026-12-28/ニチイケアパレス（採用応募者・退職者情報／TalentX経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>採用情報管理・メール配信に利用するTalentXの「MyTalent CRM」への不正アクセス（12/20連絡・12/23報告受領）により、キャリア登録者・採用応募者・退職者の一部2,149件（12/23時点）の氏名・メールアドレス・電話番号・生年月日・性別・保有資格・転職意向等が外部に漏えい。決済情報は未保有で二次被害は未確認&lt;br&gt;&lt;br&gt;件数：2,149件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>サザビーリーグ（キャリア登録・カムバック制度登録情報／TalentX経由）（67件）</title>
+      <link>https://www.sazaby-league.co.jp/news/871478</link>
+      <guid isPermaLink="false">2026-12-28/サザビーリーグ（キャリア登録・カムバック制度登録情報／TalentX経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>キャリア登録およびLEAGUEカムバック制度の管理を委託するTalentXの「MyTalent CRM」への不正アクセス（12/23報告受領、12/25連名で個人情報保護委員会へ報告）により、2025/9/20〜2026/12/23に登録された67件の氏名・メールアドレス・電話番号・生年月日・性別・学歴・職歴・処遇等の採用関連情報が流出。社内システムとの連携はなく二次被害は未確認&lt;br&gt;&lt;br&gt;件数：67件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
+    </item>
+    <item>
+      <title>佐渡市教育委員会（社会教育課・スポーツ教室参加者情報）（41名）</title>
+      <link>https://www.city.sado.niigata.jp/uploaded/attachment/63868.pdf</link>
+      <guid isPermaLink="false">2026-12-28/佐渡市教育委員会（社会教育課・スポーツ教室参加者情報）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>設定不備・人為的ミス</category>
+      <description>教育委員会社会教育課の職員がスポーツ教室の参加者報告を受け取る際、誤って第三者が閲覧できる市ホームページの「アンケートフォーム」機能を使用して作成し、5/20〜12/25（硬式野球教室は10/21〜12/25）の間、バドミントン・軟式野球・卓球・硬式野球教室に参加する小中高校生41名の氏名（漢字・ふりがな・ローマ字）が閲覧可能な状態となっていた。12/25の外部問い合わせで判明し同日非公開化、保護者へ説明・謝罪&lt;br&gt;&lt;br&gt;件数：41名&lt;br&gt;原因：設定不備・人為的ミス</description>
+    </item>
+    <item>
+      <title>群馬県（安中土木事務所・免状交付申請書の所在不明）（1名）</title>
+      <link>https://www.pref.gunma.jp/site/houdou/788798.html</link>
+      <guid isPermaLink="false">2026-12-28/群馬県（安中土木事務所・免状交付申請書の所在不明）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>紛失・盗難</category>
+      <description>安中土木事務所が12/14に受理した「乙種火薬類取扱保安責任者免状」の交付申請に関する文書（申請者1名の氏名・住所・生年月日等を記載）について、事務処理の過程で消防保安課に届いておらず所在不明となっていることが12/23に判明。12/28に申請者へ説明・謝罪し、捜索を継続&lt;br&gt;&lt;br&gt;件数：1名&lt;br&gt;原因：紛失・盗難</description>
+    </item>
+    <item>
+      <title>八尾市（地域通貨アプリ「まちのコイン（やおやお）」／カヤック経由）（調査中）</title>
+      <link>https://www.city.yao.osaka.jp/sangyou_business/sangyoushinkou_kigyoushien/1014674/1012834/1008794/1012837/1026802.html</link>
+      <guid isPermaLink="false">2026-12-28/八尾市（地域通貨アプリ「まちのコイン（やおやお）」／カヤック経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>導入している地域通貨アプリ「まちのコイン（やおやお）」の運営会社カヤックの管理画面への不正アクセス（12/25深夜〜26日、ブルートフォース攻撃）により一部地域の管理者アカウントに不正ログインされ、利用者・スポット情報の一部が取得されたと公表（12/26から全サービス停止）。内容・範囲を精査中でパスワード漏えいは未確認、決済情報は未保有&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：カヤック（コミュニティ通貨サービス「まちのコイン」）</description>
     </item>
     <item>
       <title>MBS（番組宣伝システム「よんチャンネル」）（32名（利用者一覧。ほか番組宣伝用情報））</title>
@@ -742,70 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>太陽光発電等の売電契約者向けWEBサービス「発電者マイページ」のサービス提供会社が第三者による不正アクセスを受け、登録顧客の個人情報約350件（契約番号・契約名義・受電地点特定番号・インボイス登録番号・メールアドレス・ログインID・購入電力量/購入料金実績・発電設備住所/出力/設備認定ID/受給開始日/検針日）が外部に流出した可能性。銀行口座情報は含まず、提供会社がサービスを停止。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：約350件&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>日本自動車連盟（採用タレントプール／TalentX経由）（255件）</title>
-      <link>https://jaf.or.jp/common/news/2026/20261225-001</link>
-      <guid isPermaLink="false">2026-12-25/日本自動車連盟（採用タレントプール／TalentX経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>採用活動用のタレントプール管理を委託するTalentXの採用候補者管理システム「MyTalent CRM」への不正アクセス（12/20確認・12/24漏えい確認）により、キャリア登録希望者・アルムナイ採用対象者・新卒採用辞退者のうち登録希望者255件の氏名・メールアドレス・生年月日・性別・電話番号・登録時入力内容が外部に漏えい。JAFとTalentX連名で個人情報保護委員会へ報告&lt;br&gt;&lt;br&gt;件数：255件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
-    </item>
-    <item>
-      <title>九州フィナンシャルグループ（アルムナイ・キャリア登録／TalentX経由）（178名）</title>
-      <link>https://www.kyushu-fg.co.jp/cmn_sorry/pdf/News1225_2.pdf</link>
-      <guid isPermaLink="false">2026-12-25/九州フィナンシャルグループ（アルムナイ・キャリア登録／TalentX経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>アルムナイ登録・キャリア登録の運営に利用するTalentXの「MyTalent CRM」への不正アクセスにより、「KFGグループアルムナイ・キャリア登録」に登録していた178名の氏名・メールアドレス・電話番号・生年月日・職務経歴等が外部に漏えい。利用を停止し対象者へ個別連絡を実施。二次被害は未確認&lt;br&gt;&lt;br&gt;件数：178名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
-    </item>
-    <item>
-      <title>赤磐市（体育施設定期利用団体向けメール誤送信）（45件）</title>
-      <link>https://news.ksb.co.jp/article/17164075</link>
-      <guid isPermaLink="false">2026-12-25/赤磐市（体育施設定期利用団体向けメール誤送信）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>設定不備・人為的ミス</category>
-      <description>12/22に市職員が体育施設定期利用団体へ一斉メールを送信した際、BCCとすべき宛先をCCで送信し、個人名とメールアドレス45件が他の受信者から閲覧可能な状態となり漏えい（同日受信者からの連絡で判明）。追跡調査の結果、12/8・12・15・18・22にも同様の誤送信が確認された&lt;br&gt;&lt;br&gt;件数：45件&lt;br&gt;原因：設定不備・人為的ミス</description>
-    </item>
-    <item>
-      <title>日本野球機構（NPBオフィシャルオンラインショップ配送／佐川急便経由）（非公表）</title>
-      <link>https://npb.jp/news/detail/20261225_01.html</link>
-      <guid isPermaLink="false">2026-12-25/日本野球機構（NPBオフィシャルオンラインショップ配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>NPBオフィシャルオンラインショップ（運営会社経由）の配送委託先である佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便を通じて発送された商品の届け先氏名・住所・電話番号が流出した可能性。カード情報・パスワードは含まず、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>イケア・ジャパン（IKEA Family 商品レビュー機能／外部委託先経由）（約288万人）</title>
-      <link>https://www.ikea.com/jp/ja/newsroom/corporate-news/20261225-data-breach-announce-pub97f63c00/</link>
-      <guid isPermaLink="false">2026-12-25/イケア・ジャパン（IKEA Family 商品レビュー機能／外部委託先経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>商品レビューの管理を委託する外部サービス提供会社への不正アクセスにより、IKEA Familyメンバーのうち2024/8/31以前に商品レビュー依頼メールを送付した日本国内の顧客約288万人の氏名またはニックネーム・メールアドレス・レビュー対象商品の注文情報が漏えいした可能性。住所・電話番号・生年月日・ログインパスワード・クレジットカード情報は含まれず、不正利用は未確認&lt;br&gt;&lt;br&gt;件数：約288万人&lt;br&gt;原因：委託先・サプライチェーン</description>
-    </item>
-    <item>
-      <title>埼玉県（社会生活基本調査 統計調査員向け発送／佐川急便経由）（281名）</title>
-      <link>https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html</link>
-      <guid isPermaLink="false">2026-12-25/埼玉県（社会生活基本調査 統計調査員向け発送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>2026年8月に令和8年社会生活基本調査の統計調査員への調査用物品発送を委託した佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、12/21に報告を受け公表。統計調査員281名の氏名・住所・電話番号が外部に流出した可能性。対象者へ郵送で通知し、不正利用は未確認&lt;br&gt;&lt;br&gt;件数：281名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>電響社（オンラインショップ・修理品等配送／佐川急便経由）（確認中）</title>
-      <link>https://www.denkyosha.co.jp/wp-content/uploads/2026/12/%E9%85%8D%E9%80%81%E5%A7%94%E8%A8%97%E5%85%88%EF%BC%88%E4%BD%90%E5%B7%9D%E6%80%A5%E4%BE%BF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%EF%BC%89%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
-      <guid isPermaLink="false">2026-12-25/電響社（オンラインショップ・修理品等配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>配送業務を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便で発送した同社オンラインショップ（MAXZEN・CHIQ）、マクセルオンラインショップ購入品、修理依頼品、公式Xキャンペーン当選賞品の送り状データ（届け先の氏名・住所・電話番号）が流出した可能性。カード情報・パスワードは含まず、件数は佐川急便で確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>サンクト・ジャパン（Power Plate商品配送等／佐川急便経由）（確認中）</title>
-      <link>https://powerplate.jp/post/261225</link>
-      <guid isPermaLink="false">2026-12-25/サンクト・ジャパン（Power Plate商品配送等／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>Power Plate（パワープレート）等の商品配送に利用する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便を通じて発送した荷物の送り状データ（依頼主・届け先の氏名・住所・電話番号）が外部に流出した可能性。カード情報・パスワード・手書き送り状は含まず、佐川急便にて対象を確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
     </item>
   </channel>
 </rss>

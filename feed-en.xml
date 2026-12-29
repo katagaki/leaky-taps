@@ -16,6 +16,22 @@
       <description>Records affected: 731&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Sharp (COCORO STORE entry and survey forms) (198,466 records)</title>
+      <link>https://corporate.jp.sharp/info/notices/261229-a.html</link>
+      <guid isPermaLink="false">2026-12-29/シャープ（公式通販「COCORO STORE」応募・アンケートフォーム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 198,466&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hitachi (recruiting data, via TalentX) (4,711 records)</title>
+      <link>https://www.hitachi.com/ja-jp/information/articles/2026/1229/</link>
+      <guid isPermaLink="false">2026-12-29/日立製作所（採用活動関連情報／TalentX経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 4,711&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -371,6 +387,54 @@
       <title>Oita Prefecture (AI water pipe diagnostics, via Tenchijin) (count undisclosed)</title>
       <link>https://www.pref.oita.jp/soshiki/13350/20261228.html</link>
       <guid isPermaLink="false">2026-12-28/大分県（AI等を活用した水道管路診断業務／天地人経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Nichii Gakkan (job applicants and trainees, via TalentX) (47,733 records)</title>
+      <link>https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf</link>
+      <guid isPermaLink="false">2026-12-28/ニチイ学館（採用応募者・研修修了者情報／TalentX経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 47,733&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Nichii Care Palace (job applicants and former employees, via TalentX) (2,149 records)</title>
+      <link>https://www.nichii-carepalace.co.jp/news/20261228-48229.html</link>
+      <guid isPermaLink="false">2026-12-28/ニチイケアパレス（採用応募者・退職者情報／TalentX経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 2,149&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>SAZABY LEAGUE (career and comeback registrants, via TalentX) (67 records)</title>
+      <link>https://www.sazaby-league.co.jp/news/871478</link>
+      <guid isPermaLink="false">2026-12-28/サザビーリーグ（キャリア登録・カムバック制度登録情報／TalentX経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 67&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Sado City Board of Education (sports class participants) (41 records)</title>
+      <link>https://www.city.sado.niigata.jp/uploaded/attachment/63868.pdf</link>
+      <guid isPermaLink="false">2026-12-28/佐渡市教育委員会（社会教育課・スポーツ教室参加者情報）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 41&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>Gunma Prefecture (Annaka Civil Engineering Office lost license application) (1 records)</title>
+      <link>https://www.pref.gunma.jp/site/houdou/788798.html</link>
+      <guid isPermaLink="false">2026-12-28/群馬県（安中土木事務所・免状交付申請書の所在不明）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Loss / theft</category>
+      <description>Records affected: 1&lt;br&gt;Cause: Loss / theft</description>
+    </item>
+    <item>
+      <title>Yao City, Osaka (Machino Coin Yaoyao app, via Kayac) (count undisclosed)</title>
+      <link>https://www.city.yao.osaka.jp/sangyou_business/sangyoushinkou_kigyoushien/1014674/1012834/1008794/1012837/1026802.html</link>
+      <guid isPermaLink="false">2026-12-28/八尾市（地域通貨アプリ「まちのコイン（やおやお）」／カヤック経由）</guid>
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
@@ -742,70 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 350&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>JAF (recruitment talent pool, via TalentX) (255 records)</title>
-      <link>https://jaf.or.jp/common/news/2026/20261225-001</link>
-      <guid isPermaLink="false">2026-12-25/日本自動車連盟（採用タレントプール／TalentX経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 255&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kyushu Financial Group (alumni and career registration, via TalentX) (178 records)</title>
-      <link>https://www.kyushu-fg.co.jp/cmn_sorry/pdf/News1225_2.pdf</link>
-      <guid isPermaLink="false">2026-12-25/九州フィナンシャルグループ（アルムナイ・キャリア登録／TalentX経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 178&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Akaiwa City (email misdirection to sports facility user groups) (45 records)</title>
-      <link>https://news.ksb.co.jp/article/17164075</link>
-      <guid isPermaLink="false">2026-12-25/赤磐市（体育施設定期利用団体向けメール誤送信）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 45&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Nippon Professional Baseball (NPB official online shop deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://npb.jp/news/detail/20261225_01.html</link>
-      <guid isPermaLink="false">2026-12-25/日本野球機構（NPBオフィシャルオンラインショップ配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>IKEA Japan (IKEA Family product review service, via external vendor) (2,880,000 records)</title>
-      <link>https://www.ikea.com/jp/ja/newsroom/corporate-news/20261225-data-breach-announce-pub97f63c00/</link>
-      <guid isPermaLink="false">2026-12-25/イケア・ジャパン（IKEA Family 商品レビュー機能／外部委託先経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 2,880,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Saitama Prefecture (survey enumerator deliveries, via Sagawa Express) (281 records)</title>
-      <link>https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html</link>
-      <guid isPermaLink="false">2026-12-25/埼玉県（社会生活基本調査 統計調査員向け発送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 281&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Denkyosha (online store and repair deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.denkyosha.co.jp/wp-content/uploads/2026/12/%E9%85%8D%E9%80%81%E5%A7%94%E8%A8%97%E5%85%88%EF%BC%88%E4%BD%90%E5%B7%9D%E6%80%A5%E4%BE%BF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%EF%BC%89%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf</link>
-      <guid isPermaLink="false">2026-12-25/電響社（オンラインショップ・修理品等配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Sanct Japan (Power Plate product deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://powerplate.jp/post/261225</link>
-      <guid isPermaLink="false">2026-12-25/サンクト・ジャパン（Power Plate商品配送等／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
