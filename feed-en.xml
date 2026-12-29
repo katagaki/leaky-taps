@@ -88,6 +88,30 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Tokyo Stock Exchange (facility tour reservation site) (1,870 records)</title>
+      <link>https://www.jpx.co.jp/corporate/news/news-releases/0060/20261229-01.html</link>
+      <guid isPermaLink="false">2026-12-29/東京証券取引所（見学予約登録サイト）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,870&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Anicom Insurance (My Page and veterinary contract verification system) (564 records)</title>
+      <link>https://www.anicom-sompo.co.jp/news-release/2026/20261228/</link>
+      <guid isPermaLink="false">2026-12-29/アニコム損害保険（マイページ・契約有効性確認システム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 564&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>WeIns (Phishing Buster and Yadminn guest registry) (count undisclosed)</title>
+      <link>https://co-reception.com/20261229-securityincident/</link>
+      <guid isPermaLink="false">2026-12-29/WeIns（宿泊施設向け「フィッシングバスター」「新宿泊者名簿（Yadminn）」）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -496,6 +520,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Nanairo Life Insurance (insurance system) (4 records)</title>
+      <link>https://www.nanairolife.co.jp/app2/wp-content/uploads/2026/12/20261228.pdf</link>
+      <guid isPermaLink="false">2026-12-28/なないろ生命保険（生命保険システム）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 4&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 40&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Shuei Yobiko (video learning system, via Digital Knowledge) (9 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261225503498.pdf</link>
-      <guid isPermaLink="false">2026-12-25/秀英予備校（映像学習システム／デジタル・ナレッジ経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 9&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Fukuda Denshi (medical device deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.fukuda.co.jp/news/pdf-cms/356c2f283ce48b91f8cbcff6d1ff8d2be712a59a.pdf</link>
-      <guid isPermaLink="false">2026-12-25/フクダ電子（医療機器等配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Dokkyo University (short-term study abroad arrangements, via Meitetsu World Travel) (count undisclosed)</title>
-      <link>https://www.dokkyo.ac.jp/information/2026/20261225009677.html</link>
-      <guid isPermaLink="false">2026-12-25/獨協大学（短期協定校留学手配／名鉄観光サービス経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nihonbashi Yumeya (Cui Cui overseas tour reservations, via USAEL TRIPHOO) (count undisclosed)</title>
-      <link>https://www.tokutenryoko.com/notice/2026/dec/triphoo/</link>
-      <guid isPermaLink="false">2026-12-25/日本橋夢屋（海外ツアー「Cui Cui」予約管理／USAEL「TRIPHOO」経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>

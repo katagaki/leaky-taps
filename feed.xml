@@ -88,6 +88,30 @@
       <description>12/27夜に子会社バーチャレクス・コンサルティングが社内業務で利用する外部クラウドサービスの一部へ、不正取得された認証情報を悪用した第三者の不正アクセスが判明（認証情報無効化・アクセス遮断済み）。保存されていた一部ファイルが外部ダウンロードされ、取引先情報および一部取引先関係者の氏名・住所等の個人情報が含まれていた。同社提供のCRM「inspirX」「iXClouZ」や「TENKEI」等への不正アクセスはなく二次利用も未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>東京証券取引所（見学予約登録サイト）（最大1,870件）</title>
+      <link>https://www.jpx.co.jp/corporate/news/news-releases/0060/20261229-01.html</link>
+      <guid isPermaLink="false">2026-12-29/東京証券取引所（見学予約登録サイト）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/28に施設見学予約受付用Webサービス「見学予約登録サイト」への複数回の不正アクセス記録を確認し、同日サイトを一時閉鎖。施設見学を予約していた代表者・予約者の氏名・メールアドレス・電話番号・代表者の国/地域/都道府県・見学日・団体名・人数等の個人情報最大1,870件が第三者に取得された可能性。実際の取得有無や件数は未確認&lt;br&gt;&lt;br&gt;件数：最大1,870件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>アニコム損害保険（マイページ・契約有効性確認システム）（延べ564件（マイページ54件・契約有効性確認システム510名、ほか対応医療機関16施設））</title>
+      <link>https://www.anicom-sompo.co.jp/news-release/2026/20261228/</link>
+      <guid isPermaLink="false">2026-12-29/アニコム損害保険（マイページ・契約有効性確認システム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/25に契約者向けマイページ、12/28に対応医療機関向け「契約有効性確認システム」で12/5以降の第三者による不正ログインを確認。マイページは計54件（確認45件・可能性9件）の氏名・生年月日・性別・住所・電話・メール・証券番号・契約内容・口座情報一部（下3桁）・カード番号下4桁・どうぶつ名等が閲覧された可能性。契約有効性確認システムでは16施設のアカウントが関係し、510名分の証券番号・姓・どうぶつ名・疾患名・発症日・診療日・診療費・保険金請求/支払額等が閲覧・漏えい。二次被害は未確認で12/30〜1/4に一部Webサービスを停止&lt;br&gt;&lt;br&gt;件数：延べ564件（マイページ54件・契約有効性確認システム510名、ほか対応医療機関16施設）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>WeIns（宿泊施設向け「フィッシングバスター」「新宿泊者名簿（Yadminn）」）（調査中）</title>
+      <link>https://co-reception.com/20261229-securityincident/</link>
+      <guid isPermaLink="false">2026-12-29/WeIns（宿泊施設向け「フィッシングバスター」「新宿泊者名簿（Yadminn）」）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>2026年12月に宿泊施設向けサービス「フィッシングバスター」および「新宿泊者名簿（Yadminn）」のサーバーへの第三者による不正アクセスを確認し両サービスを停止（個人情報保護委員会へ速報提出）。宿泊施設利用者の氏名・生年月日・国籍・職業・住所・電話番号・メールアドレス・旅券番号・宿泊施設名・宿泊日・予約メッセージが外部漏えいし、宿泊施設や予約サイトを装うWhatsApp等でのフィッシング詐欺報告あり。クレジットカード情報は含まず、旅券画像の閲覧有無と影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -496,6 +520,14 @@
       <description>導入している地域通貨アプリ「まちのコイン（やおやお）」の運営会社カヤックの管理画面への不正アクセス（12/25深夜〜26日、ブルートフォース攻撃）により一部地域の管理者アカウントに不正ログインされ、利用者・スポット情報の一部が取得されたと公表（12/26から全サービス停止）。内容・範囲を精査中でパスワード漏えいは未確認、決済情報は未保有&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：カヤック（コミュニティ通貨サービス「まちのコイン」）</description>
     </item>
     <item>
+      <title>なないろ生命保険（生命保険システム）（4名（現時点の確認分・調査継続中））</title>
+      <link>https://www.nanairolife.co.jp/app2/wp-content/uploads/2026/12/20261228.pdf</link>
+      <guid isPermaLink="false">2026-12-28/なないろ生命保険（生命保険システム）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>同社システムへの第三者による不正アクセスにより、現時点で顧客4名の個人情報が社外に漏えいしたことを確認（調査継続中）。内訳は申込書記載情報2名（氏名・生年月日・性別・住所・メールアドレス、うち1名は職業および指定代理請求人の氏名・生年月日・性別・続柄含む）と告知書記載情報2名（氏名・生年月日・性別・傷病名・傷病歴）。口座情報・クレジットカード情報・マイナンバーの漏えいや二次被害は未確認で、ネット見積り・申込みや口座変更等の一部Web手続きを当面停止&lt;br&gt;&lt;br&gt;件数：4名（現時点の確認分・調査継続中）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>MBS（番組宣伝システム「よんチャンネル」）（32名（利用者一覧。ほか番組宣伝用情報））</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>キャンペーン運営を委託するアルファへの不正アクセスにより、過去に実施した6件のキャンペーン（ほほえみ・南葛SC・生のとき・ハイキュー!!等）に応募した顧客40名分のメールアドレスの漏えいを確認。氏名・住所等の漏えいは現時点で未確認ながら、被害詳細・影響範囲は引き続き調査中&lt;br&gt;&lt;br&gt;件数：40名（メールアドレス確認分。ほか調査中）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アルファ（キャンペーンシステム）</description>
-    </item>
-    <item>
-      <title>秀英予備校（映像学習システム／デジタル・ナレッジ経由）（9名）</title>
-      <link>https://www.release.tdnet.info/inbs/140120261225503498.pdf</link>
-      <guid isPermaLink="false">2026-12-25/秀英予備校（映像学習システム／デジタル・ナレッジ経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>業務委託先のデジタル・ナレッジが管理する「映像学習システム」関連サーバーが12/20に不正アクセスを受け外部送信された（12/22連絡・遮断、12/23特定）。対象9名の会員番号（ログインID）・氏名・電話番号・性別が漏えい。自社システムへの侵入は未確認&lt;br&gt;&lt;br&gt;件数：9名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：デジタル・ナレッジ</description>
-    </item>
-    <item>
-      <title>フクダ電子（医療機器等配送／佐川急便経由）（確認中）</title>
-      <link>https://www.fukuda.co.jp/news/pdf-cms/356c2f283ce48b91f8cbcff6d1ff8d2be712a59a.pdf</link>
-      <guid isPermaLink="false">2026-12-25/フクダ電子（医療機器等配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>医療機器の配送等を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、当社グループの配送分も対象に含まれる可能性が判明し公表。2026/6/21〜9/30に佐川急便へ配送委託した荷物の送り状データ（依頼主・届け先の氏名・住所・電話番号）が漏えいした可能性。カード情報・パスワード・手書き送り状は対象外で、影響範囲・対象患者・医療機関を確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>獨協大学（短期協定校留学手配／名鉄観光サービス経由）（調査中）</title>
-      <link>https://www.dokkyo.ac.jp/information/2026/20261225009677.html</link>
-      <guid isPermaLink="false">2026-12-25/獨協大学（短期協定校留学手配／名鉄観光サービス経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>短期協定校留学の業務委託先である名鉄観光サービスのWEBシステムで不正アクセスの痕跡が確認されたことに伴い公表。同社に登録された氏名・生年月日・性別・住所・連絡先・パスポート番号等が漏えいした可能性があり、詳細は同社で調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：名鉄観光サービス（旅行商品予約Webシステム）</description>
-    </item>
-    <item>
-      <title>日本橋夢屋（海外ツアー「Cui Cui」予約管理／USAEL「TRIPHOO」経由）（調査中）</title>
-      <link>https://www.tokutenryoko.com/notice/2026/dec/triphoo/</link>
-      <guid isPermaLink="false">2026-12-25/日本橋夢屋（海外ツアー「Cui Cui」予約管理／USAEL「TRIPHOO」経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>海外ツアーブランド「Cui Cui」の予約管理に利用していたUSAELの旅行業システム「TRIPHOO」サーバーが12/2〜6に脆弱性を突く不正アクセスを受けた。2023/1/1以降帰着の渡航者予約情報・顧客マスタ（氏名・生年月日・性別・住所・国籍・旅券番号・電話・メール等、暗号化済みだが復号鍵が影響範囲内に存在した可能性）・Web問い合わせ情報が流出のおそれ。カード情報は未保有、外部流出の事実は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：USAEL（TRIPHOO）</description>
     </item>
   </channel>
 </rss>
