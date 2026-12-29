@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>NTTPC Communications (WebARENA VPS Cloud) (731 records)</title>
+      <link>https://www.nttpc.co.jp/press/important/2026/12/202612291001.html</link>
+      <guid isPermaLink="false">2026-12-29/NTTPCコミュニケーションズ（WebARENA VPSクラウド）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 731&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
@@ -310,6 +318,62 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Ransomware</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
+    </item>
+    <item>
+      <title>Uji Chamber of Commerce and Industry (Kyoto Uji Miyage.com online store) (25,589 records)</title>
+      <link>https://www.ujimiyage.com/news/01.html</link>
+      <guid isPermaLink="false">2026-12-28/宇治商工会議所（通販サイト「京都宇治土産.com」）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 25,589&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>CONTEC (CONTEC e-shop online store, via ND&amp;I) (11,600 records)</title>
+      <link>https://www.contec.com/jp/info/2026/26122800/</link>
+      <guid isPermaLink="false">2026-12-28/コンテック（通販サイト「CONTEC e-shop」／ND&amp;I経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 11,600&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Fukuoka City Waterworks Bureau (water-leak repair locations, via Tenchijin) (8,515 records)</title>
+      <link>https://www.city.fukuoka.lg.jp/suido/gyoumuitakusakihenofuseiakusesu_2026.html</link>
+      <guid isPermaLink="false">2026-12-28/福岡市水道局（漏水修理位置情報／天地人経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 8,515&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Tokyo Metropolitan Government (PCR quality control support project deliveries, via Sagawa Express) (220 records)</title>
+      <link>https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801</link>
+      <guid isPermaLink="false">2026-12-28/東京都（医療機関PCR検査等精度管理支援事業／佐川急便経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 220&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kayac (Machino Coin community currency service) (count undisclosed)</title>
+      <link>https://www.kayac.com/news/2026/12/machinocoin_20261228</link>
+      <guid isPermaLink="false">2026-12-28/カヤック（コミュニティ通貨サービス「まちのコイン」）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hioki City, Kagoshima (Machino Coin Toppa app, via Kayac) (count undisclosed)</title>
+      <link>https://www.city.hioki.kagoshima.jp/teiju/machinocoin.html</link>
+      <guid isPermaLink="false">2026-12-28/日置市（地域ポイントアプリ「まちのコイン（とっぱ）」／カヤック経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Oita Prefecture (AI water pipe diagnostics, via Tenchijin) (count undisclosed)</title>
+      <link>https://www.pref.oita.jp/soshiki/13350/20261228.html</link>
+      <guid isPermaLink="false">2026-12-28/大分県（AI等を活用した水道管路診断業務／天地人経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
@@ -742,70 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>TOTO (TOTO Highliving delivery management server) (4,493 records)</title>
-      <link>https://jp.toto.com/importantnews/info20261225_1/</link>
-      <guid isPermaLink="false">2026-12-25/TOTO（TOTOハイリビング配送管理サーバー）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 4,493&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Japan Gymnastics Association (JGA-WEB electronic barcode payment, via Densan System) (76 records)</title>
-      <link>https://jpn-gym.or.jp/news/news-11664/</link>
-      <guid isPermaLink="false">2026-12-25/日本体操協会（「JGA-WEB」電子バーコード決済／電算システム経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 76&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>JASSO (study-abroad survey and event system, via Coresoft) (21 records)</title>
-      <link>https://www.jasso.go.jp/news/1218777_1579.html</link>
-      <guid isPermaLink="false">2026-12-25/日本学生支援機構（留学関連調査・イベント等システム／コアソフト経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 21&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>TOTO (catalog and print deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://jp.toto.com/importantnews/info20261225_2/</link>
-      <guid isPermaLink="false">2026-12-25/TOTO（カタログ・印刷物等配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Rescue Now (external business system, via Basic ferret One) (count undisclosed)</title>
-      <link>https://www.rescuenow.co.jp/release/20261225</link>
-      <guid isPermaLink="false">2026-12-25/レスキューナウ（業務利用の外部システム／ベーシック「ferret One」経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>USAEL (TRIPHOO travel booking platform) (2,350,000 records)</title>
-      <link>https://www.usael.co.jp/news/incident-202612/</link>
-      <guid isPermaLink="false">2026-12-25/USAEL（TRIPHOO）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,350,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Otofuke Town (furusato nozei donors, via Cyber Record) (79,983 records)</title>
-      <link>https://www.town.otofuke.hokkaido.jp/kurashi/zei/furusatonozei/unauthorized_access.html</link>
-      <guid isPermaLink="false">2026-12-25/音更町（ふるさと納税寄附者情報／サイバーレコード経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 79,983&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Grant Thornton Taiyo LLC (external cloud service) (70,000 records)</title>
-      <link>https://www.grantthornton.jp/news-topics/assurance/20261225/</link>
-      <guid isPermaLink="false">2026-12-25/太陽有限責任監査法人（外部クラウドサービス）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 70,000&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
