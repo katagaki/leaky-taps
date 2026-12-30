@@ -6,7 +6,47 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>TOKIUM（請求書アップロードサイト）（約47万件（9/16送付企業登録・推計、ほか12/20送付企業1万9,930件・受領企業5,703件、重複あり））</title>
+      <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
+      <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>「TOKIUMインボイス」「TOKIUM電子帳簿保存」の請求書アップロードサイトで、12/20に第三者が不正アカウントを作成してログインしアクセス制御の不備を悪用、請求書受領企業・送付企業の一覧情報を取得したことを確認（同日一時停止・修正後再開）。過去ログ調査で9/16にも同様の取得があったことが判明（12/28判断）。9/16は送付企業登録約47万件（推計、うち約31万件は社名含まず）・受領企業5,311件、12/20は送付企業1万9,930件・受領企業5,703件が漏えい（受領企業約420社・個人事業主の氏名含む場合あり）。請求書ファイル本体・送付企業の連絡先・ログイン情報は含まず二次被害は未確認&lt;br&gt;&lt;br&gt;件数：約47万件（9/16送付企業登録・推計、ほか12/20送付企業1万9,930件・受領企業5,703件、重複あり）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>鎌倉新書（ベル少額短期保険のWeb申込サイト等）（延べ約9万6千人（重複含む））</title>
+      <link>https://www.release.tdnet.info/inbs/140120261230505050.pdf</link>
+      <guid isPermaLink="false">2026-12-30/鎌倉新書（ベル少額短期保険のWeb申込サイト等）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>連結子会社ベル少額短期保険のWeb申込サイト等で12/28に不審なアクセスを検知し、過去ログ調査で10/20および11/29（約10件）にプログラム脆弱性を悪用したDBへの不正アクセスがあったことが12/29に判明（同日Web申込サイト・代理店マイページ・共済の支部向けサイト・申込書印字サイトの4サイトを停止）。共済・Web申込の契約者・被保険者・受取人（解約済み含む）ら延べ約9万6千人（重複含む）の氏名・住所・電話番号・生年月日・性別・メールアドレス・続柄・契約金額・払込累計額・解約区分等の契約内容および共済支部向けサイトのログインID・パスワードが漏えいしたおそれ。健康の告知・口座情報の流出や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：延べ約9万6千人（重複含む）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>出光興産（お問い合わせ管理システム）（最大4,190件）</title>
+      <link>https://www.idemitsu.com/jp/information/2026/261230.pdf</link>
+      <guid isPermaLink="false">2026-12-30/出光興産（お問い合わせ管理システム）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/20に同社グループのお問い合わせ管理システム（安全データシートダウンロードシステム含む）で一部データにアクセスできない事象を確認し、12/21に12/19の第三者による不正アクセスとデータ削除を確認、12/22にシステムを停止（12/18 23:34〜12/19 23:20のデータはバックアップ復旧不可で滅失）。顧客の氏名・年齢・性別・住所・電話番号・メールアドレス・会社名・部署名・役職・経歴・idemitsuアプリID・お問い合わせ内容/履歴の一部、最大4,190件が漏えいした可能性。クレジットカード情報の漏えいや二次被害は未確認&lt;br&gt;&lt;br&gt;件数：最大4,190件&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>KIMOTO（請求書発行サービス「KIMOTO WEB明細サービス」）（最大1,836社（うち帳票等ダウンロード確認4社））</title>
+      <link>https://www.kimoto.co.jp/news/news_20261230</link>
+      <guid isPermaLink="false">2026-12-30/KIMOTO（請求書発行サービス「KIMOTO WEB明細サービス」）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/26に利用している請求書発行サービス「KIMOTO WEB明細サービス」で第三者による管理画面への不正ログイン（なりすまし）と一部情報の改ざんを確認し、12/28にサービスを停止。大半は閲覧に留まるが4社分の一部帳票等のダウンロードが確認され、同サービス利用顧客最大1,836社の会社名・メールアドレス・郵便番号・住所・ログインIDが外部漏えいした可能性。金銭的被害等の二次被害は未確認&lt;br&gt;&lt;br&gt;件数：最大1,836社（うち帳票等ダウンロード確認4社）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>本州四国連絡高速道路（非常時情報共有システム）（192件（社員141件・関係機関職員51件。ほか関係機関名・メール238件））</title>
+      <link>https://www.jb-honshi.co.jp/corp_index/news/pdf/2026/261230news-1.pdf</link>
+      <guid isPermaLink="false">2026-12-30/本州四国連絡高速道路（非常時情報共有システム）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/28に非常時に関係者と情報を共有するためのシステムへの第三者による不正アクセスを確認し、外部アクセスを遮断・個人情報保護委員会へ報告。同社社員141件（姓・役職・メールアドレス）および関係機関職員51件（姓・所属組織名称・役職・メールアドレス）の計192件の個人情報と、個人情報に該当しない関係機関の名称・メールアドレス238件が流出。高速道路利用者・取引先情報の流出や業務への影響は未確認&lt;br&gt;&lt;br&gt;件数：192件（社員141件・関係機関職員51件。ほか関係機関名・メール238件）&lt;br&gt;原因：不正アクセス</description>
+    </item>
     <item>
       <title>NTTPCコミュニケーションズ（WebARENA VPSクラウド）（731契約）</title>
       <link>https://www.nttpc.co.jp/press/important/2026/12/202612291001.html</link>
@@ -592,6 +632,14 @@
       <description>自社Webサイトで利用していたチャットプラスの「ChatPlus」が11/12〜17に不正アクセスを受け（11/17受付停止、12/25確認）、チャット後の詳細問い合わせ時に入力された氏名・メールアドレス・電話番号・住所・勤務先等の個人情報が漏えいした可能性。クレジットカード情報は未取得のため対象外&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：チャットプラス</description>
     </item>
     <item>
+      <title>楽天グループ（「楽天市場」マーケティング用一部システム）（最大約5万6千件（個人特定不可））</title>
+      <link>https://ichiba-smp.faq.rakuten.net/detail/000042394</link>
+      <guid isPermaLink="false">2026-12-28/楽天グループ（「楽天市場」マーケティング用一部システム）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>11/5にマーケティングに使用する一部システムへの不正アクセスの可能性を検知・遮断し11/6に対策完了（個人情報保護委員会へ報告、12/28更新公表）。11/2〜4の不正アクセスにより、2025/5/11〜12に「楽天市場」で買い物かごに商品を追加した利用者の社内識別子および買い物かご内データ（商品名・価格・ショップ名・利用端末の種類・商品ページURL）最大約5万6千件が対象。氏名・住所・楽天ID・パスワード・決済情報は含まず個人特定は不可、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：最大約5万6千件（個人特定不可）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>MBS（番組宣伝システム「よんチャンネル」）（32名（利用者一覧。ほか番組宣伝用情報））</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -758,54 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>ヒロモリと共同運営する「熱中症ゼロへ」公式サイト（WordPress）で7/19〜24に脆弱性を突いたとみられる攻撃により不正アカウント4件が作成され（9/29無効化、10/20公開休止、12/2漏えい可能性判明）、2018/4/25〜2026/10/20の問い合わせフォーム保存データ2,691件（氏名・メールアドレス・電話番号・会社/団体名・問い合わせ内容・セミナー会場住所）が漏えいした可能性。不正取得の痕跡は未確認、カード情報・パスワードは未保有&lt;br&gt;&lt;br&gt;件数：最大2,691件（7/21時点の保存分2,605件・重複除く2,048件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>Fast Fitness Japan（エニタイムフィットネス／マインドフリー「GEPPY」経由）（1,635名）</title>
-      <link>https://www.anytimefitness.co.jp/news_202612_1/</link>
-      <guid isPermaLink="false">2026-12-25/Fast Fitness Japan（エニタイムフィットネス／マインドフリー「GEPPY」経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>業務委託先の日宣が利用していたマインドフリーのフォーム作成サービス「GEPPY」が12/13〜14に脆弱性を突く不正アクセスを受け（12/18連絡・12/21調査完了）、会員向けイベント応募フォーム2件（776名・247名、重複31名）およびカンファレンス申込フォーム（643名）の計1,635名の氏名・メールアドレス・SNSアカウント名・利用店舗・アンケート回答・LINE識別情報・表示名等が漏えい。カード情報・パスワードは含まず&lt;br&gt;&lt;br&gt;件数：1,635名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：マインドフリー</description>
-    </item>
-    <item>
-      <title>国土交通省（メールシステム）（調査中）</title>
-      <link>https://www.mlit.go.jp/report/press/joho02_hh_000008.html</link>
-      <guid isPermaLink="false">2026-12-25/国土交通省（メールシステム）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/16、同省のメールシステムへの不正アクセスにより職員のメールの一部が第三者に閲覧され、個人情報が外部に漏えいした可能性が判明。被害拡大防止の措置を講じた上でメールシステムの運用は継続しており、関係機関と連携して原因と影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>カインズ（商品配送／佐川急便経由）（確認中）</title>
-      <link>https://www.cainz.co.jp/news/19480/</link>
-      <guid isPermaLink="false">2026-12-25/カインズ（商品配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>商品配送を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、同社から報告を受け公表。2026/6/21〜9/30に佐川急便が取り扱った荷物の送り状に記載された依頼主・届け先の氏名・住所・電話番号が漏えいした可能性。対象件数・対象者を確認中&lt;br&gt;&lt;br&gt;件数：確認中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>MITシステム研究所（クラウドサービス用サーバー）（調査中）</title>
-      <link>https://www.mitsys.co.jp/</link>
-      <guid isPermaLink="false">2026-12-25/MITシステム研究所（クラウドサービス用サーバー）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>ランサムウェア</category>
-      <description>クラウドサービスで使用するサーバーの一部が第三者からのランサムウェア攻撃による不正アクセスを受け、個別顧客用のWebサーバー内のサーバー接続情報等が外部流出した可能性。個人情報の漏えい有無および影響範囲を調査中で、影響を受けた顧客に個別連絡を実施&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：ランサムウェア</description>
-    </item>
-    <item>
-      <title>フジッコ（通信販売サイト）（243万4,597件（データ件数。ほかカード情報参照150件））</title>
-      <link>https://www.release.tdnet.info/inbs/140120261225503636.pdf</link>
-      <guid isPermaLink="false">2026-12-25/フジッコ（通信販売サイト）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/20に通信販売サイトサーバーへの不正アクセスにより不正ファイル経由で基幹業務と共用の顧客DBが操作された（12/21確認・接続遮断・削除、12/22サイト閉鎖）。通販・電話注文・贈答先等の氏名・住所・生年月日・性別・年齢・電話・FAX・メール・発送メモ・受注日付等243万4,597件（12/23時点のデータ件数、重複含む）が外部漏えいと判断。またカード番号（一部伏せ字・暗号化）や変換済みパスワード等の不正参照150件（外部持ち出し記録未確認）を確認&lt;br&gt;&lt;br&gt;件数：243万4,597件（データ件数。ほかカード情報参照150件）&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>スノーピーク（公式オンラインストア／Yotpo経由）（18万9,457人（メールアドレス））</title>
-      <link>https://www.snowpeak.co.jp/news/p20261225/</link>
-      <guid isPermaLink="false">2026-12-25/スノーピーク（公式オンラインストア／Yotpo経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>公式オンラインストアの商品レビュー機能に利用する米Yotpo社の社内システムへの不正アクセスにより（12/13報告受領）、公式オンラインストア利用者18万9,457人分のメールアドレスが外部に流出。氏名・住所・電話番号・パスワード・クレジットカード情報等は含まれず、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：18万9,457人（メールアドレス）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：Yotpo</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,47 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>TOKIUM (invoice upload site) (470,000 records)</title>
+      <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
+      <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 470,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Kamakura Shinsho (Bell Small Amount &amp; Short Term Insurance web sites) (96,000 records)</title>
+      <link>https://www.release.tdnet.info/inbs/140120261230505050.pdf</link>
+      <guid isPermaLink="false">2026-12-30/鎌倉新書（ベル少額短期保険のWeb申込サイト等）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 96,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Idemitsu Kosan (customer inquiry management system) (4,190 records)</title>
+      <link>https://www.idemitsu.com/jp/information/2026/261230.pdf</link>
+      <guid isPermaLink="false">2026-12-30/出光興産（お問い合わせ管理システム）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 4,190&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>KIMOTO (KIMOTO WEB Statement Service) (1,836 records)</title>
+      <link>https://www.kimoto.co.jp/news/news_20261230</link>
+      <guid isPermaLink="false">2026-12-30/KIMOTO（請求書発行サービス「KIMOTO WEB明細サービス」）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,836&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Honshu-Shikoku Bridge Expressway (emergency information sharing system) (192 records)</title>
+      <link>https://www.jb-honshi.co.jp/corp_index/news/pdf/2026/261230news-1.pdf</link>
+      <guid isPermaLink="false">2026-12-30/本州四国連絡高速道路（非常時情報共有システム）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 192&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>NTTPC Communications (WebARENA VPS Cloud) (731 records)</title>
       <link>https://www.nttpc.co.jp/press/important/2026/12/202612291001.html</link>
@@ -592,6 +632,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Rakuten Group (Rakuten Ichiba marketing system) (56,000 records)</title>
+      <link>https://ichiba-smp.faq.rakuten.net/detail/000042394</link>
+      <guid isPermaLink="false">2026-12-28/楽天グループ（「楽天市場」マーケティング用一部システム）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 56,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -758,54 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 2,691&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Fast Fitness Japan (Anytime Fitness, via Mindfree GEPPY) (1,635 records)</title>
-      <link>https://www.anytimefitness.co.jp/news_202612_1/</link>
-      <guid isPermaLink="false">2026-12-25/Fast Fitness Japan（エニタイムフィットネス／マインドフリー「GEPPY」経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,635&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Ministry of Land, Infrastructure, Transport and Tourism (email system) (count undisclosed)</title>
-      <link>https://www.mlit.go.jp/report/press/joho02_hh_000008.html</link>
-      <guid isPermaLink="false">2026-12-25/国土交通省（メールシステム）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Cainz (product deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.cainz.co.jp/news/19480/</link>
-      <guid isPermaLink="false">2026-12-25/カインズ（商品配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>MIT System Research (cloud service servers) (count undisclosed)</title>
-      <link>https://www.mitsys.co.jp/</link>
-      <guid isPermaLink="false">2026-12-25/MITシステム研究所（クラウドサービス用サーバー）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Ransomware</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
-    </item>
-    <item>
-      <title>Fujicco (online store) (2,434,597 records)</title>
-      <link>https://www.release.tdnet.info/inbs/140120261225503636.pdf</link>
-      <guid isPermaLink="false">2026-12-25/フジッコ（通信販売サイト）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,434,597&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Snow Peak (official online store, via Yotpo) (189,457 records)</title>
-      <link>https://www.snowpeak.co.jp/news/p20261225/</link>
-      <guid isPermaLink="false">2026-12-25/スノーピーク（公式オンラインストア／Yotpo経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 189,457&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
