@@ -112,6 +112,22 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Sony Group (recruiting data, via TalentX) (88,202 records)</title>
+      <link>https://www.sony.com/ja/SonyInfo/News/ServiceArea/261229/</link>
+      <guid isPermaLink="false">2026-12-29/ソニーグループ（採用活動関連情報／TalentX経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 88,202&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Museum of Nature and Human Activities, Hyogo (seminar and mail system) (26,600 records)</title>
+      <link>https://www.yomiuri.co.jp/national/20261230-GYT1T00084/</link>
+      <guid isPermaLink="false">2026-12-29/兵庫県立人と自然の博物館（セミナー申込・メールサービスシステム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 26,600&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -528,6 +544,54 @@
       <description>Records affected: 4&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>JETRO (FY2026 overseas Japanese firms survey, via contractor) (29,122 records)</title>
+      <link>https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html</link>
+      <guid isPermaLink="false">2026-12-28/ジェトロ（2026年度 海外進出日系企業実態調査／委託先経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 29,122&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Ukiha City, Fukuoka (furusato nozei operations, via Cyber Record) (886 records)</title>
+      <link>https://www.city.ukiha.fukuoka.jp/kiji0038938/index.html</link>
+      <guid isPermaLink="false">2026-12-28/うきは市（ふるさと納税業務／サイバーレコード経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 886&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Yamagata Prefecture (centenarian gift deliveries, via Sagawa Express) (193 records)</title>
+      <link>https://www.pref.yamagata.jp/090002/kenfuku/koreisha/sagawa.html</link>
+      <guid isPermaLink="false">2026-12-28/山形県（百歳高齢者のお祝い状・記念品配送／佐川急便経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 193&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kamakura City (Ofuna Fire Station misdirected inspection notice) (1 records)</title>
+      <link>https://www.city.kamakura.kanagawa.jp/kisya/data/2026/20261228.html</link>
+      <guid isPermaLink="false">2026-12-28/鎌倉市（大船消防署・立入検査結果通知書の誤送付）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 1&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>Ishii Food (Otsumami no Ryugi campaign, via Alpha) (count undisclosed)</title>
+      <link>https://www.ishiifood.co.jp/news/p17655/</link>
+      <guid isPermaLink="false">2026-12-28/石井食品（おつまみの流儀キャンペーン／アルファ経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Sankyo Frontier (ChatPlus inquiry chat, via ChatPlus) (count undisclosed)</title>
+      <link>https://www.sankyofrontier.com/corporate/news/detail.php?news_id=261228</link>
+      <guid isPermaLink="false">2026-12-28/三協フロンテア（問い合わせチャット「ChatPlus」／チャットプラス経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -742,70 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 189,457&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>AMED (ARS online project evaluation system) (156,000 records)</title>
-      <link>https://www.amed.go.jp/news/other/20261225.html</link>
-      <guid isPermaLink="false">2026-12-25/日本医療研究開発機構（オンライン課題評価システム「ARS」）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 156,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Niigata University (Academic Express 3 English learning system, via L-Interface) (25,027 records)</title>
-      <link>https://www.niigata-u.ac.jp/news/2026/1312237/</link>
-      <guid isPermaLink="false">2026-12-25/新潟大学（「スーパー英語 Academic Express 3」／エル・インターフェース経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 25,027&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Sharp (COCORO STORE deliveries, via Sagawa Express) (17,269 records)</title>
-      <link>https://corporate.jp.sharp/info/notices/261225-a.html</link>
-      <guid isPermaLink="false">2026-12-25/シャープ（公式通販「COCORO STORE」配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 17,269&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Himeji City (Himeji Point user management system, via xID) (5,684 records)</title>
-      <link>https://www.city.himeji.lg.jp/shisei/0000035034.html</link>
-      <guid isPermaLink="false">2026-12-25/姫路市（「ひめじポイント」利用者管理システム／xID経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 5,684&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Taito City (Taito City Library WebOPAC) (1,456 records)</title>
-      <link>https://www.city.taito.lg.jp/kusei/sanka/release/press0812/25.html</link>
-      <guid isPermaLink="false">2026-12-25/台東区（台東区立図書館 蔵書検索システム）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,456&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Hakataza Theater (ticket deliveries, via Sagawa Express) (1,039 records)</title>
-      <link>https://www.hakataza.co.jp/information/772</link>
-      <guid isPermaLink="false">2026-12-25/博多座（チケット配送／佐川急便経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,039&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kansai Television (Hachisen PR system and internal system) (228 records)</title>
-      <link>https://www.ktv.jp/info/ktvinfo/2026/20261225/</link>
-      <guid isPermaLink="false">2026-12-25/関西テレビ放送（番組宣伝システム「ハチセン」・社内業務システム）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 228&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Meiji Co. (promotional campaign entrants, via Alpha) (40 records)</title>
-      <link>https://www.meiji.co.jp/important_notice/assets/pdf/2026/20261225_01.pdf</link>
-      <guid isPermaLink="false">2026-12-25/明治（キャンペーン応募者情報／アルファ経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 40&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
