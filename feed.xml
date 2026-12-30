@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>プエンテ（MCP Hub・補助金AI等の複数Webサービス）（263名（12/31時点・調査継続中））</title>
+      <link>https://www.puentework.com/news/security-incident-202612/</link>
+      <guid isPermaLink="false">2026-12-31/プエンテ（MCP Hub・補助金AI等の複数Webサービス）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/30 3:35頃から同社提供の複数Webサービスで権限設定の不備を突いた第三者による不正アクセスが発生（16サービスを点検・対策、うちMCP Hub・M&amp;A Portal・補助金AI等7サービスが対象）。不正なアカウント登録・管理者権限取得・利用者情報の閲覧/書き換え・不正コード埋め込み・同社ドメインからの外部メール送信等を確認し、12/31時点で263名の氏名・メールアドレス・会社名・契約プラン・分析結果等が漏えいまたは漏えいのおそれ（調査継続中）。クレジットカード番号は未保持、パスワード等の外部送信は未確認だが可能性は否定できず（悪用は未確認）。個人情報保護委員会へ速報・埼玉県警察へ通報済み&lt;br&gt;&lt;br&gt;件数：263名（12/31時点・調査継続中）&lt;br&gt;原因：不正アクセス</description>
+    </item>
     <item>
       <title>TOKIUM（請求書アップロードサイト）（約47万件（9/16送付企業登録・推計、ほか12/20送付企業1万9,930件・受領企業5,703件、重複あり））</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
@@ -62,6 +70,14 @@
       <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/24〜25にシステムの脆弱性を悪用した社内認証システムサーバーへの不正アクセスが発生（12/25認識・遮断、12/27にも不審通信を検知し侵害疑いサーバーを遮断、12/29個人情報保護委員会へ報告）。国内外グループ会社・販売会社・取引先（委託先含む）の業務システムアカウント保有従業員らの氏名・メールアドレス・ユーザーID・パスワード最大10,831件（重複含む）が漏えいした可能性。顧客の個人情報・クレジットカード情報は含まず、全対象アカウントのパスワードを初期化済み（一部業務システムを停止中で二次被害は未確認）&lt;br&gt;&lt;br&gt;件数：最大1万831件（重複含む）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>NTTPCコミュニケーションズ（WebARENA SuiteX／SuiteS）（調査中）</title>
+      <link>https://www.nttpc.co.jp/press/important/2026/12/202612302101.html</link>
+      <guid isPermaLink="false">2026-12-30/NTTPCコミュニケーションズ（WebARENA SuiteX／SuiteS）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/30 0:28にレンタルサーバー「WebARENA SuiteX」の一部サーバー（dc37.etius.jp）で第三者による不正アクセスを確認し、一部顧客のコンテンツに対する不正アクセスが判明。同日1:40に当該サーバーを緊急停止、同日12:00に「WebARENA SuiteX / SuiteS」の全サーバーを停止し、影響範囲・情報漏えいの有無・侵入経路を調査中。現時点でパスワード漏えいは未確認だが使い回しパスワードの変更を推奨（12/11公表の契約管理画面ログ閲覧の件とは別）&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>NTTPCコミュニケーションズ（WebARENA VPSクラウド）（731契約）</title>
@@ -790,22 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/22に顧客向けサイト「マイページ/Z-Life」および代理店向けサイト「Z-Navi」への不正アクセスを検知し、同日から両サイトを停止。現・過去の契約者（契約者・被保険者・受取人等）、過去の申込者・資料請求者、生命保険募集人の証券番号・氏名・生年月日・電話番号・住所・メールアドレス・お客さま番号・募集人コード・募集人登録番号などが最大150万件漏えい。口座情報・カード情報・マイナンバー・健康情報等の機微情報の漏えいは未確認&lt;br&gt;&lt;br&gt;件数：最大150万件&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>東京ガスファシリティサービス（電話受付代行業務等／MITシステム研究所経由）（約65万5,000件（顧客約65万件・従業員約5,000件。ほかメール送受信履歴調査中））</title>
-      <link>https://www.tgfs.co.jp/assets/images/news/20261225.pdf</link>
-      <guid isPermaLink="false">2026-12-25/東京ガスファシリティサービス（電話受付代行業務等／MITシステム研究所経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>ランサムウェア</category>
-      <description>電話受付代行業務等に利用するMITシステム研究所のクラウドサービスのサーバー一部がランサムウェア攻撃を受け（12/12障害発生・12/13報告）、業務委託元から提供を受けた顧客情報約65万件（氏名・住所・電話番号・顧客番号、東京ガスの家庭用都市ガス・電気契約情報は含まず）と委託元等の従業員情報約5,000件（会社名・氏名・電話番号・メールアドレス）が外部流出した可能性。メール送受信履歴に含まれる個人情報も調査中。口座・カード情報は含まず&lt;br&gt;&lt;br&gt;件数：約65万5,000件（顧客約65万件・従業員約5,000件。ほかメール送受信履歴調査中）&lt;br&gt;原因：ランサムウェア&lt;br&gt;経由：MITシステム研究所（クラウドサービス用サーバー）</description>
-    </item>
-    <item>
-      <title>住友生命保険（Vitalityコイン専用サイト／委託先経由）（約2.9万名（うち約9,000名はコイン不正交換））</title>
-      <link>https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html</link>
-      <guid isPermaLink="false">2026-12-25/住友生命保険（Vitalityコイン専用サイト／委託先経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>12/20、Vitalityコイン専用サイトの開発・保守委託先システムでログイン認証機能への不正アクセスを確認し同日サイトを停止。Vitality健康プログラム（標準・家族・ライト・スマートプラン）の現・過去加入者約2.9万名のVitality会員番号・コイン残高・交換履歴（日時・金額・交換先・ギフトコード）が漏えいし、うち約9,000名分のコインが電子マネーギフト等に不正交換された（全額原状回復済み）。氏名・住所・電話番号・カード情報は未保有&lt;br&gt;&lt;br&gt;件数：約2.9万名（うち約9,000名はコイン不正交換）&lt;br&gt;原因：委託先・サプライチェーン</description>
     </item>
   </channel>
 </rss>

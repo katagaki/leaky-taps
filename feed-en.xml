@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Puente (MCP Hub, Hojokin AI and other web services) (263 records)</title>
+      <link>https://www.puentework.com/news/security-incident-202612/</link>
+      <guid isPermaLink="false">2026-12-31/プエンテ（MCP Hub・補助金AI等の複数Webサービス）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 263&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
     <item>
       <title>TOKIUM (invoice upload site) (470,000 records)</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
@@ -62,6 +70,14 @@
       <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 10,831&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>NTTPC Communications (WebARENA SuiteX / SuiteS) (count undisclosed)</title>
+      <link>https://www.nttpc.co.jp/press/important/2026/12/202612302101.html</link>
+      <guid isPermaLink="false">2026-12-30/NTTPCコミュニケーションズ（WebARENA SuiteX／SuiteS）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>NTTPC Communications (WebARENA VPS Cloud) (731 records)</title>
@@ -790,22 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 1,500,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Tokyo Gas Facility Service (call-center support, via MIT System Research) (655,000 records)</title>
-      <link>https://www.tgfs.co.jp/assets/images/news/20261225.pdf</link>
-      <guid isPermaLink="false">2026-12-25/東京ガスファシリティサービス（電話受付代行業務等／MITシステム研究所経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Ransomware</category>
-      <description>Records affected: 655,000&lt;br&gt;Cause: Ransomware</description>
-    </item>
-    <item>
-      <title>Sumitomo Life Insurance (Vitality Coin site, via vendor) (29,000 records)</title>
-      <link>https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html</link>
-      <guid isPermaLink="false">2026-12-25/住友生命保険（Vitalityコイン専用サイト／委託先経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 29,000&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
