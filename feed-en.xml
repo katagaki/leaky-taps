@@ -48,6 +48,22 @@
       <description>Records affected: 192&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>VALUE BOOKS (sales management system) (66,587 records)</title>
+      <link>https://www.valuebooks.jp/notice/20261230</link>
+      <guid isPermaLink="false">2026-12-30/バリューブックス（販売管理に関わる業務システム）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 66,587&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Mazda (internal authentication server) (10,831 records)</title>
+      <link>https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf</link>
+      <guid isPermaLink="false">2026-12-30/マツダ（社内認証システムサーバー）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 10,831&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>NTTPC Communications (WebARENA VPS Cloud) (731 records)</title>
       <link>https://www.nttpc.co.jp/press/important/2026/12/202612291001.html</link>
       <guid isPermaLink="false">2026-12-29/NTTPCコミュニケーションズ（WebARENA VPSクラウド）</guid>
@@ -166,6 +182,14 @@
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 26,600&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Murata Manufacturing (my Murata member portal) (count undisclosed)</title>
+      <link>https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229</link>
+      <guid isPermaLink="false">2026-12-29/村田製作所（登録会員制ポータルサイト「my Murata」）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
@@ -640,6 +664,14 @@
       <description>Records affected: 56,000&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>CareRitz Technologies (job applicant data, via TalentX) (2,186 records)</title>
+      <link>https://www.careritztc.co.jp/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/</link>
+      <guid isPermaLink="false">2026-12-28/ケアリッツ・テクノロジーズ（採用応募者情報／TalentX経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 2,186&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -774,38 +806,6 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 29,000&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Yoro Town, Gifu (town library system, via Libnet) (17,319 records)</title>
-      <link>https://www.town.yoro.gifu.jp/tourism/learning/1003879.html</link>
-      <guid isPermaLink="false">2026-12-25/養老町（養老町図書館システム／リブネット経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 17,319&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Japan Golf Association (official website and tournament management system) (12,400 records)</title>
-      <link>https://www.jga.or.jp/</link>
-      <guid isPermaLink="false">2026-12-25/日本ゴルフ協会（公式ホームページ・競技運営システム）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 12,400&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Tokyo Gas Network (automated metering support desk, via MIT System Research) (4,000 records)</title>
-      <link>https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html</link>
-      <guid isPermaLink="false">2026-12-25/東京ガスネットワーク（自動検針・集中監視サービス窓口業務／MITシステム研究所経由）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Ransomware</category>
-      <description>Records affected: 4,000&lt;br&gt;Cause: Ransomware</description>
-    </item>
-    <item>
-      <title>Japan Weather Association (Netsuzero official website) (2,691 records)</title>
-      <link>https://www.jwa.or.jp/news/2026/12/52452/</link>
-      <guid isPermaLink="false">2026-12-25/日本気象協会（「熱中症ゼロへ」公式サイト）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 2,691&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
