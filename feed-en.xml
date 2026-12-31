@@ -16,6 +16,14 @@
       <description>Records affected: 263&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>NS Solutions (recruitment email registrants, via TalentX) (1,560 records)</title>
+      <link>https://www.nssol.nipponsteel.com/press/2026/20261231_170000.html</link>
+      <guid isPermaLink="false">2026-12-31/日鉄ソリューションズ（採用活動メール情報配信サービス／TalentX経由）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 1,560&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>TOKIUM (invoice upload site) (470,000 records)</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
       <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
@@ -246,6 +254,14 @@
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Sakaide City (Matsuyama Kodomoen evacuation drill survey) (37 records)</title>
+      <link>https://quick.ksb.co.jp/article-17171849/</link>
+      <guid isPermaLink="false">2026-12-29/坂出市（市立松山こども園・避難訓練アンケート）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 37&lt;br&gt;Cause: Misconfiguration / human error</description>
     </item>
     <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
@@ -790,22 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 561&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Hakodate City (misdirected intractable disease medical beneficiary certificate) (1 records)</title>
-      <link>https://www.city.hakodate.hokkaido.jp/docs/2022041900031/file_contents/081228shiteinannbyou.pdf</link>
-      <guid isPermaLink="false">2026-12-28/函館市（特定医療費（指定難病）受給者証の誤送付）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 1&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>MBS (Yon Channel PR system) (32 records)</title>
-      <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
-      <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 32&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>
