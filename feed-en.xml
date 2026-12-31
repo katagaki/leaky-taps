@@ -80,6 +80,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Ehime Prefecture (E:N BASE facility system knotPLACE, via ATOMica) (29 records)</title>
+      <link>https://www.pref.ehime.jp/page/167987.html</link>
+      <guid isPermaLink="false">2026-12-30/愛媛県（E:N BASE 施設利用システム「knotPLACE」／ATOMica経由）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 29&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>NTTPC Communications (WebARENA VPS Cloud) (731 records)</title>
       <link>https://www.nttpc.co.jp/press/important/2026/12/202612291001.html</link>
       <guid isPermaLink="false">2026-12-29/NTTPCコミュニケーションズ（WebARENA VPSクラウド）</guid>
@@ -206,6 +214,14 @@
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Kitakyushu City (misaddressed dental checkup postcards) (205 records)</title>
+      <link>https://www.nishinippon.co.jp/item/1577292/</link>
+      <guid isPermaLink="false">2026-12-29/北九州市（1歳半児歯科健康診査 受診勧奨はがきの誤送付）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 205&lt;br&gt;Cause: Misconfiguration / human error</description>
     </item>
     <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
@@ -688,6 +704,46 @@
       <description>Records affected: 2,186&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Ai Online (Nihon Royal Gastro Club online store) (1,004 records)</title>
+      <link>https://www.aionline-japan.com/guide/news-archives/49136</link>
+      <guid isPermaLink="false">2026-12-28/アイオンライン（日本ロイヤルガストロ倶楽部 本店）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,004&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Kanoya City (Saikyu Map &amp; shelter reception system, via RICCC / Neogenia) (473 records)</title>
+      <link>https://www.city.kanoya.lg.jp/anzen/bosai/bosai/map/saikyuu.html</link>
+      <guid isPermaLink="false">2026-12-28/鹿屋市（災救マップ・避難所受付システム／地域情報共創センター・ネオジニア経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 473&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Satsumasendai City (Saikyu Map, via RICCC / Neogenia) (213 records)</title>
+      <link>https://www.city.satsumasendai.lg.jp/gyoseijoho/johokokai/22160.html</link>
+      <guid isPermaLink="false">2026-12-28/薩摩川内市（災救マップ／地域情報共創センター・ネオジニア経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 213&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Ikoma City (Saikyu Map, via RICCC / Neogenia) (160 records)</title>
+      <link>https://www.city.ikoma.lg.jp/0000043500.html</link>
+      <guid isPermaLink="false">2026-12-28/生駒市（災救マップ／地域情報共創センター・ネオジニア経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 160&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Micarea (email delivery, via E-Grant / NHN Techorus MMDS) (count undisclosed)</title>
+      <link>https://www.micarea.com/2611_announce.pdf</link>
+      <guid isPermaLink="false">2026-12-28/ミカレア（メール配信サービス／E-Grant・NHNテコラス「MMDS」経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -750,62 +806,6 @@
       <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nishinomiya City (library website) (count undisclosed)</title>
-      <link>https://www.nishi.or.jp/aboutweb/maintenance/20261226.html</link>
-      <guid isPermaLink="false">2026-12-26/西宮市（図書館ホームページ）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>i-Television (i-Television e! Marche deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.itv6.jp/p18628/</link>
-      <guid isPermaLink="false">2026-12-26/あいテレビ（公式通販「あいテレビe!マルシェ」商品配送／佐川急便経由）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Musashino Gakuin University (campus information system) (count undisclosed)</title>
-      <link>https://www.musashino.ac.jp/mgu/news/16234/</link>
-      <guid isPermaLink="false">2026-12-26/武蔵野学院大学（学内情報システム）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Mie Prefecture (disability welfare subsidy review, via Meitetsu World Travel) (3 records)</title>
-      <link>https://www.pref.mie.lg.jp/TOPICS/m0324000284.htm</link>
-      <guid isPermaLink="false">2026-12-26/三重県（障害福祉従事者処遇改善支援事業費補助金／名鉄観光サービス経由）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 3&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>ISE Co. (web application servers) (count undisclosed)</title>
-      <link>https://www.ise-hp.com/information/5150/</link>
-      <guid isPermaLink="false">2026-12-26/アイエスイー（Webアプリケーションサーバー）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Vitabrid Japan (anti-resale service on official online shop, via Akuru) (12,361 records)</title>
-      <link>https://vitabrid.co.jp/information/20261226_01/</link>
-      <guid isPermaLink="false">2026-12-26/ビタブリッドジャパン（公式ECサイト・転売防止サービス／アクル経由）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 12,361&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Zurich Life Japan (My Page / Z-Life and Z-Navi) (1,500,000 records)</title>
-      <link>https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225</link>
-      <guid isPermaLink="false">2026-12-25/チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,500,000&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

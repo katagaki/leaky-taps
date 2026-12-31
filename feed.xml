@@ -80,6 +80,14 @@
       <description>12/30 0:28にレンタルサーバー「WebARENA SuiteX」の一部サーバー（dc37.etius.jp）で第三者による不正アクセスを確認し、一部顧客のコンテンツに対する不正アクセスが判明。同日1:40に当該サーバーを緊急停止、同日12:00に「WebARENA SuiteX / SuiteS」の全サーバーを停止し、影響範囲・情報漏えいの有無・侵入経路を調査中。現時点でパスワード漏えいは未確認だが使い回しパスワードの変更を推奨（12/11公表の契約管理画面ログ閲覧の件とは別）&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>愛媛県（E:N BASE 施設利用システム「knotPLACE」／ATOMica経由）（29名（12/30 18時時点の推定・調査継続中））</title>
+      <link>https://www.pref.ehime.jp/page/167987.html</link>
+      <guid isPermaLink="false">2026-12-30/愛媛県（E:N BASE 施設利用システム「knotPLACE」／ATOMica経由）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>官民共創拠点「E:N BASE」の入館・予約等に使用するATOMica提供の施設利用システム「knotPLACE」が第三者による不正アクセスを受け（12/29 21時台に不審操作確認・22時頃全面停止）、12/30 18時時点の推定で会員29名の氏名・所属・メールアドレス（うち一部は住所・電話番号・性別・生年月日等も閲覧の可能性）が外部漏えいした可能性が高いと公表。調査継続中&lt;br&gt;&lt;br&gt;件数：29名（12/30 18時時点の推定・調査継続中）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ATOMica（施設利用システム「knotPLACE」）</description>
+    </item>
+    <item>
       <title>NTTPCコミュニケーションズ（WebARENA VPSクラウド）（731契約）</title>
       <link>https://www.nttpc.co.jp/press/important/2026/12/202612291001.html</link>
       <guid isPermaLink="false">2026-12-29/NTTPCコミュニケーションズ（WebARENA VPSクラウド）</guid>
@@ -206,6 +214,14 @@
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/23に登録会員制ポータルサイト「my Murata」で不正アクセスが疑われる事象を確認し、12/25から予定していたメンテナンスを前倒しして即時利用停止・対象システムを隔離（再開時期未定）。同サイトに登録された個人情報が不正に読み出された可能性を確認し、外部専門機関と原因・影響範囲を調査中。他システム・基幹システム・メールへの影響はなく、3月公表の社内IT環境への不正アクセスとは別事案&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>北九州市（1歳半児歯科健康診査 受診勧奨はがきの誤送付）（205人）</title>
+      <link>https://www.nishinippon.co.jp/item/1577292/</link>
+      <guid isPermaLink="false">2026-12-29/北九州市（1歳半児歯科健康診査 受診勧奨はがきの誤送付）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>設定不備・人為的ミス</category>
+      <description>1歳半児を対象とした歯科健康診査の受診を促す目的で送付したはがきのうち205人分について、宛名に別の対象者の名前が誤って記載されていたと公表&lt;br&gt;&lt;br&gt;件数：205人&lt;br&gt;原因：設定不備・人為的ミス</description>
     </item>
     <item>
       <title>ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
@@ -688,6 +704,46 @@
       <description>応募者情報管理を委託するTalentXの採用候補者管理システム「MyTalent CRM」が12/20に不正アクセスを受け（12/22報告受領、12/28連名で個人情報保護委員会へ報告手続き）、キャリア採用（2018年1月以降の選考辞退者）および新卒採用（2022年1〜7月末応募の選考辞退者）計2,186名の氏名・メールアドレス・電話番号・生年月日・性別・転職意欲・処遇登録情報・独自入力項目・評価/メモ情報が漏えい。履歴書・職務経歴書ファイルは漏えいしておらず二次被害は未確認&lt;br&gt;&lt;br&gt;件数：2,186名&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
     </item>
     <item>
+      <title>アイオンライン（日本ロイヤルガストロ倶楽部 本店）（1,004名（退会者1名含む））</title>
+      <link>https://www.aionline-japan.com/guide/news-archives/49136</link>
+      <guid isPermaLink="false">2026-12-28/アイオンライン（日本ロイヤルガストロ倶楽部 本店）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>運営するグルメ通販サイト「日本ロイヤルガストロ倶楽部 本店」が11/28に外部からの不正アクセスを受け（12/12に委託先点検でプログラム不備を修正・ログ調査し12/25に漏えい確認、12/28個人情報保護委員会へ報告）、会員1,004名（退会者1名含む）の氏名・ふりがな・会社名・郵便番号・住所・電話番号・FAX番号・会員番号と登録お届け先の氏名・会社名（うち数十件はお届け先の住所・電話番号も含む可能性）が漏えい。メールアドレス・パスワード・クレジットカード情報・注文内容は含まず悪用は未確認&lt;br&gt;&lt;br&gt;件数：1,004名（退会者1名含む）&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>鹿屋市（災救マップ・避難所受付システム／地域情報共創センター・ネオジニア経由）（473件（災救マップ378件・避難所受付システム95件））</title>
+      <link>https://www.city.kanoya.lg.jp/anzen/bosai/bosai/map/saikyuu.html</link>
+      <guid isPermaLink="false">2026-12-28/鹿屋市（災救マップ・避難所受付システム／地域情報共創センター・ネオジニア経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>採用する「災救マップ及び避難所受付システム」を運営する一般社団法人地域情報共創センターの開発委託先ネオジニアで第三者による不正アクセスが発生し、災救マップ登録利用者情報378件（氏名・メールアドレス・住所・電話番号・部署・ハッシュ化済みパスワード）および避難所受付システム登録利用者情報95件（氏名・住所・電話番号・生年月日、2024年までの実証実験データ含む）の計473件が漏えいしたおそれ。閲覧のみの一般利用者は対象外&lt;br&gt;&lt;br&gt;件数：473件（災救マップ378件・避難所受付システム95件）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ネオジニア</description>
+    </item>
+    <item>
+      <title>薩摩川内市（災救マップ／地域情報共創センター・ネオジニア経由）（213件（開発・検証用環境の記録件数））</title>
+      <link>https://www.city.satsumasendai.lg.jp/gyoseijoho/johokokai/22160.html</link>
+      <guid isPermaLink="false">2026-12-28/薩摩川内市（災救マップ／地域情報共創センター・ネオジニア経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>利用する「未来共生災害救援マップ（災救マップ）」運用元の一般社団法人地域情報共創センターの開発委託先ネオジニアで第三者による不正アクセスが発生し、開発・検証用環境に保存されていた同市関連の登録管理者（市職員）情報213件（氏名・メールアドレス・住所・電話番号・部署・ハッシュ化済みパスワード）が外部漏えいした可能性。閲覧のみの一般利用者は対象外で二次被害は未確認&lt;br&gt;&lt;br&gt;件数：213件（開発・検証用環境の記録件数）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ネオジニア</description>
+    </item>
+    <item>
+      <title>生駒市（災救マップ／地域情報共創センター・ネオジニア経由）（160件（開発・検証用環境の記録件数））</title>
+      <link>https://www.city.ikoma.lg.jp/0000043500.html</link>
+      <guid isPermaLink="false">2026-12-28/生駒市（災救マップ／地域情報共創センター・ネオジニア経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>利用する「未来共生災害救援マップ（災救マップ）」運用元の一般社団法人地域情報共創センターの開発委託先ネオジニアで第三者による不正アクセスが発生し、開発・検証用環境に保存されていた同市関連の登録利用者（市職員・過去登録者含む）情報160件（氏名・メールアドレス・住所・電話番号・部署・ハッシュ化済みパスワード）が漏えいしたおそれ。市民の個人情報は対象外&lt;br&gt;&lt;br&gt;件数：160件（開発・検証用環境の記録件数）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ネオジニア</description>
+    </item>
+    <item>
+      <title>ミカレア（メール配信サービス／E-Grant・NHNテコラス「MMDS」経由）（調査中）</title>
+      <link>https://www.micarea.com/2611_announce.pdf</link>
+      <guid isPermaLink="false">2026-12-28/ミカレア（メール配信サービス／E-Grant・NHNテコラス「MMDS」経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>10月末の全商品販売終了に伴いE-Grantへ顧客情報の削除を依頼していたが、削除作業前の12/6〜8に再委託先NHNテコラスのメール配信サービス「MMDS」が不正アクセスを受け、2026/9/6〜12/8に同サービスで配信したメールについて顧客の氏名・メールアドレスが漏えいした可能性。件数・詳細は調査中で決済情報は取り扱っておらず対象外&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：NHNテコラス（データセンター内の管理サーバー）</description>
+    </item>
+    <item>
       <title>MBS（番組宣伝システム「よんチャンネル」）（32名（利用者一覧。ほか番組宣伝用情報））</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
@@ -750,62 +806,6 @@
       <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>配送業務を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、12/25に報告を受け公表。2026/6/21〜9/30に佐川急便へ配送委託した荷物の送り状データ（氏名・住所・電話番号）が外部に流出した可能性。カード情報・パスワード・手書き送り状は対象外&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>西宮市（図書館ホームページ）（調査中）</title>
-      <link>https://www.nishi.or.jp/aboutweb/maintenance/20261226.html</link>
-      <guid isPermaLink="false">2026-12-26/西宮市（図書館ホームページ）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>公開サーバーで第三者による不正アクセスを受けた可能性があることを確認し、被害拡大防止のため12/26 13:18から図書館ホームページの公開を一時停止。情報漏えいの有無を含め影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>あいテレビ（公式通販「あいテレビe!マルシェ」商品配送／佐川急便経由）（非公表）</title>
-      <link>https://www.itv6.jp/p18628/</link>
-      <guid isPermaLink="false">2026-12-26/あいテレビ（公式通販「あいテレビe!マルシェ」商品配送／佐川急便経由）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>商品発送を委託する佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し公表。2026/6/21〜9/30に佐川急便で発送した購入商品の依頼主・届け先の氏名・住所・電話番号が流出した可能性。クレジットカード情報・パスワードは含まない&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>武蔵野学院大学（学内情報システム）（調査中）</title>
-      <link>https://www.musashino.ac.jp/mgu/news/16234/</link>
-      <guid isPermaLink="false">2026-12-26/武蔵野学院大学（学内情報システム）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/9〜10にサーバーの脆弱性を狙った不正アクセスの試行を確認し12/17に侵入確認サーバーの運用を即時停止（学外アクセス遮断）。12/26公表の第4報で第三者によるシステム侵入と不正操作が判明し、流出の決定的証拠は未確認ながら学生・教職員の氏名・メールアドレス等が漏えいした可能性を否定できないとして注意喚起&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>三重県（障害福祉従事者処遇改善支援事業費補助金／名鉄観光サービス経由）（法人3社）</title>
-      <link>https://www.pref.mie.lg.jp/TOPICS/m0324000284.htm</link>
-      <guid isPermaLink="false">2026-12-26/三重県（障害福祉従事者処遇改善支援事業費補助金／名鉄観光サービス経由）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>子ども・福祉部障がい福祉課が「三重県障害福祉従事者処遇改善支援事業費補助金」の審査業務を委託する名鉄観光サービス三重支店管理のWebシステムへの不正アクセスにより、補助金を申請した法人3社の法人名・所在地・代表者名・電話番号・メールアドレス・補助金申請額および実績報告額が外部に漏えい（12/24に委託事業者から報告）。対象法人へ委託事業者から個別に説明・謝罪を実施、二次被害は未確認&lt;br&gt;&lt;br&gt;件数：法人3社&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：名鉄観光サービス（旅行商品予約Webシステム）</description>
-    </item>
-    <item>
-      <title>アイエスイー（Webアプリケーションサーバー）（調査中）</title>
-      <link>https://www.ise-hp.com/information/5150/</link>
-      <guid isPermaLink="false">2026-12-26/アイエスイー（Webアプリケーションサーバー）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>Webアプリケーションを運用するサーバーの一部が第三者による不正アクセスを受け、情報が漏えいした可能性が判明。被害拡大防止のため12/26 16時頃に未侵害サーバーを含む全サーバーを停止（「うみログ」「ほかパト」「まるみえホカクン」「いけログ」「TasuCall」「けものおと」など全サービスが停止中、再開未定）。漏えいの有無・内容・影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>ビタブリッドジャパン（公式ECサイト・転売防止サービス／アクル経由）（最大延べ1万2,361件（IPアドレス。住所1万2,037・氏名1万1,978・カード一部8,162件等））</title>
-      <link>https://vitabrid.co.jp/information/20261226_01/</link>
-      <guid isPermaLink="false">2026-12-26/ビタブリッドジャパン（公式ECサイト・転売防止サービス／アクル経由）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>2024年8月まで利用していたアクルの「転売防止サービス」のデータ分析システム（Metabase）で2026/8/10〜12に脆弱性を悪用した不正アクセスが発生（11/26報告受領）。解約後もアクル社が保持していた2023/9/21〜2024/8/20の顧客情報（IPアドレス最大1万2,361件・住所1万2,037件・氏名1万1,978件・郵便番号1万1,908件・電話1万1,885件・カナ氏名1万1,398件・メール1万411件・ユーザーID8,866件・カード有効期限8,199件・カード番号の一部8,162件等）が漏えいしたおそれ。カード全桁・セキュリティコードは未保存で、持ち出し痕跡・二次被害は未確認。11月のKARTEの件とは別&lt;br&gt;&lt;br&gt;件数：最大延べ1万2,361件（IPアドレス。住所1万2,037・氏名1万1,978・カード一部8,162件等）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：アクル</description>
-    </item>
-    <item>
-      <title>チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）（最大150万件）</title>
-      <link>https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225</link>
-      <guid isPermaLink="false">2026-12-25/チューリッヒ生命保険（マイページ・Z-Life／Z-Navi）</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/22に顧客向けサイト「マイページ/Z-Life」および代理店向けサイト「Z-Navi」への不正アクセスを検知し、同日から両サイトを停止。現・過去の契約者（契約者・被保険者・受取人等）、過去の申込者・資料請求者、生命保険募集人の証券番号・氏名・生年月日・電話番号・住所・メールアドレス・お客さま番号・募集人コード・募集人登録番号などが最大150万件漏えい。口座情報・カード情報・マイナンバー・健康情報等の機微情報の漏えいは未確認&lt;br&gt;&lt;br&gt;件数：最大150万件&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
