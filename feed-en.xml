@@ -224,6 +224,30 @@
       <description>Records affected: 205&lt;br&gt;Cause: Misconfiguration / human error</description>
     </item>
     <item>
+      <title>Kansai Food Market (promotional campaign entrants, via Alpha) (101 records)</title>
+      <link>https://hankyu-oasis.kansai-foodmarket.co.jp/information/12725761_2658.html</link>
+      <guid isPermaLink="false">2026-12-29/関西フードマーケット（キャンペーン応募者情報／アルファ経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 101&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Petline (promotional campaign entrants, via Alpha) (3 records)</title>
+      <link>https://www.petline.co.jp/uploads/89d369d8b248b2fd84854b3c099a8bbbf3cfe67a.pdf</link>
+      <guid isPermaLink="false">2026-12-29/ペットライン（キャンペーン応募者情報／アルファ経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 3&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Flobal (product deliveries, via Sagawa Express) (count undisclosed)</title>
+      <link>https://flobal.jp/news/n20261229/</link>
+      <guid isPermaLink="false">2026-12-29/フローバル（商品配送／佐川急便経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -744,68 +768,44 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Kohnan Shoji (promotional campaign entrants, via Alpha) (1,002 records)</title>
+      <link>https://www.hc-kohnan.com/wp-content/uploads/2026/12/%E6%A5%AD%E5%8B%99%E5%A7%94%E8%A8%97%E5%85%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%8A%E5%AE%A2%E6%A7%98%E6%83%85%E5%A0%B1%E3%81%AE%E6%B5%81%E5%87%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf</link>
+      <guid isPermaLink="false">2026-12-28/コーナン商事（キャンペーン応募者情報／アルファ経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 1,002&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Kracie (product and prize deliveries, via Sagawa Express) (941 records)</title>
+      <link>https://www.kracie.co.jp/soudanshitsu/info/10193829_3856.html</link>
+      <guid isPermaLink="false">2026-12-28/クラシエ（商品発送・景品配送等／佐川急便経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 941&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Hakubaku (Kenko Gohan campaign, via Alpha) (561 records)</title>
+      <link>https://www.hakubaku.co.jp/news/601/</link>
+      <guid isPermaLink="false">2026-12-28/はくばく（「お米を美味しく食べよう 健康ごはんキャンペーン」／アルファ経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 561&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Hakodate City (misdirected intractable disease medical beneficiary certificate) (1 records)</title>
+      <link>https://www.city.hakodate.hokkaido.jp/docs/2022041900031/file_contents/081228shiteinannbyou.pdf</link>
+      <guid isPermaLink="false">2026-12-28/函館市（特定医療費（指定難病）受給者証の誤送付）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Misconfiguration / human error</category>
+      <description>Records affected: 1&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
       <title>MBS (Yon Channel PR system) (32 records)</title>
       <link>https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf</link>
       <guid isPermaLink="false">2026-12-27/MBS（番組宣伝システム「よんチャンネル」）</guid>
       <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 32&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Hamagakuen (My Page member site) (270,000 records)</title>
-      <link>https://www.hamagakuen.co.jp/member/press/press-39837/</link>
-      <guid isPermaLink="false">2026-12-27/浜学園（会員サイト「マイページ」）</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 270,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Credit Saison (internal system monitoring platform) (5,919 records)</title>
-      <link>https://www.saisoncard.co.jp/customer-support/information/20261227/</link>
-      <guid isPermaLink="false">2026-12-27/クレディセゾン（システム稼働監視用内部システム）</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 5,919&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>NHK Gakuen High School (report management system) (5,114 records)</title>
-      <link>https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6</link>
-      <guid isPermaLink="false">2026-12-27/NHK学園高等学校（レポート管理システム）</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 5,114&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>UC Card (customer numbers, via Credit Saison) (15 records)</title>
-      <link>https://www2.uccard.co.jp/important/pop/20261227_uc.html</link>
-      <guid isPermaLink="false">2026-12-27/ユーシーカード（UCカード顧客番号／クレディセゾン経由）</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 15&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
-      <link>https://www.takashimaya.co.jp/aboutinfo/excuse/top/info_detail.html?id=6541</link>
-      <guid isPermaLink="false">2026-12-27/高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Noda General Hospital (remote imaging virtual terminal) (count undisclosed)</title>
-      <link>https://nodasougou-hp.jp/important/20261227-5260/</link>
-      <guid isPermaLink="false">2026-12-27/野田総合病院（遠隔読影用システムの仮想端末）</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Ransomware</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
-    </item>
-    <item>
-      <title>Intermestic (Zoff deliveries, via Sagawa Express) (count undisclosed)</title>
-      <link>https://www.zoff.com/news/20261226-9415/</link>
-      <guid isPermaLink="false">2026-12-26/インターメスティック（Zoff・商品配送／佐川急便経由）</guid>
-      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
