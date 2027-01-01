@@ -440,6 +440,30 @@
       <description>12/27にWealthParkのオーナーアプリが第三者による不正アクセスを受け、預かっていた情報の一部が外部に取得されたと報告を受け公表。サービスを停止し、対象情報・範囲はWealthParkにて調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：WealthPark（管理会社向け管理画面・オーナー向けアプリ等）</description>
     </item>
     <item>
+      <title>Singapore Pools（本人確認システム）（49万4,000人）</title>
+      <link>https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-latest-be-hit-cyberattacks</link>
+      <guid isPermaLink="false">2026-12-29/Singapore Pools（本人確認システム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>シンガポールの国営宝くじ・スポーツ賭博運営団体Singapore Poolsの本人確認システムが不正アクセスを受け、顧客49万4,000人分の氏名・身分証番号・住所・生年月日・国籍が漏えい。影響を受けたオンボーディングシステムを停止&lt;br&gt;&lt;br&gt;件数：49万4,000人&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>Thomson Medical（シンガポール・ITシステム）（調査中）</title>
+      <link>https://www.straitstimes.com/singapore/thomson-medical-latest-to-suffer-cyberbreach-says-investigations-under-way</link>
+      <guid isPermaLink="false">2026-12-29/Thomson Medical（シンガポール・ITシステム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>シンガポールの医療機関Thomson MedicalのITシステムに対する不正アクセスが判明。影響範囲を調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>IHH Healthcare Group（シンガポール傘下病院サイト）（調査中）</title>
+      <link>https://www.businesstimes.com.sg/singapore/ihh-sites-breached-websites-mount-elizabeth-and-sister-hospitals-taken-offline-precaution</link>
+      <guid isPermaLink="false">2026-12-29/IHH Healthcare Group（シンガポール傘下病院サイト）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>シンガポールのマウント・エリザベス病院等を運営するIHH Healthcare Groupの一部ウェブサイトで不正アクセスを確認し、傘下病院のウェブサイトを予防的に停止して調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -782,30 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/25深夜〜26日に「まちのコイン」管理画面へパスワード総当たり攻撃があり、一部地域の管理者アカウントに不正ログインされ利用者とスポット（加盟店）情報の一部が漏えいしたことを確認（12/26に通信遮断・アプリ含む全サービス停止）。内容・範囲を精査中で、パスワード漏えいは未確認、クレジットカード情報は未保有&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
-    </item>
-    <item>
-      <title>日置市（地域ポイントアプリ「まちのコイン（とっぱ）」／カヤック経由）（調査中）</title>
-      <link>https://www.city.hioki.kagoshima.jp/teiju/machinocoin.html</link>
-      <guid isPermaLink="false">2026-12-28/日置市（地域ポイントアプリ「まちのコイン（とっぱ）」／カヤック経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>地域ポイントアプリ「まちのコイン（とっぱ）」運営元カヤックの管理画面への不正アクセス（12/25深夜〜26日）により、日置市を含む一部地域の管理者アカウントが不正ログインを受け利用者・スポット情報の一部が取得されたと公表。内容・範囲を精査中でパスワード漏えいは未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：カヤック（コミュニティ通貨サービス「まちのコイン」）</description>
-    </item>
-    <item>
-      <title>大分県（AI等を活用した水道管路診断業務／天地人経由）（調査中）</title>
-      <link>https://www.pref.oita.jp/soshiki/13350/20261228.html</link>
-      <guid isPermaLink="false">2026-12-28/大分県（AI等を活用した水道管路診断業務／天地人経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>「AI等を活用した水道管路診断業務」を委託する天地人のサーバーへの不正アクセスを12/27に覚知し公表。市町村が提供した水道の漏水履歴データおよび関連する住所・氏名・電話番号等の個人情報が漏えいした可能性があり件数は調査中。取得や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：天地人（クラウドストレージ「宇宙水道局」・「天地人コンパス」）</description>
-    </item>
-    <item>
-      <title>ニチイ学館（採用応募者・研修修了者情報／TalentX経由）（47,733件（うち6件は要配慮個人情報含む））</title>
-      <link>https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf</link>
-      <guid isPermaLink="false">2026-12-28/ニチイ学館（採用応募者・研修修了者情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>採用に関するメール配信に利用するTalentXの「MyTalent CRM」への不正アクセス（12/20連絡・12/23漏えい報告受領）により、介護職採用辞退者・介護おさらいレッスン/相談会参加者・介護職員初任者研修修了者・キャリア登録者等の一部47,733件（12/23時点、うち6件に要配慮個人情報含む）の氏名・メールアドレス・電話番号・生年月日・性別・保有資格等が外部に漏えい。決済情報は未保有で二次被害は未確認&lt;br&gt;&lt;br&gt;件数：47,733件（うち6件は要配慮個人情報含む）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
     </item>
   </channel>
 </rss>

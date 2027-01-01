@@ -440,6 +440,30 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Singapore Pools (verification system) (494,000 records)</title>
+      <link>https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-latest-be-hit-cyberattacks</link>
+      <guid isPermaLink="false">2026-12-29/Singapore Pools（本人確認システム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 494,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Thomson Medical (IT systems, Singapore) (count undisclosed)</title>
+      <link>https://www.straitstimes.com/singapore/thomson-medical-latest-to-suffer-cyberbreach-says-investigations-under-way</link>
+      <guid isPermaLink="false">2026-12-29/Thomson Medical（シンガポール・ITシステム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>IHH Healthcare Group (Singapore hospital websites) (count undisclosed)</title>
+      <link>https://www.businesstimes.com.sg/singapore/ihh-sites-breached-websites-mount-elizabeth-and-sister-hospitals-taken-offline-precaution</link>
+      <guid isPermaLink="false">2026-12-29/IHH Healthcare Group（シンガポール傘下病院サイト）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -782,30 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Hioki City, Kagoshima (Machino Coin Toppa app, via Kayac) (count undisclosed)</title>
-      <link>https://www.city.hioki.kagoshima.jp/teiju/machinocoin.html</link>
-      <guid isPermaLink="false">2026-12-28/日置市（地域ポイントアプリ「まちのコイン（とっぱ）」／カヤック経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Oita Prefecture (AI water pipe diagnostics, via Tenchijin) (count undisclosed)</title>
-      <link>https://www.pref.oita.jp/soshiki/13350/20261228.html</link>
-      <guid isPermaLink="false">2026-12-28/大分県（AI等を活用した水道管路診断業務／天地人経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nichii Gakkan (job applicants and trainees, via TalentX) (47,733 records)</title>
-      <link>https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf</link>
-      <guid isPermaLink="false">2026-12-28/ニチイ学館（採用応募者・研修修了者情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 47,733&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
