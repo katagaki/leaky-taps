@@ -6,15 +6,7 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:00:00 GMT</lastBuildDate>
-    <item>
-      <title>長谷工コミュニティ（フレキシブルオフィス「ビステーション」／ATOMica経由）（調査中）</title>
-      <link>https://www.bistation.jp/news/knotplace.html</link>
-      <guid isPermaLink="false">2027-01-01/長谷工コミュニティ（フレキシブルオフィス「ビステーション」／ATOMica経由）</guid>
-      <pubDate>Thu, 31 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>運営するフレキシブルオフィス「ビステーション」各施設の会員登録・会費決済・会議室予約等に利用するATOMicaの「knotPLACE」が12/29夜に不正アクセスを受け一時停止（21時頃不審操作確認・22時頃一部機能停止）。企業名・代表者名・担当者名（個人は氏名）・メールアドレス・請求情報（品目・金額・請求日等）・契約プラン・支払方法・金額・電話番号・住所・プロフィール画像等が外部取得された可能性が高いとの報告を受け、対象者・件数はATOMicaで調査中。クレジットカード番号の取得は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ATOMica（施設利用システム「knotPLACE」）</description>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 15:00:00 GMT</lastBuildDate>
     <item>
       <title>プエンテ（MCP Hub・補助金AI等の複数Webサービス）（263名（12/31時点・調査継続中））</title>
       <link>https://www.puentework.com/news/security-incident-202612/</link>
@@ -806,6 +798,14 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>「AI等を活用した水道管路診断業務」を委託する天地人のサーバーへの不正アクセスを12/27に覚知し公表。市町村が提供した水道の漏水履歴データおよび関連する住所・氏名・電話番号等の個人情報が漏えいした可能性があり件数は調査中。取得や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：天地人（クラウドストレージ「宇宙水道局」・「天地人コンパス」）</description>
+    </item>
+    <item>
+      <title>ニチイ学館（採用応募者・研修修了者情報／TalentX経由）（47,733件（うち6件は要配慮個人情報含む））</title>
+      <link>https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf</link>
+      <guid isPermaLink="false">2026-12-28/ニチイ学館（採用応募者・研修修了者情報／TalentX経由）</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>採用に関するメール配信に利用するTalentXの「MyTalent CRM」への不正アクセス（12/20連絡・12/23漏えい報告受領）により、介護職採用辞退者・介護おさらいレッスン/相談会参加者・介護職員初任者研修修了者・キャリア登録者等の一部47,733件（12/23時点、うち6件に要配慮個人情報含む）の氏名・メールアドレス・電話番号・生年月日・性別・保有資格等が外部に漏えい。決済情報は未保有で二次被害は未確認&lt;br&gt;&lt;br&gt;件数：47,733件（うち6件は要配慮個人情報含む）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
     </item>
   </channel>
 </rss>
