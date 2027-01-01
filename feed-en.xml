@@ -24,6 +24,30 @@
       <description>Records affected: 1,560&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Freeway Japan (Freeway Payroll, CRM &amp; My Number) (1,280,000 records)</title>
+      <link>https://freeway-japan.com/news/view/289</link>
+      <guid isPermaLink="false">2026-12-31/フリーウェイジャパン（フリーウェイ給与計算・フリーウェイ顧客管理等）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 1,280,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>ATOMica (knotPLACE facility management system) (8,802 records)</title>
+      <link>https://atomica.co.jp/news/wxwrii5d16a</link>
+      <guid isPermaLink="false">2026-12-31/ATOMica（施設利用システム「knotPLACE」）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 8,802&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Sakura Internet (Blooming Camp, via ATOMica) (137 records)</title>
+      <link>https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/</link>
+      <guid isPermaLink="false">2026-12-31/さくらインターネット（Blooming Camp／ATOMica経由）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 137&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>TOKIUM (invoice upload site) (470,000 records)</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
       <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
@@ -782,30 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kohnan Shoji (promotional campaign entrants, via Alpha) (1,002 records)</title>
-      <link>https://www.hc-kohnan.com/wp-content/uploads/2026/12/%E6%A5%AD%E5%8B%99%E5%A7%94%E8%A8%97%E5%85%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%8A%E5%AE%A2%E6%A7%98%E6%83%85%E5%A0%B1%E3%81%AE%E6%B5%81%E5%87%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf</link>
-      <guid isPermaLink="false">2026-12-28/コーナン商事（キャンペーン応募者情報／アルファ経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 1,002&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kracie (product and prize deliveries, via Sagawa Express) (941 records)</title>
-      <link>https://www.kracie.co.jp/soudanshitsu/info/10193829_3856.html</link>
-      <guid isPermaLink="false">2026-12-28/クラシエ（商品発送・景品配送等／佐川急便経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 941&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Hakubaku (Kenko Gohan campaign, via Alpha) (561 records)</title>
-      <link>https://www.hakubaku.co.jp/news/601/</link>
-      <guid isPermaLink="false">2026-12-28/はくばく（「お米を美味しく食べよう 健康ごはんキャンペーン」／アルファ経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 561&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
