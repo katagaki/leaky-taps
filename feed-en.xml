@@ -48,6 +48,14 @@
       <description>Records affected: 137&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Lounge Designers (Refasta precious metals &amp; brand buying service) (92,978 records)</title>
+      <link>https://kinkaimasu.jp/information/detail/?id=1312</link>
+      <guid isPermaLink="false">2026-12-31/ラウンジデザイナーズ（買取サービス「リファスタ」）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 92,978&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>TOKIUM (invoice upload site) (470,000 records)</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
       <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
@@ -118,6 +126,30 @@
       <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 29&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>PAPABUBBLE (candy lottery service, via Mysbox) (15,267 records)</title>
+      <link>https://papabubble.co.jp/blogs/blog/notice-20261230</link>
+      <guid isPermaLink="false">2026-12-30/PAPABUBBLE（キャンディくじ抽選サービス「Mysbox」経由）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 15,267&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Golf Network Plus (GN+ golf score app) (2,000 records)</title>
+      <link>https://tv.golfnetwork.co.jp/news/detail/149</link>
+      <guid isPermaLink="false">2026-12-30/ゴルフネットワークプラス（スコア管理アプリ「GN+」）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 2,000&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>FTF (parcel delivery, via Sagawa Express) (count undisclosed)</title>
+      <link>https://ftfinc.co.jp/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E4%BD%90%E5%B7%9D%E6%80%A5%E4%BE%BF%E3%81%AE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/</link>
+      <guid isPermaLink="false">2026-12-30/FTF（商品配送／佐川急便経由）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>NTTPC Communications (WebARENA VPS Cloud) (731 records)</title>
@@ -286,6 +318,78 @@
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>Misconfiguration / human error</category>
       <description>Records affected: 37&lt;br&gt;Cause: Misconfiguration / human error</description>
+    </item>
+    <item>
+      <title>IRIAM (VTuber live-streaming app) (34,008 records)</title>
+      <link>https://iriam.com/news/notice-20261229</link>
+      <guid isPermaLink="false">2026-12-29/IRIAM（Vライブ配信アプリ「IRIAM」）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 34,008&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>JA Sakuasama (Sakutto Cart supply ordering system, via NTT Data) (26,907 records)</title>
+      <link>https://www.ja-sakuasama.iijan.or.jp/information/%E8%B3%87%E6%9D%90%E5%8F%97%E6%B3%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%95%E3%81%8F%E3%81%A3%E3%81%A8%E3%82%AB%E3%83%BC%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E3%81%8A%E3%81%9D%E3%82%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3</link>
+      <guid isPermaLink="false">2026-12-29/佐久浅間農業協同組合（資材受注システム「さくっとカート」／NTTデータ経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 26,907&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>co-meeting (external inquiry service for Calsket and MatchingMap) (21,650 records)</title>
+      <link>https://www.co-meeting.co.jp/information-20261229/</link>
+      <guid isPermaLink="false">2026-12-29/co-meeting（Calsket・MatchingMapの問い合わせ対応用外部サービス）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 21,650&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Riraku (Riracle membership system) (15,432 records)</title>
+      <link>https://relxle.com/usr/news/detail/8296</link>
+      <guid isPermaLink="false">2026-12-29/りらく（りらくる会員システム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 15,432&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Yurikamome (official website inquiry form) (3,137 records)</title>
+      <link>https://www.yurikamome.co.jp/company/news/e5bcf34f8b744a8955f78788dd5e833d_2.pdf</link>
+      <guid isPermaLink="false">2026-12-29/ゆりかもめ（公式ホームページの問い合わせフォーム）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: 3,137&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hankyu Hanshin Hotels (Dai-ichi Inn Ikebukuro, via NCS&amp;A) (2,164 records)</title>
+      <link>https://www.hankyu-hotel.com/hotel/dh/ikebukuro/-/media/hotel/dh/ikebukuro/common/pdf/personal_information_leak.pdf</link>
+      <guid isPermaLink="false">2026-12-29/阪急阪神ホテルズ（第一イン池袋／NCS&amp;A経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 2,164&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Hands (Hands x Thermos campaign, via Alpha) (19 records)</title>
+      <link>https://info.hands.net/information/20261229_thermoscampaign-unauthorizedaccess.pdf</link>
+      <guid isPermaLink="false">2026-12-29/ハンズ（2026年ハンズ×サーモスキャンペーン／アルファ経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: 19&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Tokyo Yakult Swallows (Swallows CREW delivery, via Sagawa Express) (count undisclosed)</title>
+      <link>https://www.yakult-swallows.co.jp/news/detail/32809</link>
+      <guid isPermaLink="false">2026-12-29/ヤクルト球団（Swallows CREWポイント交換アイテム配送／佐川急便経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Watanabe Juken (property management, via WealthPark) (count undisclosed)</title>
+      <link>https://www.w-juken.com/notice-data-breach-first-report/</link>
+      <guid isPermaLink="false">2026-12-29/渡辺住研（賃貸管理業務／WealthPark経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
@@ -702,110 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: 4&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>JETRO (FY2026 overseas Japanese firms survey, via contractor) (29,122 records)</title>
-      <link>https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html</link>
-      <guid isPermaLink="false">2026-12-28/ジェトロ（2026年度 海外進出日系企業実態調査／委託先経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 29,122&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Ukiha City, Fukuoka (furusato nozei operations, via Cyber Record) (886 records)</title>
-      <link>https://www.city.ukiha.fukuoka.jp/kiji0038938/index.html</link>
-      <guid isPermaLink="false">2026-12-28/うきは市（ふるさと納税業務／サイバーレコード経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 886&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Yamagata Prefecture (centenarian gift deliveries, via Sagawa Express) (193 records)</title>
-      <link>https://www.pref.yamagata.jp/090002/kenfuku/koreisha/sagawa.html</link>
-      <guid isPermaLink="false">2026-12-28/山形県（百歳高齢者のお祝い状・記念品配送／佐川急便経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 193&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kamakura City (Ofuna Fire Station misdirected inspection notice) (1 records)</title>
-      <link>https://www.city.kamakura.kanagawa.jp/kisya/data/2026/20261228.html</link>
-      <guid isPermaLink="false">2026-12-28/鎌倉市（大船消防署・立入検査結果通知書の誤送付）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 1&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Ishii Food (Otsumami no Ryugi campaign, via Alpha) (count undisclosed)</title>
-      <link>https://www.ishiifood.co.jp/news/p17655/</link>
-      <guid isPermaLink="false">2026-12-28/石井食品（おつまみの流儀キャンペーン／アルファ経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Sankyo Frontier (ChatPlus inquiry chat, via ChatPlus) (count undisclosed)</title>
-      <link>https://www.sankyofrontier.com/corporate/news/detail.php?news_id=261228</link>
-      <guid isPermaLink="false">2026-12-28/三協フロンテア（問い合わせチャット「ChatPlus」／チャットプラス経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Rakuten Group (Rakuten Ichiba marketing system) (56,000 records)</title>
-      <link>https://ichiba-smp.faq.rakuten.net/detail/000042394</link>
-      <guid isPermaLink="false">2026-12-28/楽天グループ（「楽天市場」マーケティング用一部システム）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 56,000&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>CareRitz Technologies (job applicant data, via TalentX) (2,186 records)</title>
-      <link>https://www.careritztc.co.jp/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/</link>
-      <guid isPermaLink="false">2026-12-28/ケアリッツ・テクノロジーズ（採用応募者情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 2,186&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Ai Online (Nihon Royal Gastro Club online store) (1,004 records)</title>
-      <link>https://www.aionline-japan.com/guide/news-archives/49136</link>
-      <guid isPermaLink="false">2026-12-28/アイオンライン（日本ロイヤルガストロ倶楽部 本店）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 1,004&lt;br&gt;Cause: Unauthorized access</description>
-    </item>
-    <item>
-      <title>Kanoya City (Saikyu Map &amp; shelter reception system, via RICCC / Neogenia) (473 records)</title>
-      <link>https://www.city.kanoya.lg.jp/anzen/bosai/bosai/map/saikyuu.html</link>
-      <guid isPermaLink="false">2026-12-28/鹿屋市（災救マップ・避難所受付システム／地域情報共創センター・ネオジニア経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 473&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Satsumasendai City (Saikyu Map, via RICCC / Neogenia) (213 records)</title>
-      <link>https://www.city.satsumasendai.lg.jp/gyoseijoho/johokokai/22160.html</link>
-      <guid isPermaLink="false">2026-12-28/薩摩川内市（災救マップ／地域情報共創センター・ネオジニア経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 213&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Ikoma City (Saikyu Map, via RICCC / Neogenia) (160 records)</title>
-      <link>https://www.city.ikoma.lg.jp/0000043500.html</link>
-      <guid isPermaLink="false">2026-12-28/生駒市（災救マップ／地域情報共創センター・ネオジニア経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 160&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Micarea (email delivery, via E-Grant / NHN Techorus MMDS) (count undisclosed)</title>
-      <link>https://www.micarea.com/2611_announce.pdf</link>
-      <guid isPermaLink="false">2026-12-28/ミカレア（メール配信サービス／E-Grant・NHNテコラス「MMDS」経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
   </channel>
 </rss>
