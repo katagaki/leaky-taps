@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>日本の企業・団体が公表した情報漏えいの一覧。影響件数、漏えいした情報、報道へのリンク。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>長谷工コミュニティ（フレキシブルオフィス「ビステーション」／ATOMica経由）（調査中）</title>
+      <link>https://www.bistation.jp/news/knotplace.html</link>
+      <guid isPermaLink="false">2027-01-01/長谷工コミュニティ（フレキシブルオフィス「ビステーション」／ATOMica経由）</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>運営するフレキシブルオフィス「ビステーション」各施設の会員登録・会費決済・会議室予約等に利用するATOMicaの「knotPLACE」が12/29夜に不正アクセスを受け一時停止（21時頃不審操作確認・22時頃一部機能停止）。企業名・代表者名・担当者名（個人は氏名）・メールアドレス・請求情報（品目・金額・請求日等）・契約プラン・支払方法・金額・電話番号・住所・プロフィール画像等が外部取得された可能性が高いとの報告を受け、対象者・件数はATOMicaで調査中。クレジットカード番号の取得は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ATOMica（施設利用システム「knotPLACE」）</description>
+    </item>
     <item>
       <title>プエンテ（MCP Hub・補助金AI等の複数Webサービス）（263名（12/31時点・調査継続中））</title>
       <link>https://www.puentework.com/news/security-incident-202612/</link>
@@ -62,6 +70,22 @@
       <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>利用しているエアホストの予約管理システム「AirHost」が第三者による不正アクセスを受け、同社施設を予約した顧客の情報の一部が流出した可能性があると公表。対象者へは個別連絡済み&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：エアホスト（宿泊施設向け管理システム「AirHost」）</description>
+    </item>
+    <item>
+      <title>山形県（YOZANイノベーションセンター／ATOMica経由）（調査中）</title>
+      <link>https://www.pref.yamagata.jp/110002/yozan-ic/20261231yozan_knotplace.html</link>
+      <guid isPermaLink="false">2026-12-31/山形県（YOZANイノベーションセンター／ATOMica経由）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>米沢商工会議所内に開設した「YOZANイノベーションセンター」の入館受付等に利用する運営委託先ATOMicaの「knotPLACE」が第三者による不正アクセスを受け、利用者登録した本人の入力情報（氏名・性別・生年月日・電話番号・メールアドレス・ログインID・パスワード・プロフィール画像・居住都道府県/市町村・職業・勤務先・学校/学部/学年/学籍番号・LINE ID）が漏えいした可能性があると公表。ATOMicaにて詳細調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ATOMica（施設利用システム「knotPLACE」）</description>
+    </item>
+    <item>
+      <title>松本ものづくり産業支援センター（サザンガク／ATOMica経由）（調査中）</title>
+      <link>https://33gaku.jp/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E5%8F%97%E4%BB%98%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cknotplace%E3%80%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB/</link>
+      <guid isPermaLink="false">2026-12-31/松本ものづくり産業支援センター（サザンガク／ATOMica経由）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>運営するコワーキングスペース「サザンガク」（33GAKU）の入館・会議室予約等に使用するATOMica提供の受付システム「knotPLACE」が不正アクセスを受け、氏名・性別・生年月日・メールアドレス・電話番号・プロフィール画像が外部流出した可能性が高いと公表。同施設利用者の情報が含まれているかはATOMicaで調査中で、システムを一時停止中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ATOMica（施設利用システム「knotPLACE」）</description>
     </item>
     <item>
       <title>TOKIUM（請求書アップロードサイト）（約47万件（9/16送付企業登録・推計、ほか12/20送付企業1万9,930件・受領企業5,703件、重複あり））</title>
@@ -166,6 +190,14 @@
       <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
       <description>12/25〜27に宿泊施設向け管理システム「AirHost」へ不正アクセスが発生し、12/26にオンラインチェックインページの閲覧権限確認不備を突かれて宿泊者情報が不正取得されたほか、一部宿泊施設で利用者ログイン情報が不正使用された（12/26経路閉鎖・認証無効化、12/29個人情報保護委員会へ速報）。宿泊者の氏名・国籍・生年月日・住所・電話番号・メールアドレス・職業・パスポート番号・本人確認書類画像・顔写真・一部予約情報が漏えいまたは漏えいのおそれ（オンラインチェックイン経由にカード情報は含まず、他経路は確認中）&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
+      <title>ホクタテ（ワークブースSakura／ATOMica経由）（調査中）</title>
+      <link>https://wb-sakura.com/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%96%91%E3%81%84%E3%81%AB%E4%BC%B4%E3%81%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%81%9C%E6%AD%A2/</link>
+      <guid isPermaLink="false">2026-12-30/ホクタテ（ワークブースSakura／ATOMica経由）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>運営するコワーキングスペース「ワークブースSakura」の会員管理システム「knotPLACE」（ATOMica提供）で不正アクセスの疑いが確認され、12/29 22時頃から全面停止。企業名・担当者名（個人は氏名）・メールアドレス・契約番号・契約プラン・支払方法・金額の請求に関する情報が外部取得された可能性が高いとの報告を受け、対象者・件数や他情報への影響はATOMicaで調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ATOMica（施設利用システム「knotPLACE」）</description>
     </item>
     <item>
       <title>NTTPCコミュニケーションズ（WebARENA VPSクラウド）（731契約）</title>
@@ -774,38 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>「AI等を活用した水道管路診断業務」を委託する天地人のサーバーへの不正アクセスを12/27に覚知し公表。市町村が提供した水道の漏水履歴データおよび関連する住所・氏名・電話番号等の個人情報が漏えいした可能性があり件数は調査中。取得や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：天地人（クラウドストレージ「宇宙水道局」・「天地人コンパス」）</description>
-    </item>
-    <item>
-      <title>ニチイ学館（採用応募者・研修修了者情報／TalentX経由）（47,733件（うち6件は要配慮個人情報含む））</title>
-      <link>https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf</link>
-      <guid isPermaLink="false">2026-12-28/ニチイ学館（採用応募者・研修修了者情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>採用に関するメール配信に利用するTalentXの「MyTalent CRM」への不正アクセス（12/20連絡・12/23漏えい報告受領）により、介護職採用辞退者・介護おさらいレッスン/相談会参加者・介護職員初任者研修修了者・キャリア登録者等の一部47,733件（12/23時点、うち6件に要配慮個人情報含む）の氏名・メールアドレス・電話番号・生年月日・性別・保有資格等が外部に漏えい。決済情報は未保有で二次被害は未確認&lt;br&gt;&lt;br&gt;件数：47,733件（うち6件は要配慮個人情報含む）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
-    </item>
-    <item>
-      <title>ニチイケアパレス（採用応募者・退職者情報／TalentX経由）（2,149件）</title>
-      <link>https://www.nichii-carepalace.co.jp/news/20261228-48229.html</link>
-      <guid isPermaLink="false">2026-12-28/ニチイケアパレス（採用応募者・退職者情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>採用情報管理・メール配信に利用するTalentXの「MyTalent CRM」への不正アクセス（12/20連絡・12/23報告受領）により、キャリア登録者・採用応募者・退職者の一部2,149件（12/23時点）の氏名・メールアドレス・電話番号・生年月日・性別・保有資格・転職意向等が外部に漏えい。決済情報は未保有で二次被害は未確認&lt;br&gt;&lt;br&gt;件数：2,149件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
-    </item>
-    <item>
-      <title>サザビーリーグ（キャリア登録・カムバック制度登録情報／TalentX経由）（67件）</title>
-      <link>https://www.sazaby-league.co.jp/news/871478</link>
-      <guid isPermaLink="false">2026-12-28/サザビーリーグ（キャリア登録・カムバック制度登録情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>キャリア登録およびLEAGUEカムバック制度の管理を委託するTalentXの「MyTalent CRM」への不正アクセス（12/23報告受領、12/25連名で個人情報保護委員会へ報告）により、2025/9/20〜2026/12/23に登録された67件の氏名・メールアドレス・電話番号・生年月日・性別・学歴・職歴・処遇等の採用関連情報が流出。社内システムとの連携はなく二次被害は未確認&lt;br&gt;&lt;br&gt;件数：67件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
-    </item>
-    <item>
-      <title>佐渡市教育委員会（社会教育課・スポーツ教室参加者情報）（41名）</title>
-      <link>https://www.city.sado.niigata.jp/uploaded/attachment/63868.pdf</link>
-      <guid isPermaLink="false">2026-12-28/佐渡市教育委員会（社会教育課・スポーツ教室参加者情報）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>設定不備・人為的ミス</category>
-      <description>教育委員会社会教育課の職員がスポーツ教室の参加者報告を受け取る際、誤って第三者が閲覧できる市ホームページの「アンケートフォーム」機能を使用して作成し、5/20〜12/25（硬式野球教室は10/21〜12/25）の間、バドミントン・軟式野球・卓球・硬式野球教室に参加する小中高校生41名の氏名（漢字・ふりがな・ローマ字）が閲覧可能な状態となっていた。12/25の外部問い合わせで判明し同日非公開化、保護者へ説明・謝罪&lt;br&gt;&lt;br&gt;件数：41名&lt;br&gt;原因：設定不備・人為的ミス</description>
     </item>
   </channel>
 </rss>

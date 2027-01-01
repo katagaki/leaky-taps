@@ -6,7 +6,15 @@
     <atom:link href="https://leaks.ktgk.app/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Data leaks announced by Japanese companies and organizations, with the number of people affected and links to reports.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Haseko Community (bistation flexible offices, via ATOMica) (count undisclosed)</title>
+      <link>https://www.bistation.jp/news/knotplace.html</link>
+      <guid isPermaLink="false">2027-01-01/長谷工コミュニティ（フレキシブルオフィス「ビステーション」／ATOMica経由）</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
     <item>
       <title>Puente (MCP Hub, Hojokin AI and other web services) (263 records)</title>
       <link>https://www.puentework.com/news/security-incident-202612/</link>
@@ -59,6 +67,22 @@
       <title>BARE NOTE STUDIO (illi Stays, via AirHost) (count undisclosed)</title>
       <link>https://illi-stays.com/news/%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5/</link>
       <guid isPermaLink="false">2026-12-31/BARE NOTE STUDIO（宿泊施設「illi Stays」／エアホスト経由）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Yamagata Prefecture (YOZAN Innovation Center, via ATOMica) (count undisclosed)</title>
+      <link>https://www.pref.yamagata.jp/110002/yozan-ic/20261231yozan_knotplace.html</link>
+      <guid isPermaLink="false">2026-12-31/山形県（YOZANイノベーションセンター／ATOMica経由）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Matsumoto Monozukuri Industry Support Center (33GAKU, via ATOMica) (count undisclosed)</title>
+      <link>https://33gaku.jp/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E5%8F%97%E4%BB%98%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cknotplace%E3%80%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB/</link>
+      <guid isPermaLink="false">2026-12-31/松本ものづくり産業支援センター（サザンガク／ATOMica経由）</guid>
       <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
@@ -166,6 +190,14 @@
       <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
+      <title>Hokutate (Work Booth Sakura, via ATOMica) (count undisclosed)</title>
+      <link>https://wb-sakura.com/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%96%91%E3%81%84%E3%81%AB%E4%BC%B4%E3%81%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%81%9C%E6%AD%A2/</link>
+      <guid isPermaLink="false">2026-12-30/ホクタテ（ワークブースSakura／ATOMica経由）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
       <title>NTTPC Communications (WebARENA VPS Cloud) (731 records)</title>
@@ -774,38 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nichii Gakkan (job applicants and trainees, via TalentX) (47,733 records)</title>
-      <link>https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf</link>
-      <guid isPermaLink="false">2026-12-28/ニチイ学館（採用応募者・研修修了者情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 47,733&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nichii Care Palace (job applicants and former employees, via TalentX) (2,149 records)</title>
-      <link>https://www.nichii-carepalace.co.jp/news/20261228-48229.html</link>
-      <guid isPermaLink="false">2026-12-28/ニチイケアパレス（採用応募者・退職者情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 2,149&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>SAZABY LEAGUE (career and comeback registrants, via TalentX) (67 records)</title>
-      <link>https://www.sazaby-league.co.jp/news/871478</link>
-      <guid isPermaLink="false">2026-12-28/サザビーリーグ（キャリア登録・カムバック制度登録情報／TalentX経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 67&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Sado City Board of Education (sports class participants) (41 records)</title>
-      <link>https://www.city.sado.niigata.jp/uploaded/attachment/63868.pdf</link>
-      <guid isPermaLink="false">2026-12-28/佐渡市教育委員会（社会教育課・スポーツ教室参加者情報）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Misconfiguration / human error</category>
-      <description>Records affected: 41&lt;br&gt;Cause: Misconfiguration / human error</description>
     </item>
   </channel>
 </rss>
