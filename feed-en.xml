@@ -56,6 +56,14 @@
       <description>Records affected: 92,978&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>BARE NOTE STUDIO (illi Stays, via AirHost) (count undisclosed)</title>
+      <link>https://illi-stays.com/news/%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5/</link>
+      <guid isPermaLink="false">2026-12-31/BARE NOTE STUDIO（宿泊施設「illi Stays」／エアホスト経由）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
       <title>TOKIUM (invoice upload site) (470,000 records)</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
       <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
@@ -150,6 +158,14 @@
       <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>AirHost (AirHost hotel management system) (count undisclosed)</title>
+      <link>https://airhost.jp/press-release/security-notice-202612</link>
+      <guid isPermaLink="false">2026-12-30/エアホスト（宿泊施設向け管理システム「AirHost」）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>NTTPC Communications (WebARENA VPS Cloud) (731 records)</title>
@@ -264,12 +280,12 @@
       <description>Records affected: 88,202&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
-      <title>Museum of Nature and Human Activities, Hyogo (seminar and mail system) (26,600 records)</title>
+      <title>Museum of Nature and Human Activities, Hyogo (seminar and mail system) (26,624 records)</title>
       <link>https://www.yomiuri.co.jp/national/20261230-GYT1T00084/</link>
       <guid isPermaLink="false">2026-12-29/兵庫県立人と自然の博物館（セミナー申込・メールサービスシステム）</guid>
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>Unauthorized access</category>
-      <description>Records affected: 26,600&lt;br&gt;Cause: Unauthorized access</description>
+      <description>Records affected: 26,624&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
       <title>Murata Manufacturing (my Murata member portal) (count undisclosed)</title>
@@ -387,6 +403,14 @@
       <title>Watanabe Juken (property management, via WealthPark) (count undisclosed)</title>
       <link>https://www.w-juken.com/notice-data-breach-first-report/</link>
       <guid isPermaLink="false">2026-12-29/渡辺住研（賃貸管理業務／WealthPark経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Contractor / supply chain</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
+    </item>
+    <item>
+      <title>Mitsui Home Estate (owner app, via WealthPark) (count undisclosed)</title>
+      <link>https://www.mhe.co.jp/news/detail.php?id=335</link>
+      <guid isPermaLink="false">2026-12-29/三井ホームエステート（オーナーアプリ「WealthPark」／WealthPark経由）</guid>
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
@@ -782,30 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Misconfiguration / human error</category>
       <description>Records affected: 41&lt;br&gt;Cause: Misconfiguration / human error</description>
-    </item>
-    <item>
-      <title>Gunma Prefecture (Annaka Civil Engineering Office lost license application) (1 records)</title>
-      <link>https://www.pref.gunma.jp/site/houdou/788798.html</link>
-      <guid isPermaLink="false">2026-12-28/群馬県（安中土木事務所・免状交付申請書の所在不明）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Loss / theft</category>
-      <description>Records affected: 1&lt;br&gt;Cause: Loss / theft</description>
-    </item>
-    <item>
-      <title>Yao City, Osaka (Machino Coin Yaoyao app, via Kayac) (count undisclosed)</title>
-      <link>https://www.city.yao.osaka.jp/sangyou_business/sangyoushinkou_kigyoushien/1014674/1012834/1008794/1012837/1026802.html</link>
-      <guid isPermaLink="false">2026-12-28/八尾市（地域通貨アプリ「まちのコイン（やおやお）」／カヤック経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Nanairo Life Insurance (insurance system) (4 records)</title>
-      <link>https://www.nanairolife.co.jp/app2/wp-content/uploads/2026/12/20261228.pdf</link>
-      <guid isPermaLink="false">2026-12-28/なないろ生命保険（生命保険システム）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: 4&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

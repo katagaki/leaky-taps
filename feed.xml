@@ -56,6 +56,14 @@
       <description>DBへの外部接続制限・アカウント管理の不備を突かれ、3/28と12/3に国外の第三者が顧客情報を不正読み出し（12/23に経路閉鎖、12/30に確認しマイページの全パスワードを無効化）。氏名・住所・電話番号・生年月日・メールアドレス・パスワード、買取実績最大46万3,641件（重量・品位・買取金額・日付等、2027/1/1追記）、一部送信メール本文の振込先口座番号等が漏えい。カード情報・本人確認書類画像は漏えい確認対象外&lt;br&gt;&lt;br&gt;件数：最大9万2,978人（重複除く。ほか買取実績最大46万3,641件）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>BARE NOTE STUDIO（宿泊施設「illi Stays」／エアホスト経由）（非公表）</title>
+      <link>https://illi-stays.com/news/%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5/</link>
+      <guid isPermaLink="false">2026-12-31/BARE NOTE STUDIO（宿泊施設「illi Stays」／エアホスト経由）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>利用しているエアホストの予約管理システム「AirHost」が第三者による不正アクセスを受け、同社施設を予約した顧客の情報の一部が流出した可能性があると公表。対象者へは個別連絡済み&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：エアホスト（宿泊施設向け管理システム「AirHost」）</description>
+    </item>
+    <item>
       <title>TOKIUM（請求書アップロードサイト）（約47万件（9/16送付企業登録・推計、ほか12/20送付企業1万9,930件・受領企業5,703件、重複あり））</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
       <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
@@ -150,6 +158,14 @@
       <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>商品の配送業務に利用する佐川急便のシステムへの不正アクセスに伴い、6/21〜9/30に配送サービスを利用した顧客の個人情報が外部流出した可能性があると12/21に報告を受けた。詳細項目は佐川急便からの正式回答待ち&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
+    </item>
+    <item>
+      <title>エアホスト（宿泊施設向け管理システム「AirHost」）（調査中）</title>
+      <link>https://airhost.jp/press-release/security-notice-202612</link>
+      <guid isPermaLink="false">2026-12-30/エアホスト（宿泊施設向け管理システム「AirHost」）</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>12/25〜27に宿泊施設向け管理システム「AirHost」へ不正アクセスが発生し、12/26にオンラインチェックインページの閲覧権限確認不備を突かれて宿泊者情報が不正取得されたほか、一部宿泊施設で利用者ログイン情報が不正使用された（12/26経路閉鎖・認証無効化、12/29個人情報保護委員会へ速報）。宿泊者の氏名・国籍・生年月日・住所・電話番号・メールアドレス・職業・パスポート番号・本人確認書類画像・顔写真・一部予約情報が漏えいまたは漏えいのおそれ（オンラインチェックイン経由にカード情報は含まず、他経路は確認中）&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>NTTPCコミュニケーションズ（WebARENA VPSクラウド）（731契約）</title>
@@ -264,12 +280,12 @@
       <description>採用活動で利用するTalentXの採用管理システム「MyTalent CRM」が12/20に不正アクセスを受け（12/23連絡受領、TalentXと連名で個人情報保護委員会へ報告）、2022/9/16〜2026/12/19に登録された応募者情報最大88,202名（うち本事案以前にソニーグループから削除依頼済みだった61,180名分を含む）の氏名・メールアドレス・電話番号・採用活動関連情報の一部等が漏えい。不正利用・二次被害は未確認&lt;br&gt;&lt;br&gt;件数：最大8万8,202名（削除依頼済み6万1,180名含む）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：TalentX（採用CRM「MyTalent CRM」）</description>
     </item>
     <item>
-      <title>兵庫県立人と自然の博物館（セミナー申込・メールサービスシステム）（延べ約2万6,600人（セミナー登録者・申込者約2万6,300人・職員/元職員300人））</title>
+      <title>兵庫県立人と自然の博物館（セミナー申込・メールサービスシステム）（2万6,624件（セミナー登録者・申込者約2万6,300人・職員/元職員300人））</title>
       <link>https://www.yomiuri.co.jp/national/20261230-GYT1T00084/</link>
       <guid isPermaLink="false">2026-12-29/兵庫県立人と自然の博物館（セミナー申込・メールサービスシステム）</guid>
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>不正アクセス</category>
-      <description>12/24にHPからセミナー申込ができなくなり調査した結果、12/13にシステムDBへの不正アクセスがあったことが12/28に判明。メールサービス「ひとはくセミナー倶楽部」登録者および個人・学校でのセミナー申込者約2万6,300人分の氏名・生年月日・住所・電話番号・メールアドレス等と、システム登録の職員・元職員300人分の氏名・役職等の延べ約2万6,600人分が漏えい。悪用は未確認でHPを停止中（1/5再開予定）&lt;br&gt;&lt;br&gt;件数：延べ約2万6,600人（セミナー登録者・申込者約2万6,300人・職員/元職員300人）&lt;br&gt;原因：不正アクセス</description>
+      <description>12/24にHPからセミナー申込ができなくなり調査した結果、12/13にシステムDBへの不正アクセスがあったことが12/28に判明（IIS/ASP.NETの脆弱性「NemesIIS」の修正プログラムが正常適用されず悪用された疑い）。メールサービス「ひとはくセミナー倶楽部」登録者・セミナー申込者およびシステム登録の職員・元職員の計26,624件の氏名・生年月日・住所・電話番号・メールアドレス・学校/所属・ログインパスワード・申込履歴等が漏えい。悪用は未確認でHPを停止中（1/5再開予定）&lt;br&gt;&lt;br&gt;件数：2万6,624件（セミナー登録者・申込者約2万6,300人・職員/元職員300人）&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
       <title>村田製作所（登録会員制ポータルサイト「my Murata」）（調査中）</title>
@@ -390,6 +406,14 @@
       <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>賃貸管理業務で利用するWealthParkの提供サービスが12/27に不正アクセスを受け停止。同社のオーナー・入居者の個人情報が流出したかや範囲はWealthParkによる調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：WealthPark（管理会社向け管理画面・オーナー向けアプリ等）</description>
+    </item>
+    <item>
+      <title>三井ホームエステート（オーナーアプリ「WealthPark」／WealthPark経由）（調査中）</title>
+      <link>https://www.mhe.co.jp/news/detail.php?id=335</link>
+      <guid isPermaLink="false">2026-12-29/三井ホームエステート（オーナーアプリ「WealthPark」／WealthPark経由）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>委託先・サプライチェーン</category>
+      <description>12/27にWealthParkのオーナーアプリが第三者による不正アクセスを受け、預かっていた情報の一部が外部に取得されたと報告を受け公表。サービスを停止し、対象情報・範囲はWealthParkにて調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：WealthPark（管理会社向け管理画面・オーナー向けアプリ等）</description>
     </item>
     <item>
       <title>ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
@@ -782,30 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>設定不備・人為的ミス</category>
       <description>教育委員会社会教育課の職員がスポーツ教室の参加者報告を受け取る際、誤って第三者が閲覧できる市ホームページの「アンケートフォーム」機能を使用して作成し、5/20〜12/25（硬式野球教室は10/21〜12/25）の間、バドミントン・軟式野球・卓球・硬式野球教室に参加する小中高校生41名の氏名（漢字・ふりがな・ローマ字）が閲覧可能な状態となっていた。12/25の外部問い合わせで判明し同日非公開化、保護者へ説明・謝罪&lt;br&gt;&lt;br&gt;件数：41名&lt;br&gt;原因：設定不備・人為的ミス</description>
-    </item>
-    <item>
-      <title>群馬県（安中土木事務所・免状交付申請書の所在不明）（1名）</title>
-      <link>https://www.pref.gunma.jp/site/houdou/788798.html</link>
-      <guid isPermaLink="false">2026-12-28/群馬県（安中土木事務所・免状交付申請書の所在不明）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>紛失・盗難</category>
-      <description>安中土木事務所が12/14に受理した「乙種火薬類取扱保安責任者免状」の交付申請に関する文書（申請者1名の氏名・住所・生年月日等を記載）について、事務処理の過程で消防保安課に届いておらず所在不明となっていることが12/23に判明。12/28に申請者へ説明・謝罪し、捜索を継続&lt;br&gt;&lt;br&gt;件数：1名&lt;br&gt;原因：紛失・盗難</description>
-    </item>
-    <item>
-      <title>八尾市（地域通貨アプリ「まちのコイン（やおやお）」／カヤック経由）（調査中）</title>
-      <link>https://www.city.yao.osaka.jp/sangyou_business/sangyoushinkou_kigyoushien/1014674/1012834/1008794/1012837/1026802.html</link>
-      <guid isPermaLink="false">2026-12-28/八尾市（地域通貨アプリ「まちのコイン（やおやお）」／カヤック経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>導入している地域通貨アプリ「まちのコイン（やおやお）」の運営会社カヤックの管理画面への不正アクセス（12/25深夜〜26日、ブルートフォース攻撃）により一部地域の管理者アカウントに不正ログインされ、利用者・スポット情報の一部が取得されたと公表（12/26から全サービス停止）。内容・範囲を精査中でパスワード漏えいは未確認、決済情報は未保有&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：カヤック（コミュニティ通貨サービス「まちのコイン」）</description>
-    </item>
-    <item>
-      <title>なないろ生命保険（生命保険システム）（4名（現時点の確認分・調査継続中））</title>
-      <link>https://www.nanairolife.co.jp/app2/wp-content/uploads/2026/12/20261228.pdf</link>
-      <guid isPermaLink="false">2026-12-28/なないろ生命保険（生命保険システム）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>同社システムへの第三者による不正アクセスにより、現時点で顧客4名の個人情報が社外に漏えいしたことを確認（調査継続中）。内訳は申込書記載情報2名（氏名・生年月日・性別・住所・メールアドレス、うち1名は職業および指定代理請求人の氏名・生年月日・性別・続柄含む）と告知書記載情報2名（氏名・生年月日・性別・傷病名・傷病歴）。口座情報・クレジットカード情報・マイナンバーの漏えいや二次被害は未確認で、ネット見積り・申込みや口座変更等の一部Web手続きを当面停止&lt;br&gt;&lt;br&gt;件数：4名（現時点の確認分・調査継続中）&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
