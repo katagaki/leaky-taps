@@ -5,7 +5,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>地図で見る漏洩 - 毎日漏洩</title>
-  <meta name="description" content="日本の企業・団体が公表した情報漏えいを、本社・役所の所在地をもとに地図上で時系列に再生します。">
+  <meta name="description" content="世界各国の企業・団体が公表した情報漏えいを、本社・役所の所在地をもとに世界地図上で時系列に再生します。">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="毎日漏洩">
   <meta property="og:title" content="地図で見る漏洩 - 毎日漏洩">
-  <meta property="og:description" content="日本の企業・団体が公表した情報漏えいを、本社・役所の所在地をもとに地図上で時系列に再生します。">
+  <meta property="og:description" content="世界各国の企業・団体が公表した情報漏えいを、本社・役所の所在地をもとに世界地図上で時系列に再生します。">
   <meta property="og:url" content="https://leaks.ktgk.app/map.html">
   <meta property="og:image" content="https://leaks.ktgk.app/og-image.png">
   <meta property="og:locale" content="ja_JP">
@@ -54,6 +54,13 @@
             <span aria-hidden="true"><i class="dot unknown"></i>件数非公表</span>
             <label class="links-toggle"><input id="links" type="checkbox" checked><i class="arc"></i>関係線</label>
           </div>
+          <div class="switcher" role="group" aria-label="地域の切り替え">
+            <button type="button" data-region="world" aria-pressed="true">世界</button>
+            <button type="button" data-region="jp" aria-pressed="false">日本</button>
+            <button type="button" data-region="sg" aria-pressed="false">シンガポール</button>
+            <button type="button" data-region="us" aria-pressed="false">米国</button>
+            <button type="button" data-region="eu" aria-pressed="false">欧州</button>
+          </div>
           <div class="switcher" role="group" aria-label="表示の切り替え">
             <button type="button" data-mode="3d" aria-pressed="false">3D</button>
             <button type="button" data-mode="2d" aria-pressed="true">2D</button>
@@ -64,7 +71,7 @@
 
       <div class="map-layout">
         <div class="map-stage">
-          <div id="scene" class="scene" aria-label="情報漏えいの所在地を示す日本地図"></div>
+          <div id="scene" class="scene" aria-label="情報漏えいの所在地を示す世界地図"></div>
           <div class="map-hud" aria-live="polite">
             <div id="hud-date" class="hud-date"></div>
             <div class="hud-stats">

@@ -5,7 +5,7 @@ import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 const RB = "https://rocket-boys.co.jp/security-measures-lab/";
 const DAYS_PER_SEC = 4;
 const RECENT_DAYS = 7;
-const LON0 = 136.5, LAT0 = 35.5, KX = Math.cos((LAT0 * Math.PI) / 180);
+const LON0 = 150, LAT0 = 20, KX = 0.85;
 const SLAB = 0.08;
 
 const $ = (sel) => document.querySelector(sel);
@@ -16,7 +16,8 @@ const fmtDate = (iso) => { const [y, m, d] = iso.split("-").map(Number); return 
 const toUTC = (iso) => { const [y, m, d] = iso.split("-").map(Number); return Date.UTC(y, m - 1, d); };
 const toISO = (ms) => new Date(ms).toISOString().slice(0, 10);
 const DAY = 86400000;
-const project = (lon, lat) => [(lon - LON0) * KX, -(lat - LAT0)];
+const wrapLon = (lon) => (lon < -25 ? lon + 360 : lon);
+const project = (lon, lat) => [(wrapLon(lon) - LON0) * KX, -(lat - LAT0)];
 const easeOut = (x) => 1 - Math.pow(1 - x, 3);
 const easeInOut = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
 // Slight overshoot so a new column pops up rather than just appearing.
@@ -114,44 +115,43 @@ renderer.setClearColor(0x000000);
 host.appendChild(renderer.domElement);
 
 const scene = new THREE.Scene();
-scene.fog = new THREE.Fog(0x000000, 120, 280);
-const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 1200);
+scene.fog = new THREE.Fog(0x000000, 400, 1600);
+const camera = new THREE.PerspectiveCamera(30, 1, 0.2, 2600);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 controls.screenSpacePanning = false;
 controls.maxPolarAngle = 1.25;
 controls.minDistance = 2;
-controls.maxDistance = 520;
+controls.maxDistance = 950;
 
 scene.add(new THREE.HemisphereLight(0xffffff, 0x202020, 1.6));
 const sun = new THREE.DirectionalLight(0xffffff, 1.4);
 sun.position.set(-6, 12, 8);
 scene.add(sun);
 
-// World background land (excluding Japan) plus country outlines.
+// World land (excluding Japan) plus country outlines at the same slab height so global leaks sit flush.
 {
   const toVecs = (ring) => { const v = []; for (let i = 0; i < ring.length; i += 2) { const [x, z] = project(ring[i], ring[i + 1]); v.push(new THREE.Vector2(x, -z)); } return v; };
-  const wSlab = SLAB * 0.5;
   const geoms = [];
   const line = [];
   WORLD.forEach(([outer, ...holes]) => {
     const shape = new THREE.Shape(toVecs(outer));
     holes.forEach((h) => shape.holes.push(new THREE.Path(toVecs(h))));
-    geoms.push(new THREE.ExtrudeGeometry(shape, { depth: wSlab, bevelEnabled: false }));
+    geoms.push(new THREE.ExtrudeGeometry(shape, { depth: SLAB, bevelEnabled: false }));
     [outer, ...holes].forEach((ring) => {
       for (let i = 0; i < ring.length; i += 2) {
         const j = (i + 2) % ring.length;
         const [ax, az] = project(ring[i], ring[i + 1]);
         const [bx, bz] = project(ring[j], ring[j + 1]);
-        line.push(ax, wSlab + 0.002, az, bx, wSlab + 0.002, bz);
+        line.push(ax, SLAB + 0.002, az, bx, SLAB + 0.002, bz);
       }
     });
   });
-  const worldLand = new THREE.Mesh(mergeGeometries(geoms), new THREE.MeshLambertMaterial({ color: 0x151515 }));
+  const worldLand = new THREE.Mesh(mergeGeometries(geoms), new THREE.MeshLambertMaterial({ color: 0x222222 }));
   worldLand.rotation.x = -Math.PI / 2;
   scene.add(worldLand);
   const wg = new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute(line, 3));
-  scene.add(new THREE.LineSegments(wg, new THREE.LineBasicMaterial({ color: 0x2c2c2c })));
+  scene.add(new THREE.LineSegments(wg, new THREE.LineBasicMaterial({ color: 0x464646 })));
 }
 
 // Prefectures: one merged extruded slab plus outlines.
@@ -296,55 +296,37 @@ function frame() {
   renderer.setSize(w, h, false);
   return w / h;
 }
-function topPose() {
+const REGIONS = {
+  world: { lon: 150, lat: 22, halfW: 150, halfH: 68 },
+  jp: { lon: 137.5, lat: 37.5, halfW: 8.5, halfH: 8.5 },
+  sg: { lon: 103.85, lat: 1.35, halfW: 1.5, halfH: 1.5 },
+  us: { lon: -96, lat: 38, halfW: 32, halfH: 18 },
+  eu: { lon: 8, lat: 49, halfW: 22, halfH: 16 },
+};
+let region = "world";
+function regionPose(key = region) {
   const aspect = frame();
-  const halfH = 8.2, halfW = 7.8;
+  const r = REGIONS[key] || REGIONS.world;
+  const [tx, tz] = project(r.lon, r.lat);
   const t = Math.tan((camera.fov * Math.PI) / 360);
-  const dist = Math.min(76, Math.max(halfH / t, halfW / (t * aspect)));
-  // A sliver of southward offset keeps OrbitControls' azimuth pointing north-up.
-  return { tgt: new THREE.Vector3(0.65, 0, -2.55), off: new THREE.Vector3(0, dist, 0.001) };
-}
-function homePose() {
-  if (mode === "2d") return topPose();
-  const aspect = frame();
-  // Wide screens look from the south-east so the archipelago runs across the frame.
-  const az = aspect > 1.1 ? 0.7 : 0.15;
-  const polar = 0.85;
-  const dir = [Math.sin(polar) * Math.sin(az), Math.cos(polar), Math.sin(polar) * Math.cos(az)];
-  const right = [Math.cos(az), 0, -Math.sin(az)];
-  const up = [
-    dir[1] * right[2] - dir[2] * right[1],
-    dir[2] * right[0] - dir[0] * right[2],
-    dir[0] * right[1] - dir[1] * right[0],
-  ];
-  let minR = Infinity, maxR = -Infinity, minU = Infinity, maxU = -Infinity;
-  for (let i = 0; i < mainLandPts.length; i++) {
-    const [x, z] = mainLandPts[i];
-    const r = x * right[0] + z * right[2];
-    const u = x * up[0] + z * up[2];
-    if (r < minR) minR = r; if (r > maxR) maxR = r;
-    if (u < minU) minU = u; if (u > maxU) maxU = u;
-  }
-  const cr = (minR + maxR) / 2, cu = (minU + maxU) / 2;
-  const det = right[0] * up[2] - right[2] * up[0];
-  const tx = (cr * up[2] - right[2] * cu) / det;
-  const tz = (right[0] * cu - cr * up[0]) / det;
-  const t = Math.tan((camera.fov * Math.PI) / 360);
-  let dist = 0;
-  for (let i = 0; i < mainLandPts.length; i++) {
-    const dx = mainLandPts[i][0] - tx, dz = mainLandPts[i][1] - tz;
-    for (let y = 0; y <= 2.2; y += 2.2) {
-      const r = Math.abs(dx * right[0] + dz * right[2]);
-      const u = Math.abs(dx * up[0] + y * up[1] + dz * up[2]);
-      const d = dx * dir[0] + y * dir[1] + dz * dir[2];
-      dist = Math.max(dist, d + (u / t) * 1.06, d + (r / (t * aspect)) * 1.06);
-    }
-  }
-  dist = Math.min(90, dist);
+  const dist = Math.min(900, Math.max(r.halfH / t, r.halfW / (t * aspect)));
   const tgt = new THREE.Vector3(tx, 0, tz);
-  const off = new THREE.Vector3(dist * dir[0], dist * dir[1], dist * dir[2]);
-  return { tgt, off };
+  if (mode === "2d") {
+    return { tgt, off: new THREE.Vector3(0, dist, 0.001) };
+  }
+  const polar = key === "world" ? 0.62 : 0.78;
+  const az = key === "jp" && aspect > 1.1 ? 0.65 : 0;
+  const d3 = Math.min(900, dist * 1.15);
+  return {
+    tgt,
+    off: new THREE.Vector3(
+      d3 * Math.sin(polar) * Math.sin(az),
+      d3 * Math.cos(polar),
+      d3 * Math.sin(polar) * Math.cos(az),
+    ),
+  };
 }
+function homePose() { return regionPose(region); }
 // Target and viewing offset are interpolated separately, so the camera swings round
 // rather than cutting a straight line that dips towards the map.
 function flyToPose(to) {
@@ -396,6 +378,11 @@ function setMode(m) {
   try { localStorage.setItem("mapMode", m); } catch {}
 }
 document.querySelectorAll(".switcher [data-mode]").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
+document.querySelectorAll(".switcher [data-region]").forEach((b) => b.addEventListener("click", () => {
+  region = b.dataset.region;
+  document.querySelectorAll(".switcher [data-region]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  flyToPose(regionPose(region));
+}));
 applyControls();
 
 // ── Timeline UI ──────────────────────────────────────────────
@@ -657,6 +644,9 @@ function tick(now) {
 
   flat += ((mode === "2d" ? 1 : 0) - flat) * (reduceMotion ? 1 : 1 - Math.exp(-dt / 0.15));
   colUniforms.uFlat.value = flat;
+  const camDistNow = camera.position.distanceTo(controls.target);
+  const zoomScale = Math.min(10, Math.max(1, camDistNow / 48));
+  const hScale = Math.min(4.5, Math.max(1, camDistNow / 75));
   for (let i = 0; i < count; i++) {
     const r = placed[i];
     const age = t - r.day;
@@ -664,8 +654,8 @@ function tick(now) {
     const fade = clamp01((age - RECENT_DAYS) / 30);
     const focused = !!inFocus(r);
     const shrink = 1 - 0.14 * fade * flat * (focused ? 0 : 1);
-    const w = COL_W + (r.rad * shrink * Math.max(0, grow) - COL_W) * flat;
-    const h = r.h * grow * (1 - flat) + 0.004 * flat;
+    const w = (COL_W + (r.rad * shrink * Math.max(0, grow) - COL_W) * flat) * zoomScale;
+    const h = r.h * hScale * grow * (1 - flat) + 0.004 * flat;
     const lift = flat * (
       (focused ? 0.024 : 0) +
       (1 - fade) * 0.012 +
