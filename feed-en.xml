@@ -80,6 +80,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Contractor / supply chain</description>
     </item>
     <item>
+      <title>Brunello Cucinelli (luxury fashion data breach &amp; ransom demand) (count undisclosed)</title>
+      <link>https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom</link>
+      <guid isPermaLink="false">2026-12-31/Brunello Cucinelli（イタリア高級アパレル・恐喝攻撃）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Ransomware</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Ransomware</description>
+    </item>
+    <item>
       <title>TOKIUM (invoice upload site) (470,000 records)</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
       <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
@@ -464,6 +472,14 @@
       <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
     <item>
+      <title>Accor (hotel reservation unauthorized access) (count undisclosed)</title>
+      <link>https://compound.ie/news/ptsb-accor-cyberattack-what-we-know/</link>
+      <guid isPermaLink="false">2026-12-29/Accor（フランスホテル大手・宿泊予約データ）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Unauthorized access</category>
+      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
+    </item>
+    <item>
       <title>JR Tokai Takashimaya (Takashimaya Saison Card, via Credit Saison) (count undisclosed)</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -790,22 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>Contractor / supply chain</category>
       <description>Records affected: 8,515&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Tokyo Metropolitan Government (PCR quality control support project deliveries, via Sagawa Express) (220 records)</title>
-      <link>https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801</link>
-      <guid isPermaLink="false">2026-12-28/東京都（医療機関PCR検査等精度管理支援事業／佐川急便経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Contractor / supply chain</category>
-      <description>Records affected: 220&lt;br&gt;Cause: Contractor / supply chain</description>
-    </item>
-    <item>
-      <title>Kayac (Machino Coin community currency service) (count undisclosed)</title>
-      <link>https://www.kayac.com/news/2026/12/machinocoin_20261228</link>
-      <guid isPermaLink="false">2026-12-28/カヤック（コミュニティ通貨サービス「まちのコイン」）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Unauthorized access</category>
-      <description>Records affected: Undisclosed&lt;br&gt;Cause: Unauthorized access</description>
     </item>
   </channel>
 </rss>

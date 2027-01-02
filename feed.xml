@@ -80,6 +80,14 @@
       <description>運営するコワーキングスペース「サザンガク」（33GAKU）の入館・会議室予約等に使用するATOMica提供の受付システム「knotPLACE」が不正アクセスを受け、氏名・性別・生年月日・メールアドレス・電話番号・プロフィール画像が外部流出した可能性が高いと公表。同施設利用者の情報が含まれているかはATOMicaで調査中で、システムを一時停止中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：ATOMica（施設利用システム「knotPLACE」）</description>
     </item>
     <item>
+      <title>Brunello Cucinelli（イタリア高級アパレル・恐喝攻撃）（非公表）</title>
+      <link>https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom</link>
+      <guid isPermaLink="false">2026-12-31/Brunello Cucinelli（イタリア高級アパレル・恐喝攻撃）</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <category>ランサムウェア</category>
+      <description>イタリアの高級ファッションブランドBrunello Cucinelliが企業データ侵害と身代金要求を受けたことを公表。AI支援型の侵入試行を含む攻撃を受け調査・対応中&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：ランサムウェア</description>
+    </item>
+    <item>
       <title>TOKIUM（請求書アップロードサイト）（約47万件（9/16送付企業登録・推計、ほか12/20送付企業1万9,930件・受領企業5,703件、重複あり））</title>
       <link>https://corp.tokium.jp/news/91-ei6pzav/</link>
       <guid isPermaLink="false">2026-12-30/TOKIUM（請求書アップロードサイト）</guid>
@@ -464,6 +472,14 @@
       <description>シンガポールのマウント・エリザベス病院等を運営するIHH Healthcare Groupの一部ウェブサイトで不正アクセスを確認し、傘下病院のウェブサイトを予防的に停止して調査中&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
     <item>
+      <title>Accor（フランスホテル大手・宿泊予約データ）（非公表）</title>
+      <link>https://compound.ie/news/ptsb-accor-cyberattack-what-we-know/</link>
+      <guid isPermaLink="false">2026-12-29/Accor（フランスホテル大手・宿泊予約データ）</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>不正アクセス</category>
+      <description>仏ホテル大手Accorで12/28〜29に一部ホテル予約データへの不正アクセスが発生。宿泊者の氏名・連絡先・宿泊日・ロイヤルティ会員番号・一部マスクされたカード情報が閲覧された。パスワードは含まず&lt;br&gt;&lt;br&gt;件数：非公表&lt;br&gt;原因：不正アクセス</description>
+    </item>
+    <item>
       <title>ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）（非公表）</title>
       <link>https://www.jr-tgm.com/informations/detail/712</link>
       <guid isPermaLink="false">2026-12-28/ジェイアール東海高島屋（タカシマヤセゾンカード等／クレディセゾン経由）</guid>
@@ -790,22 +806,6 @@
       <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
       <category>委託先・サプライチェーン</category>
       <description>業務委託先・天地人の外部委託先管理サーバーへの12/9の不正アクセスでクラウドストレージ内の一部データが閲覧可能な状態となっていたと12/24に報告を受け公表。令和3〜7年度施工の漏水修理の位置情報（地名・地番）8,515件が漏えいした可能性。住所のみで氏名・電話番号等は含まず、取得や二次被害は未確認&lt;br&gt;&lt;br&gt;件数：8,515件&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：天地人（クラウドストレージ「宇宙水道局」・「天地人コンパス」）</description>
-    </item>
-    <item>
-      <title>東京都（医療機関PCR検査等精度管理支援事業／佐川急便経由）（約220件（医療機関971機関・メーカー15社の配送先担当者名等））</title>
-      <link>https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801</link>
-      <guid isPermaLink="false">2026-12-28/東京都（医療機関PCR検査等精度管理支援事業／佐川急便経由）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>委託先・サプライチェーン</category>
-      <description>佐川急便「お荷物問い合わせサービス」への不正アクセスに関連し、12/25に同社から都へ連絡を受け公表。「医療機関に対するPCR検査等の精度管理支援事業」で模擬検体の配送を委託した医療機関971機関・検査機器メーカー15社の配送先情報（担当者名約220件・うち1件は医療機関管理者の自宅住所を含むほか医療機関名・部署名・住所・電話番号等）が流出した可能性。実際の流出は未確認&lt;br&gt;&lt;br&gt;件数：約220件（医療機関971機関・メーカー15社の配送先担当者名等）&lt;br&gt;原因：委託先・サプライチェーン&lt;br&gt;経由：佐川急便（お荷物問い合わせサービス）</description>
-    </item>
-    <item>
-      <title>カヤック（コミュニティ通貨サービス「まちのコイン」）（調査中）</title>
-      <link>https://www.kayac.com/news/2026/12/machinocoin_20261228</link>
-      <guid isPermaLink="false">2026-12-28/カヤック（コミュニティ通貨サービス「まちのコイン」）</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
-      <category>不正アクセス</category>
-      <description>12/25深夜〜26日に「まちのコイン」管理画面へパスワード総当たり攻撃があり、一部地域の管理者アカウントに不正ログインされ利用者とスポット（加盟店）情報の一部が漏えいしたことを確認（12/26に通信遮断・アプリ含む全サービス停止）。内容・範囲を精査中で、パスワード漏えいは未確認、クレジットカード情報は未保有&lt;br&gt;&lt;br&gt;件数：調査中&lt;br&gt;原因：不正アクセス</description>
     </item>
   </channel>
 </rss>
